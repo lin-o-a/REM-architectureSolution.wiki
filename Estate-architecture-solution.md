@@ -22,7 +22,7 @@ When we agreed on a concept then the analyst goes to approve the concept with th
 Also, the analyst can ask me to assist in approving and talking with the customer together.
 
 2. Elaboration.
-The aim is to describe and approve that is how to implement the system incl. how much time does it take.
+The aim is to describe and approve that is how to implement the system incl. how much time it can take.
 * Use-case view
 I take the concept and create a use-case model to document high-level details and prepare functionality test cases.
 Use-case model with scenarios.
@@ -61,7 +61,8 @@ Now can be devised each entity state changes
 Now based on previously described diagrams let`s describe functions, variables and unit-tests.
 
 Now let`s to design a class diagram.
-
+Metrics.
+Evaluate.
 3. Construction.
 The aim is to implement an architecture solution.
 Primarily we talk about solutions that developers implement. Each developer get its subsystem her/him needs to implement.
