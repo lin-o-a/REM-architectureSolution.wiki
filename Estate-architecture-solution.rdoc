@@ -1,0 +1,28 @@
+An example. The aim is to show that my solutions are precise and structured. it gives good results.
+
+Basic team member list: analyst, architect, developers, testers
+Development lifecycle: RUP (Rational Unified Process) Agile method.
+**Stages of the RUP**:
+Inception, Elaboration, Construction, Transition.
+
+So, let`s go stage by stage:
+
+1. Inception
+An analyst talks with a customer then comes to me with a preliminary concept:
+Concept
+
+I ask clarifying questions about requierements
+
+Then propose changes to the concept.
+
+When we agreed on a concept then the analyst goes to approve the concept with the customer. 
+Also, the analyst can ask me to assist in approving and talking together.
+
+2. Elaboration (design architecture framework)
+In this stage, we describe a system from several points of view
+1. I take the concept and create use-case diagram
+Diagram
+
+Then talk about with the analyst
+
+
