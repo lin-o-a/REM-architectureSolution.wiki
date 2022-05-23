@@ -1,1 +1,1 @@
-Welcome to the architectureSolution1 wiki!
+Welcome to the architectureSolution wiki!
