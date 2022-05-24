@@ -17,7 +17,7 @@ Because the current solution is in the designing process.
 </ol>
 <p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; it was revealed that the client wants to search through all object information because it will speed up acts collecting and management.</p>
 
-# Use-case diagram
+# Use-case diagram (click to hide(collapse) or unhide(expand))
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
 <details open>
 <summary>Use-case diagram</summary>
