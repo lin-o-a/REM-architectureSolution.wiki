@@ -19,7 +19,10 @@ Because the current solution is in the designing process.
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
-USE-CASE DIAGRAM
+<details open>
+<summary>Use-case diagram</summary>
+diagram
+</details>
 
 # Domain processes steps and data
 **_Let`s describe each domain process details(remember 1 use-case is 1 process)_**
@@ -41,9 +44,3 @@ USE-CASE DIAGRAM
 ### Class diagram
 ### Unit test kit
 ### Code blueprint
-
-<details open>
-<summary>Click to expand</summary>
-## Amazing Info
-It would be great if a hyperlink could directly show this title.
-</details>
