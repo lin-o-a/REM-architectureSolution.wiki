@@ -3,7 +3,7 @@
 <p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired. There is a need to document the act of repairing and its stages. Also should be collected utility services(who/what/when repair/installed/improved in object infrastructure). The objects are owned by landlords. In such objects live, work tenants who pay rent. The property managers care about in-time owner billing, and also account repairing acts, commissioning, and payment of utility services. Also, there is a need to search for object repair acts. Everything should be documented.</p>
 
 # Functional Requirements
-**_After a talk with a client/an analyst => describe in a unified and structured way how a system will be utilized_**
+**_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
 <ol>
 <li>To have the ability to collect and manage object information</li>
 <li>To have the ability to collect and manage object landlord information.</li>
@@ -16,6 +16,27 @@
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), represent processes with their subjects_**
 USE-CASE DIAGRAM
+
+# Domain processes steps and data
+**_ _**
+## Use-case NAME
+### Activity diagram
+### Functional test kit
+### Component diagram
+### Entity-Relationship diagram
+
+# Final component diagram
+<ul>Component implementation priorities</ul>
+
+# Technical solution
+**_ _**
+## Component name
+### Sequence diagram
+**_ _**
+### State diagram
+### Class diagram
+### Unit test kit
+### Code blueprint
 
 <details open>
 <summary>Click to expand</summary>
