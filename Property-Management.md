@@ -12,3 +12,9 @@ instead of the abstract verb "to document" write concrete actions the client wan
 *repair requests.
 3. To have the ability to search through 
 `it was revealed that the client wants to search through all object information because it will speed up an object repair act creation`
+<details><summary>Click to expand</summary>
+
+## Amazing Info
+It would be great if a hyperlink could directly show this title.
+
+</details>
