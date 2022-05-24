@@ -1,17 +1,21 @@
 # Concept
 **_Get it from my analyst_**
-<p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired and we need to document the act of repair(its process stages of an execution). In such objects live or work people. We are interested in 2 types: tenants who pay rent for an apartment and condominium owners who pay a condominium fee. Also should be possible a search for object repair acts. Everything should be documented.</p>
+<p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired. There is a need to document the act of repairing and its stages. Also should be collected utility services(who/what/when repair/installed/improved in object infrastructure). The objects are owned by landlords. In such objects live, work tenants who pay rent. The property managers care about in-time owner billing, and also account repairing acts, commissioning, and payment of utility services. Also, there is a need to search for object repair acts. Everything should be documented.</p>
 
-# Requirements
-**_After a talk with a client/an analyst I extract processes from a concept and put them in a unified form_**
+# Functional Requirements
+**_After a talk with a client/an analyst => describe in a unified and structured way how a system will be utilized_**
 <ol>
-<li>To have the ability to create, edit, delete objects information</li>
-<li>To have the ability to create, edit, delete objects tenants and condominium owners information (personal data, rent payment, repair requests)
-</li>
-<li>To have the ability to search through
-</li>
+<li>To have the ability to collect and manage object information</li>
+<li>To have the ability to collect and manage object landlord information.</li>
+<li>To have the ability to collect and manage object tenant information.</li>
+<li>To have the ability to collect and manage object repairing information.</li>
+<li>To have the ability to search through all objects and related data.</li>
 </ol>
-<p>Comments: instead of the abstract verb "to document" write concrete actions the client wants to adopt; it was revealed that the client wants to search through all object information because it will speed up an object repair act creation.</p>
+<p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; it was revealed that the client wants to search through all object information because it will speed up acts collecting and management.</p>
+
+# Use-case diagram
+**_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), represent processes with their subjects_**
+USE-CASE DIAGRAM
 
 <details open>
 <summary>Click to expand</summary>
