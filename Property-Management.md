@@ -15,7 +15,7 @@ Because the current solution is in the designing process.
 <li>To have the ability to collect and manage object repairing information.</li>
 <li>To have the ability to search through all objects and related data.</li>
 </ol>
-<p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; it was revealed that the client wants to search through all object information because it will speed up acts collecting and management.</p>
+<p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; about 5 requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</p>
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
