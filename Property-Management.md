@@ -4,7 +4,7 @@ Because the current solution is in the designing process.
 
 # Concept
 **_Get it from my analyst_**
-<p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be **collected **utility services(who/what/when repair/installed/improved in object infrastructure). The objects are **owned **by landlords. In such objects live, work tenants who **pay** rent. The property managers **care **about in-time owner billing and also **account **repairing acts, commissioning, and payment of utility services. Also, there is a need to **search **for object repair acts. Everything should be documented.</p>
+<p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be <strong>collected</strong> utility services(who/what/when repair/installed/improved in object infrastructure). The objects are <strong>owned</strong> by landlords. In such objects <strong>live, work</strong> tenants who <strong>pay</strong> rent. The property managers <strong>care</strong> about in-time owner billing and also <strong>account</strong> repairing acts, commissioning, and payment of utility services. Also, there is a need <strong>to find</strong> object repair acts. Everything should be documented.</p>
 
 # Functional Requirements
 **_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
