@@ -4,8 +4,8 @@ The client wants to document buildings and building groups. A building or buildi
 
 # Requirements
 `[after a talk with a client/an analyst I extract processes from a concept and put them in a unified form]`
-1. To have the ability to create, edit, delete objects information
-_instead of the abstract verb "to document" write concrete actions the client wants to adopt_
+1. To have the ability to create, edit, delete objects information..
+instead of the abstract verb "to document" write concrete actions the client wants to adopt
 2. To have the ability to create, edit, delete objects tenants and condominium owners information:
 *personal data;
 *rent payment;
