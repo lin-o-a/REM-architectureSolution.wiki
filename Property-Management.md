@@ -1,5 +1,5 @@
 # Concept
-<p>**_get it from my analyst_**</p>
+**_get it from my analyst_**
 <p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired and we need to document the act of repair(its process stages of an execution). In such objects live or work people. We are interested in 2 types: tenants who pay rent for an apartment and condominium owners who pay a condominium fee. Also should be possible a search for object repair acts. Everything should be documented.</p>
 
 # Requirements
