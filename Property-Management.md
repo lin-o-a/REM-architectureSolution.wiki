@@ -6,18 +6,15 @@ The client wants to document buildings and building groups. A building or buildi
 `[after a talk with a client/an analyst I extract processes from a concept and put them in a unified form]`
 <ol>
 <li>To have the ability to create, edit, delete objects information</li>
-instead of the abstract verb "to document" write concrete actions the client wants to adopt
-<li>To have the ability to create, edit, delete objects tenants and condominium owners information:
-*personal data;
-*rent payment;
-*repair requests.
+<li>To have the ability to create, edit, delete objects tenants and condominium owners information (personal data, rent payment, repair requests)
 </li>
 <li>To have the ability to search through
-`it was revealed that the client wants to search through all object information because it will speed up an object repair act creation`
 </li>
+</ol>
+`Comments: instead of the abstract verb "to document" write concrete actions the client wants to adopt; it was revealed that the client wants to search through all object information because it will speed up an object repair act creation.`
 
-<details open><summary>Click to expand</summary>
+<details open>
+<summary>Click to expand</summary>
 ## Amazing Info
 It would be great if a hyperlink could directly show this title.
-
 </details>
