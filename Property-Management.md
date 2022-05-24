@@ -1,3 +1,6 @@
+Please, for an architecture solution check https://docs.google.com/document/d/15Y0n3NBqntdErlllyNTVIGYxpsPf1b4lv9WhWq_R5Xk/edit?usp=sharing
+Because current solution is in a designing process.
+
 # Concept
 **_Get it from my analyst_**
 <p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired. There is a need to document the act of repairing and its stages. Also should be collected utility services(who/what/when repair/installed/improved in object infrastructure). The objects are owned by landlords. In such objects live, work tenants who pay rent. The property managers care about in-time owner billing, and also account repairing acts, commissioning, and payment of utility services. Also, there is a need to search for object repair acts. Everything should be documented.</p>
