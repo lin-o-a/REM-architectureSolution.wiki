@@ -1,10 +1,10 @@
 Please, for an architecture solution check https://docs.google.com/document/d/15Y0n3NBqntdErlllyNTVIGYxpsPf1b4lv9WhWq_R5Xk/edit?usp=sharing
 
-Because current solution is in a designing process.
+Because the current solution is in the designing process.
 
 # Concept
 **_Get it from my analyst_**
-<p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired. There is a need to document the act of repairing and its stages. Also should be collected utility services(who/what/when repair/installed/improved in object infrastructure). The objects are owned by landlords. In such objects live, work tenants who pay rent. The property managers care about in-time owner billing, and also account repairing acts, commissioning, and payment of utility services. Also, there is a need to search for object repair acts. Everything should be documented.</p>
+<p>The client wants to document buildings and building groups. A building or building group is called an object. Such an object can be repaired. There is a need to document the act of repairing and its stages. Also should be collected utility services(who/what/when repair/installed/improved in object infrastructure). The objects are owned by landlords. In such objects live, work tenants who pay rent. The property managers care about in-time owner billing and also account repairing acts, commissioning, and payment of utility services. Also, there is a need to search for object repair acts. Everything should be documented.</p>
 
 # Functional Requirements
 **_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
@@ -18,11 +18,11 @@ Because current solution is in a designing process.
 <p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; it was revealed that the client wants to search through all object information because it will speed up acts collecting and management.</p>
 
 # Use-case diagram
-**_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), represent processes with their subjects_**
+**_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
 USE-CASE DIAGRAM
 
 # Domain processes steps and data
-**_ _**
+**_Let`s describe each domain process details(remember 1 use-case is 1 process)_**
 ## Use-case NAME
 ### Activity diagram
 ### Functional test kit
