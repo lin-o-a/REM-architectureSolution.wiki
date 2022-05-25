@@ -4,7 +4,7 @@ Because the current solution is in the designing process.
 
 # Concept
 **_Get it from my analyst_**
-<p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be <strong>collected</strong> utility services(who/what/when repair/installed/improved in object infrastructure). The objects are <strong>owned</strong> by landlords. In such objects <strong>live, work</strong> tenants who <strong>pay</strong> rent. The property managers <strong>care</strong> about in-time owner billing and also <strong>account</strong> repairing acts, commissioning, and payment of utility services. Also, there is a need <strong>to find</strong> object repair acts. Everything should be documented.</p>
+<p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be <strong>collected</strong> utility services(who/what/when repair/installed/improved in object infrastructure). The objects are <strong>owned</strong> by landlords. In such objects <strong>live, work</strong> tenants who <strong>pay</strong> rent. The property managers <strong>care</strong> about in-time owner billing and also <strong>account</strong> repairing acts, commissioning, and payment of utility services. Also, there is a need <strong>to find</strong> object repairing acts. Everything should be documented.</p>
 
 # Functional Requirements
 **_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
@@ -15,13 +15,16 @@ Because the current solution is in the designing process.
 <li>To have the ability to collect and manage object repairing information.</li>
 <li>To have the ability to search through all objects and related data.</li>
 </ol>
-<p>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; about 5 requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</p>
+<p><em>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; about 5 requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</em></p>
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
 <details open>
 <summary>Use-case diagram (click to hide i.e. collapse or unhide i.e. expand)</summary>
 diagram
+</details>
+<summary>Use-case scenarios(click to hide i.e. collapse or unhide i.e. expand)</summary>
+
 </details>
 
 # Domain processes steps and data
