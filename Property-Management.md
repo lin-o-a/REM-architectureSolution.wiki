@@ -15,16 +15,17 @@ Because the current solution is in the designing process.
 <li>To have the ability to collect and manage object repairing information.</li>
 <li>To have the ability to search through all objects and related data.</li>
 </ol>
-<p><em>Comments: substitute the abstract verb "to document" with more specific verbs "collect and manage"; about 5 requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</em></p>
+<p><em>Comments: substitute the abstract verb "to document" used in requirements with more specific verbs "collect and manage"; about fifth requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</em></p>
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
 <details open>
-<summary>Use-case diagram (click to hide i.e. collapse or unhide i.e. expand)</summary>
+<summary>Use-case diagram (click to hide i.e. collapse or show i.e. expand)</summary>
 diagram
 </details>
-<summary>Use-case scenarios(click to hide i.e. collapse or unhide i.e. expand)</summary>
-
+<details>
+<summary>Use-case scenarios(click to hide i.e. collapse or show i.e. expand)</summary>
+1. 
 </details>
 
 # Domain processes steps and data
