@@ -11,7 +11,7 @@ Because the current solution is in the designing process.
 <ol>
 <li>To have the ability to account object information</li>
 <li>To have the ability to account object landlord information.</li>
-<li>To have the ability to account billing rent operations.</li>
+<li>To have the ability to account billing(when and how much money to move) and payment(the act of moving money) information.</li>
 <li>To have the ability to account object tenant information.</li>
 <li>To have the ability to account object repairing information.</li>
 <li>To have the ability to search through all objects and related data.</li>
