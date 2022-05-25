@@ -16,7 +16,8 @@ Because the current solution is in the designing process.
 <li>To have the ability to search through all objects and related data.</li>
 </ol>
 <p>Comments:</p>
-<ol><li>the verbs "to document, to collect, to care" were substituted with a verb in a unified form "to account" and also, the verb "to find" - with "to search", because we need to limit a task of finding smth to a search (was checked in Cambridge dictionary);</li> <li>about forth requirement: it unites utility services commissioning and payment in a whole repairing process thus can be encapsulated in a repairing information account process;</li> <li>about the fifth requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management</li>
+<ol>
+<li>the verbs "to document, to collect, to care" were substituted with a verb in a unified form "to account" and also, the verb "to find" - with "to search", because we need to limit a task of finding smth to a search (was checked in Cambridge dictionary).</li> <li>About the forth requirement. There is a need to account for information about the utility services commissioning and payment processes. These processes according to the domain are parts of an object repairing process and thus are encapsulated in a repairing information account requirement.</li> <li>About the fifth requirement. It was revealed that the client wants to search through all object information rather than only repairing acts because it will speed up the acts of collecting and management</li></ol>
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find each process subjects(e.g. users), and represent processes with their subjects: (1 use-case is 1 process)_**
