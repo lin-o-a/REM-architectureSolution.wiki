@@ -18,13 +18,13 @@ Because the current solution is in the designing process.
 <p><em>Comments: substitute the abstract verb "to document" used in requirements with more specific verbs "collect and manage"; about fifth requirement: it was revealed that the client wants to search through all object information rather only repairing acts because it will speed up acts collecting and management.</em></p>
 
 # Use-case diagram
-**_Let`s extract domain processes from functional requirements, find process subjects(e.g. users), and represent processes with their subjects(1 use-case is 1 process)_**
+**_Let`s extract domain processes from functional requirements, find each process subjects(e.g. users), and represent processes with their subjects: (1 use-case is 1 process)_**
 <details open>
-<summary>Use-case diagram (click to hide i.e. collapse or show i.e. expand)</summary>
+<summary>Use-case diagram</summary>
 diagram
 </details>
 <details>
-<summary>Use-case scenarios(click to hide i.e. collapse or show i.e. expand)</summary>
+<summary>Use-case scenarios(click to show or hide)</summary>
 1. 
 </details>
 
