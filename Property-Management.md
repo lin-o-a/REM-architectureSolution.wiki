@@ -1,6 +1,6 @@
 Please, for an architecture solution check https://docs.google.com/document/d/15Y0n3NBqntdErlllyNTVIGYxpsPf1b4lv9WhWq_R5Xk/edit?usp=sharing
 Because the current solution is in the designing process.
-![](/Diagrams/UseCaseDiagram.png)
+![](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UseCaseDiagram.png)
 # Concept
 **_Get it from my analyst_**
 <p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be <strong>collected</strong> utility services(who/what/when repair/installed/improved in object infrastructure). The objects are <strong>owned</strong> by landlords. In such objects <strong>live, work</strong> tenants who <strong>pay</strong> rent. The property managers <strong>care</strong> about in-time object owner billing and also <strong>account</strong> repairing acts, commissioning, and payment of utility services. Also, there is a need <strong>to find</strong> object repairing acts. Everything should be documented.</p>
