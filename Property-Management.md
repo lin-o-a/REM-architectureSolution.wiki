@@ -27,7 +27,7 @@ Because the current solution is in the designing process.
 <details open>
 <summary>
 Use-case diagram</summary>
-![UseCaseDiagram](https://user-images.githubusercontent.com/102804581/170714236-c07bd904-66de-4a78-8965-091373e45d2f.png)
+![UseCaseDiagram](https://user-images.githubusercontent.com/102804581/170714344-4f6af231-0bf2-4370-8e30-0432172deef4.png)
 </details>
 <details>
 <summary>Use-case scenarios(click to show or hide)</summary>
