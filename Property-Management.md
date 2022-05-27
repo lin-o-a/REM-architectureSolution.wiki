@@ -25,8 +25,9 @@ Because the current solution is in the designing process.
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find each process subjects(e.g. users), and represent processes with their subjects: (1 use-case is 1 process)_**
 <details open>
-<summary>Use-case diagram</summary>
-diagram
+<summary>
+Use-case diagram</summary>
+![UseCaseDiagram](https://user-images.githubusercontent.com/102804581/170714236-c07bd904-66de-4a78-8965-091373e45d2f.png)
 </details>
 <details>
 <summary>Use-case scenarios(click to show or hide)</summary>
