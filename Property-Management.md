@@ -9,9 +9,7 @@ Because the current solution is in the designing process.
 **_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
 <ol>
 <li>To have the ability to account object information</li>
-<li>To have the ability to account object landlord information.</li>
-<li>To have the ability to account object tenant information.</li>
-<li>To automate the process of property requests collecting.</li>
+<li>To automate the process of property requests collecting and management.</li>
 <li>To automate the process of rental payment collecting.</li>
 <li>To have the ability to search through all objects and related data.</li>
 </ol>
