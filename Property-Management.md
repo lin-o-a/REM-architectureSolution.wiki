@@ -7,8 +7,8 @@ This is an architecture solution for a property management system(PM system) tha
 # User story
 <p>The client wants to account for buildings and building groups' information; their landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
-A building can be repaired or improved by utility or facility services(any information should be accounted for).
-Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.
+A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
+<p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.
 Comment 2: In property management, a building is called an object, thus in a system should be this term.
 Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.
 </p>
@@ -24,6 +24,7 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 # Domain processes actors
 **_Let`s extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I`ve get the list based on a talk with the analyst and the client_**
 <ol>
+<li>Landlord.</li>
 <li>Property manager (e.g. uses PM system to account objects and their information).</li>
 <li>Facility manager (e.g. does a request to repair something or review the repair results).</li>
 <li>Tenant.</li>
@@ -31,16 +32,19 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 </ol>
 
 # Use-case diagram
-**_Let`s mix processes with actors and reflect them in a diagram_**
+**_Let`s mix processes with actors and reflect them in a diagram._**
+<p>Comment: some processes were added during the diagram conducting and reading domain articles/books.</p>
+![](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UseCaseDiagramPMSystem.png)
+<p>Considering that 2 use-cases were omitted for the sake of simplicity:</p>
+<ol>
+<li>User Login/Logout. Potential PM system users as property manager, facility manager, tenants, utility services will be registered in a system by system administrator. Registered users will log in to the system.</li>
+<li>Check Access Rights. PM system will check a user rights before give an ability to access each use-case, except  use-cases</li>
+</ol>
 
+# Scenarios
+**_Let`s describe what is going in use-cases_***
+## Scenario 1. Use-case "Process Object Issue"
 
-# Use-case diagram
-**_Let`s extract domain processes from functional requirements, find each process subjects(e.g. users), and represent processes with their subjects: (1 use-case is 1 process)_**
-![](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UseCaseDiagram.png)
-
-<summary>Use-case scenarios(click to show or hide)</summary>
-1. 
-</details>
 
 # Domain processes steps and data
 **_Let`s describe each domain process details(remember 1 use-case is 1 process)_**
