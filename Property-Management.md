@@ -4,6 +4,12 @@ Because the current solution is in the designing process.
 Brief description.
 This is an architecture solution for a property management system(PM system) that a client wants to get.
 
+# List of abbreviations
+<ul>
+<li>Use-case - "UC" with its cardinal number after the hyphen. E.g. UC-1.</li>
+<li>Business Rule - "BR" with its cardinal number after the hyphen. E.g. BR-1.</li>
+</ul>
+
 # User story
 <p>The client wants to account for buildings and building groups' information, their landlords, and tenants.
 The tenants pay rent for living there(should be accounted for).
@@ -34,7 +40,6 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Domain processes mixed with actors viz. Use-case diagram.
 **_Let`s mix processes with actors and reflect them in a diagram._**
-<p><b>Abbreviation</b>. Further write instead word "use-case" in abbreviated form "UC" with its cardinal number after the hyphen.</p>
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
@@ -54,7 +59,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(use-case №4). Facility manager open new repair/improvement request, click "Process" button. PM system change the request status to "In process" and give access to add requests to utility services</li>
 <li><b>Main success scenario</b>:
   <ol>
-   <li>Facility manager adds new application, fill considering BR 1, save the request to a utility service</li>
+   <li>Facility manager edits description, adds deadlines and new applications, fill considering BR-1, BR-2, BR-3, save the request to a utility service</li>
    <li>Utility service staff sends a response with an agreement to repair or improve and object or object group</li>
    <li>Utility service staff after repair/improvement is done, changes the request status to "In review"</li>
    <li>PM system sends a notification about request status change to the facility manager</li>
@@ -68,12 +73,12 @@ A building can be repaired or improved by utility or facility services(any infor
 
 <table>
   <tr>
-    <th>Month</th>
-    <th>Savings</th>
+    <th>Business Rule</th>
+    <th>Description</th>
   </tr>
   <tr>
-    <td>January</td>
-    <td>$100</td>
+    <td>BR-1</td>
+    <td>Deadline fields. Deadline start date can start from day of a request creation or later. Deadline end date can end in start date or later or be undefiend.</td>
   </tr>
 </table>
 
