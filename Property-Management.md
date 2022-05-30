@@ -57,6 +57,8 @@ A building can be repaired or improved by utility or facility services(any infor
    <li>PM system sends a notification about request status change to the facility manager</li>
    <li>Facility manager review repair/improvement, if it`s OK, then changes the request status to "Done".</li>
    <li>PM system sends notifications to property manager and the tenant that the request was done.</li>
+   <li>If property manager and tenant have confirmed that request was done successfully, then property manager changes the request status to "Close". 
+   </li>
   </ul>
 </li>
 </ol>
