@@ -22,7 +22,7 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 </ol>
 
 # Domain processes actors
-**_Let`s extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I`ve get the list based on a talk with the analyst and the client_**
+**`_Let's extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I've get the list based on a talk with the analyst and the client`_**
 <ol>
 <li>Landlord.</li>
 <li>Property manager (e.g. uses PM system to account objects and their information).</li>
