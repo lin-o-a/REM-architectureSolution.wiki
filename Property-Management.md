@@ -56,7 +56,7 @@ A building can be repaired or improved by utility or facility services(any infor
 ## Scenario 1. UC-5 "Process Object Issue"
 <ul>
 <li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
-<li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(use-case №4). Facility manager open new repair/improvement request, click "Process" button. PM system give access to new fields.</li>
+<li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(UC-4). Facility manager open new repair/improvement request, click "Process" button. PM system give access to new fields.</li>
 <li><b>Main success scenario</b>:
   <ol>
    <li>Facility manager edits description; adds applications and fill them considering BR-1, BR-2, BR-3; save the request.</li>
