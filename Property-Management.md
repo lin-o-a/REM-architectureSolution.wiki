@@ -38,7 +38,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
-# Domain processes mixed with actors viz. Use-case diagram.
+# Domain processes and actors viz. Use-case diagram.
 **_Let`s mix processes with actors and reflect them in a diagram._**
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
@@ -52,7 +52,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Domain process details viz. Scenarios.
-**_Let`s describe what is going on in use-cases_**
+**_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
 <ol>
 <li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
@@ -91,12 +91,36 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-# Domain processes steps details.
+# Domain process steps in details.
 ## UC-5 "Process Object Issue"
+### UI concept
+**_Let`s visualize a scenario with its business rules in UI concept_**
 ### Activity diagram
-### Functional test kit
-### Component diagram
+**_Let`s reflect textual and visualized scenario with its business rules in activity diagram_**
 ### Entity-Relationship diagram
+### Functional test kit
+**_Let`s reflect activity and entity-relationship diagrams in functional tests_**
+<table>
+  <tr>
+    <th>Test Name</th>
+    <th>Step Name(is an action name)</th>
+    <th>Possible Input</th>
+    <th>Expected Output</th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
+### Component diagram
 
 # Final component diagram
 <ul>Component implementation priorities</ul>
