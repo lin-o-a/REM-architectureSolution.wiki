@@ -5,11 +5,11 @@ Brief description.
 This is an architecture solution for a property management system(PM system) that a client wants to get.
 
 # User story
-<p>The client wants to account for buildings and building groups' information; their landlords and tenants.
+<p>The client wants to account for buildings and building groups' information, their landlords, and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
-<p>Comment 2: In property management, a building is called an object, thus in a system should be this term.</p>
+<p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
 
 # Domain processes
@@ -27,6 +27,8 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>Property manager (e.g. uses PM system to account objects and their information).</li>
 <li>Facility manager (e.g. does a request to repair something or review the repair results).</li>
 <li>Tenant.</li>
+<li>Bank system (e.g. shares rent payment information)</li>
+<li> Utility service staff (e.g. repair or improve an object or object group)</li>
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
