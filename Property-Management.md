@@ -34,7 +34,9 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 # Use-case diagram
 **_Let`s mix processes with actors and reflect them in a diagram._**
 <p>Comment: some processes were added during the diagram conducting and reading domain articles/books.</p>
+
 ![](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UseCaseDiagramPMSystem.png)
+
 <p>Considering that 2 use-cases were omitted for the sake of simplicity:</p>
 <ol>
 <li>User Login/Logout. Potential PM system users as property manager, facility manager, tenants, utility services will be registered in a system by system administrator. Registered users will log in to the system.</li>
