@@ -44,9 +44,14 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 </ol>
 
 # Scenarios
-**_Let`s describe what is going in use-cases_***
+**_Let`s describe what is going on use-cases_***
 ## Scenario 1. Use-case "Process Object Issue"
-
+**Primary Actor**: facility manager initiates the use-case processing
+**Stakeholders and Interests***: facility manager wants to do an object 
+**Precondition**:
+**Minimal guarantee**:
+**Success guarantee**:
+**Main success scenario**:
 
 # Domain processes steps and data
 **_Let`s describe each domain process details(remember 1 use-case is 1 process)_**
