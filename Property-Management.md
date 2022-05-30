@@ -33,11 +33,11 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 
 # Use-case diagram
 **_Let`s mix processes with actors and reflect them in a diagram._**
-<p>Comment: some processes were added during the diagram conducting and reading domain articles/books.</p>
+<p><strong>Comment</strong>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
+<p><strong>Comment<strong>. A landlord actor is absent in the diagram because for now will not use PM system, but only get rent payment from the Bank system directly.</p>
 
 ![](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UseCaseDiagramPMSystem.png)
 
-<p>Comment. A landlord actor is absent in the diagram because for now will not use PM system, but only get rent payment from the Bank system directly.</p>
 <p>Considering that 2 use-cases were omitted for the sake of simplicity:</p>
 <ol>
 <li>User Login/Logout. Potential PM system users as property manager, facility manager, tenants, utility services will be registered in a system by system administrator. Registered users will log in to the system.</li>
@@ -48,7 +48,7 @@ Comment 3: property manager has a right to see all tenants' rent payments, but t
 **_Let`s describe what is going on in use-cases_***
 ## Scenario 1. Use-case "Process Object Issue"
 <ol>
-<li>**Primary Actor**: facility manager initiates the use-case processing</li>
+<li><b>Primary Actor</b>: facility manager initiates the use-case processing</li>
 <li>**Stakeholders and Interests***: facility manager wants to do an object<li>
 <li>**Precondition**:<li>
 <li>**Minimal guarantee**:<li>
