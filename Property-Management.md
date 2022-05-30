@@ -34,6 +34,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Domain processes mixed with actors viz. Use-case diagram.
 **_Let`s mix processes with actors and reflect them in a diagram._**
+<p><b>Abbreviation</b>. Further write instead word "use-case" in abbreviated form "UC" with its cardinal number after the hyphen.</p>
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
@@ -46,8 +47,8 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Scenarios (process details)
-**_Let`s describe what is going on in use-cases_***
-## Scenario 1. Use-case "Process Object Issue"
+**_Let`s describe what is going on in use-cases_**
+## Scenario 1. UC-5 "Process Object Issue"
 <ol>
 <li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
 <li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(use-case №4). Facility manager open new repair/improvement request, click "Process" button. PM system change the request status to "In process" and give access to add requests to utility services</li>
@@ -65,9 +66,19 @@ A building can be repaired or improved by utility or facility services(any infor
 </li>
 </ol>
 
-# Domain processes steps and data
-**_Let`s describe each domain process details(remember 1 use-case is 1 process)_**
-## Use-case NAME
+<table>
+  <tr>
+    <th>Month</th>
+    <th>Savings</th>
+  </tr>
+  <tr>
+    <td>January</td>
+    <td>$100</td>
+  </tr>
+</table>
+
+# Domain processes steps details.
+## UC-5 "Process Object Issue"
 ### Activity diagram
 ### Functional test kit
 ### Component diagram
