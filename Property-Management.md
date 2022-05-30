@@ -51,7 +51,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>Check Access Rights. PM system will check a user rights before give an ability to access each use-case, except  use-cases</li>
 </ol>
 
-# Scenarios (process details)
+# Domain process details viz. Scenarios.
 **_Let`s describe what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
 <ol>
@@ -70,6 +70,10 @@ A building can be repaired or improved by utility or facility services(any infor
    </li>
   </ol>
 </li>
+<li> Main success scenario variations:
+ 1a. Submitted data is incomplete:
+ 1a1. Insurance company requests missing information
+ 1a2. Claimant supplies missing information</li>
 </ol>
 
 <table>
