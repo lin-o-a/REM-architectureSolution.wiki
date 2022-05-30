@@ -54,7 +54,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain process details viz. Scenarios.
 **_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
-<ol>
+<ul>
 <li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
 <li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(use-case №4). Facility manager open new repair/improvement request, click "Process" button. PM system give access to new fields.</li>
 <li><b>Main success scenario</b>:
@@ -74,7 +74,7 @@ A building can be repaired or improved by utility or facility services(any infor
  1a. Submitted data is incomplete:
  1a1. Insurance company requests missing information
  1a2. Claimant supplies missing information</li>
-</ol>
+</ul>
 
 <table>
   <tr>
