@@ -35,7 +35,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain processes mixed with actors viz. Use-case diagram.
 **_Let`s mix processes with actors and reflect them in a diagram._**
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
-<p><b>Comment 2</b>. A landlord actor is absent in the diagram because for now will not use PM system, but only get rent payment from the Bank system directly.</p>
+<p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
 ![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/PMsystemUseCaseDiagram.png)
 
@@ -52,16 +52,16 @@ A building can be repaired or improved by utility or facility services(any infor
 <li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
 <li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(use-case №4). Facility manager open new repair/improvement request, click "Process" button. PM system change the request status to "In process" and give access to add requests to utility services</li>
 <li><b>Main success scenario</b>:
-  <ul>
-   <li>Facility manager add new application, fill considering BR 1, save the request to a utility service</li>
-   <li>Utility service manager sends a response with an agreement to repair or improve and object or object group</li>
-   <li>Utility service manager after repair/improvement is done, changes the request status to "In review"</li>
+  <ol>
+   <li>Facility manager adds new application, fill considering BR 1, save the request to a utility service</li>
+   <li>Utility service staff sends a response with an agreement to repair or improve and object or object group</li>
+   <li>Utility service staff after repair/improvement is done, changes the request status to "In review"</li>
    <li>PM system sends a notification about request status change to the facility manager</li>
-   <li>Facility manager review repair/improvement, if it`s OK, then changes the request status to "Done".</li>
+   <li>Facility manager reviews repair/improvement, if it`s OK, then changes the request status to "Done".</li>
    <li>PM system sends notifications to property manager and the tenant that the request was done.</li>
    <li>If property manager and tenant have confirmed that request was done successfully, then property manager changes the request status to "Close". 
    </li>
-  </ul>
+  </ol>
 </li>
 </ol>
 
