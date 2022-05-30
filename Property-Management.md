@@ -78,8 +78,12 @@ A building can be repaired or improved by utility or facility services(any infor
     <th>Description</th>
   </tr>
   <tr>
-    <td>BR-1</td>
-    <td>Deadline fields. Deadline start date can start from day of a request creation or later. Deadline end date can end in start date or later or be undefiend.</td>
+    <td>BR-1. Deadline fields.</td>
+    <td>Deadline start date can start from day of a request creation or later. Deadline end date can end in start date or later or be undefiend.</td>
+  </tr>
+<tr>
+    <td>BR-1. Application fields.</td>
+    <td>Each application consists of 4 fields: description of what utility service staff is asked to repair/improve; work deadline Date type period; utility service chosen from a list; work request state(new/is processing by utility service/done/closed)</td>
   </tr>
 </table>
 
