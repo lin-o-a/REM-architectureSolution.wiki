@@ -1,23 +1,38 @@
 Please, for an architecture solution check https://docs.google.com/document/d/15Y0n3NBqntdErlllyNTVIGYxpsPf1b4lv9WhWq_R5Xk/edit?usp=sharing
 Because the current solution is in the designing process.
 
-# Concept
-**_Get it from my analyst_**
-<p>The client wants <strong>to document</strong> buildings and building groups. A building or building group is called an object. Such an object can be <strong>repaired</strong>. There is a need <strong>to document</strong> the act of repairing and its stages. Also should be <strong>collected</strong> utility services(who/what/when repair/installed/improved in object infrastructure). The objects are <strong>owned</strong> by landlords. In such objects <strong>live, work</strong> tenants who <strong>pay</strong> rent. The property managers <strong>care</strong> about in-time object owner billing and also <strong>account</strong> repairing acts, commissioning, and payment of utility services. Also, there is a need <strong>to find</strong> object repairing acts. Everything should be documented.</p>
+Brief description.
+This is an architecture solution for a property management system(PM system) that a client wants to get.
 
-# Functional Requirements
-**_After a talk with a client/an analyst => describe in a unified and structured way what abilities a system needs to provide:_**
+# User story
+<p>The client wants to account for buildings and building groups' information; their landlords and tenants.
+The tenants pay rent for living there(should be accounted for).
+A building can be repaired or improved by utility or facility services(any information should be accounted for).
+Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.
+Comment 2: In property management, a building is called an object, thus in a system should be this term.
+Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.
+</p>
+
+# Domain processes
+**_Let`s extract processes from the User story_**
 <ol>
-<li>To have the ability to account object information</li>
-<li>To automate the process of property requests collecting and management.</li>
-<li>To automate the process of rental payment collecting.</li>
-<li>To have the ability to search through all objects and related data.</li>
+<li>Account of objects, landlords, tenants</li>
+<li>Account of object issues(e.g. repairings, improvements)</li>
+<li>Account (including calculations) of object payments</li>
 </ol>
-<details>
-<summary>Comments:</summary>
+
+# Domain processes actors
+**_Let`s extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I`ve get the list based on a talk with the analyst and the client_**
 <ol>
-<li>the verbs "to document, to collect, to care" were substituted with a verb in a unified form "to account" and also, the verb "to find" - with "to search", because we need to limit a task of finding smth to a search (was checked in Cambridge dictionary).</li> <li>About the forth requirement. There is a need to account for information about the utility services commissioning and payment processes. These processes according to the domain are parts of an object repairing process and thus are encapsulated in a repairing information account requirement.</li> <li>About the sixth requirement. It was revealed that the client wants to search through all object information rather than only repairing acts because it will speed up the acts of collecting and management</li></ol>
-</details>
+<li>Property manager (e.g. uses PM system to account objects and their information).</li>
+<li>Facility manager (e.g. does a request to repair something or review the repair results).</li>
+<li>Tenant.</li>
+<li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
+</ol>
+
+# Use-case diagram
+**_Let`s mix processes with actors and reflect them in a diagram_**
+
 
 # Use-case diagram
 **_Let`s extract domain processes from functional requirements, find each process subjects(e.g. users), and represent processes with their subjects: (1 use-case is 1 process)_**
