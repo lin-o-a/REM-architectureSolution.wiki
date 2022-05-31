@@ -59,7 +59,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s) or object group repair or infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue, clicks "Process" button. PM system gives an access to utility service application list.</p>
 <p><b>Main success scenario</b>:</p>
   <ol>
-     <li>Facility manager adds issue information considering BR and including repair/improvement application(s).</li>
+     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3 and including repair/improvement application(s).</li>
      <li>Facility manager saves updated issue.</li>
      <li>Facility manager sends application(s) request(s) to utility services.</li>
      <li>PM system changes the request(s) and issue statuses to "In process".</li>
