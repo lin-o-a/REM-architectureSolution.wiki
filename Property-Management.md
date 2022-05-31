@@ -52,7 +52,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>Check Access Rights. PM system will check a user rights before give an ability to access each use-case, except  use-cases</li>
 </ol>
 
-# Domain process details viz. Scenarios.
+# Use-case actions viz. Scenarios
 **_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
