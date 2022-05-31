@@ -59,7 +59,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s) or object group repair or infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue, clicks "Process" button. PM system gives an access to utility service application list.</p>
 <p><b>Main success scenario</b>:</p>
   <ol>
-     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3 and including repair/improvement application(s).</li>
+     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3, BR-4 and including repair/improvement application(s).</li>
      <li>Facility manager saves updated issue.</li>
      <li>Facility manager sends application(s) request(s) to utility services.</li>
      <li>PM system changes the request(s) and issue statuses to "In process".</li>
@@ -112,14 +112,18 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>BR-1</td>
-    <td>Issue consists of fields(creation date, deadlines, object/object group address, description, attachments) and application list(consists of Id, description, utility service, deadline, request status)</td>
+    <td>Issue consists of fields(creation date, deadlines, object/object group address, description), attachment list, application list(consists of Id, description, utility service, deadline, request status)</td>
   </tr>
   <tr>
-    <td>BR-2. Object/Object group address</td>
+    <td>BR-2. Attachment list</td>
+    <td>Consists of 3 categories: WORD type documents(doc., xlsx), images(photos of repaired/improved things), sounds(e.g. voice notes).
+  </tr>
+  <tr>
+    <td>BR-3. Object/Object group address</td>
     <td>Consists of object/object group city, street, number, apartment number(if needed). Format e.g. City, Street Number, apt. apartment number i.e. "Kyiv, Stritenska, 4, apt. 17".
   </tr>
   <tr>
-    <td>BR-3. Deadlines</td>
+    <td>BR-4. Deadlines</td>
     <td>Deadline start date can be equal to a request creation date or later date. Deadline end date can be equal to start date or to later or be undefiend.  
   </tr>
 </table>
