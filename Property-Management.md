@@ -11,7 +11,7 @@ This is an architecture solution for a property management system(PM system) tha
 </ul>
 
 # User story
-<p>The client wants to account for buildings and building groups' information, their landlords, and tenants.
+<p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
@@ -31,11 +31,11 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let's extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I've get the list based on a talk with the analyst and the client_**
 <ol>
 <li>Landlord.</li>
-<li>Property manager (e.g. uses PM system to account objects and their information).</li>
-<li>Facility manager (e.g. does a request to repair something or review the repair results).</li>
+<li>Property manager (e.g. does an account of object).</li>
+<li>Facility manager (e.g. does a request to repair/improve something or review the repair/improvement results).</li>
 <li>Tenant.</li>
 <li>Bank system (e.g. shares rent payment information)</li>
-<li> Utility service staff (e.g. repair or improve an object or object group)</li>
+<li>Utility service staff (e.g. repair or improve an object or object group)</li>
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
@@ -59,7 +59,9 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Precondition</b>: property or facility manager has registered an issue about object(s) or object group repair or infrastructure improvement(UC-4). Facility manager open new repair/improvement issue, click "Process" button. PM system give access to utility service application list.</p>
 <p><b>Main success scenario</b>:</p>
   <ol>
-     <li>Facility manager add issue information considering BR and including repair/improvement application(s), save the application(s), send application(s) request(s) to utility services.</li>
+     <li>Facility manager adds issue information considering BR and including repair/improvement application(s).</li>
+     <li>Facility manager saves updated issue.</li>
+     <li>Facility manager sends application(s) request(s) to utility services.</li>
      <li>PM system changes the request(s) and issue statuses to "In process".</li>
      <li>PM system notifies the tenant about issue status change.</li>
      <li>Utility service staff sends a response with an agreement to repair or improve and object or object group.</li>
@@ -72,8 +74,35 @@ A building can be repaired or improved by utility or facility services(any infor
   </ol>
   <p>Main scenario variations:</p>
   <ul>
-    <li>4a1. Utility service staff sends a response with a cancellation and notifies that they do not provide repair/improvement services that described in the application.</li>
-    <li>4a2. Facility manager changes utility service in the application to another, then returns to step 4.</li>
+    <li>2a. Facility manager does not save an issue, because e.g. Internet connection was interrupted or PM system was closed
+      <ul>
+        <li>2a1. PM system saves automatically the issue as a draft.</li>
+      </ul>
+    </li>
+    <li>2b. Facility manager (instead saving) cancelling changes to an issue
+      <ul>
+        <li>2b1. PM system closes an issue.</li>
+        <li>2b2. PM system opens a request list page.</li>
+      </ul>
+    </li>
+    <li>3a. Facility manager does not send issue requests to utility services.
+      <ul>
+        <li>3a1. PM system saves automatically the issue as a draft.</li>
+        <li>3a2. PM system closes an issue draft.</li>
+        <li>3a3. PM system opens a request list page.</li>
+      </ul>
+    </li>
+    <li>6a. Utility service staff sends a response with a cancellation and notifies that they do not provide repair/improvement services that described in the application.
+      <ul>
+        <li>6a1. Facility manager changes utility service in the application to another one, then returns to step 4.</li>
+      </ul>
+    </li>
+    <li>6b. Utility service does not responds.
+      <ul>
+        <li>6b1. Facility manager changes utility service in the application to another one, then return to step 4.</li>
+      </ul>
+    </li>
+
   </ul>
 
 <table>
@@ -100,6 +129,7 @@ A building can be repaired or improved by utility or facility services(any infor
 ### UI concept
 **_Let`s visualize a scenario in UI concept_**
 ![UI Concept](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg)
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="100px" height="100px">
 
 ### Activity diagram
 **_Let`s reflect textual and visualized scenario with its business rules in activity diagram_**
