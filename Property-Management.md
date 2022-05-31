@@ -112,7 +112,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>BR-1</td>
-    <td>Issue consists of fields(creation date, deadlines, object/object group address, description), attachment list, application list(consists of Id, description, utility service, deadline, request status)</td>
+    <td>Issue consists of fields(creation date, deadlines, object/object group address, description), attachment list, task list(consists of Id, description, implementer(utility service), deadline, request status)</td>
   </tr>
   <tr>
     <td>BR-2. Attachment list</td>
