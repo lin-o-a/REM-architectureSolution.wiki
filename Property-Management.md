@@ -17,6 +17,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
+<p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 
 # Domain processes
 **_Let`s extract processes from the User story_**
@@ -38,7 +39,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
-# Domain processes and actors viz. Use-case diagram.
+# Domain processes + actors viz. Use-case diagram.
 **_Let`s mix processes with actors and reflect them in a diagram._**
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
@@ -54,27 +55,26 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain process details viz. Scenarios.
 **_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
-<ul>
-<li><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</li>
-<li><b>Precondition</b>: property or facility manager has registered a request on an object(s) or object group about its repair or infrastructure improvement(UC-4). Facility manager open new repair/improvement request, click "Process" button. PM system give access to new fields.</li>
-<li><b>Main success scenario</b>:
+<p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
+<p><b>Precondition</b>: property or facility manager has registered an issue about object(s) or object group repair or infrastructure improvement(UC-4). Facility manager open new repair/improvement issue, click "Process" button. PM system give access to utility service application list.</p>
+<p><b>Main success scenario</b>:</p>
   <ol>
-   <li>Facility manager edits description; adds applications and fill them considering BR-1, BR-2, BR-3; save the request.</li>
-   <li>PM system changes the request status to "In process"</li>
-   <li>Utility service staff sends a response with an agreement to repair or improve and object or object group</li>
-   <li>Utility service staff after repair/improvement is done, changes the request status to "In review"</li>
-   <li>PM system sends a notification about request status change to the facility manager</li>
-   <li>Facility manager reviews repair/improvement, if it`s OK, then changes the request status to "Done".</li>
-   <li>PM system sends notifications to property manager and the tenant that the request was done.</li>
-   <li>If property manager and tenant have confirmed that request was done successfully, then property manager changes the request status to "Close". 
-   </li>
+     <li>Facility manager add issue information considering BR and including repair/improvement application(s), save the application(s), send application(s) request(s) to utility services.</li>
+     <li>PM system changes the request(s) and issue statuses to "In process".</li>
+     <li>PM system notifies the tenant about issue status change.</li>
+     <li>Utility service staff sends a response with an agreement to repair or improve and object or object group.</li>
+     <li>Utility service staff after repair/improvement is done, changes the request status to "In review".</li>
+     <li>PM system sends a notification about request status change to the facility manager.</li>
+     <li>Facility manager reviews repair/improvement, if it`s OK, then changes the request and issue statuses to "Done".</li>
+     <li>PM system sends notifications to property manager and the tenant that the request was done.</li>
+     <li>If property manager and tenant have confirmed that request was done successfully, then property manager changes the request status to "Close". 
+     </li>
   </ol>
-</li>
-<li> Main success scenario variations:
- 1a. Submitted data is incomplete:
- 1a1. Insurance company requests missing information
- 1a2. Claimant supplies missing information</li>
-</ul>
+  <p>Main scenario variations:</p>
+  <ul style="list-style: none;">
+    <li>4a1. Utility service staff sends a response with a cancellation and notifies that they do not provide repair/improvement services that described in the application.</li>
+    <li>4a2. Facility manager changes utility service in the application to another, then returns to step 4.</li>
+  </ul>
 
 <table>
   <tr>
@@ -82,12 +82,16 @@ A building can be repaired or improved by utility or facility services(any infor
     <th>Description</th>
   </tr>
   <tr>
-    <td>BR-1. Deadline fields.</td>
-    <td>Deadline start date can start from day of a request creation or later. Deadline end date can end in start date or later or be undefiend.</td>
+    <td>BR-1</td>
+    <td>Issue consists of fields(description, object/object group address, creation date, deadlines) and application list(consists of Id, description, utility service, deadline, request status)</td>
   </tr>
-<tr>
-    <td>BR-1. Application fields.</td>
-    <td>Each application consists of 4 fields: description of what utility service staff is asked to repair/improve; work deadline Date type period; utility service chosen from a list; work request state(new/is processing by utility service/done/closed)</td>
+  <tr>
+    <td>BR-2. Object/Object group address</td>
+    <td>Consists of object/object group city, street, number, apartment number(if needed). Format e.g. City, Street Number, apt. apartment number i.e. "Kyiv, Stritenska, 4, apt. 17".
+  </tr>
+  <tr>
+    <td>BR-3. Deadlines</td>
+    <td>Deadline start date can be equal to a request creation date or later date. Deadline end date can be equal to start date or to later or be undefiend.  
   </tr>
 </table>
 
