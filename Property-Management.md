@@ -71,7 +71,7 @@ A building can be repaired or improved by utility or facility services(any infor
      </li>
   </ol>
   <p>Main scenario variations:</p>
-  <ul style="list-style: none;">
+  <ul>
     <li>4a1. Utility service staff sends a response with a cancellation and notifies that they do not provide repair/improvement services that described in the application.</li>
     <li>4a2. Facility manager changes utility service in the application to another, then returns to step 4.</li>
   </ul>
@@ -99,6 +99,8 @@ A building can be repaired or improved by utility or facility services(any infor
 ## UC-5 "Process Object Issue"
 ### UI concept
 **_Let`s visualize a scenario with its business rules in UI concept_**
+![UI Concept](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg)
+
 ### Activity diagram
 **_Let`s reflect textual and visualized scenario with its business rules in activity diagram_**
 ### Entity-Relationship diagram
