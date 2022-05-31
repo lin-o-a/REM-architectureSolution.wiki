@@ -98,7 +98,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain process steps in details.
 ## UC-5 "Process Object Issue"
 ### UI concept
-**_Let`s visualize a scenario with its business rules in UI concept_**
+**_Let`s visualize a scenario in UI concept_**
 ![UI Concept](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg)
 
 ### Activity diagram
