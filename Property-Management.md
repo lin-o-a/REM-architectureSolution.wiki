@@ -159,10 +159,10 @@ A building can be repaired or improved by utility or facility services(any infor
     <td></td>
   </tr>
 </table>
-### Component diagram
 
-# Final component diagram
-<ul>Component implementation priorities</ul>
+# Component diagram
+**_Let`s categorize domain processes in a tree view_**
+**_Let`s factorize and decompose processes into components_**
 
 # Technical solution
 **_ _**
