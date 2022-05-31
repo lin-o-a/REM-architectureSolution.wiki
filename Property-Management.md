@@ -52,7 +52,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>Check Access Rights. PM system will check a user rights before give an ability to access each use-case, except  use-cases</li>
 </ol>
 
-# Use-case actions viz. Scenarios
+# Use-case details viz. Scenarios
 **_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
@@ -124,20 +124,20 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-# Domain process steps in details.
+# Scenarios details
 ## UC-5 "Process Object Issue"
 ### UI concept
 **_Let`s visualize a scenario in UI concept_**
-
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="63%" height="43%">
 
 ### Activity diagram
-**_Let`s reflect textual and visualized scenario with its business rules in the activity diagram_**
+**_Let`s reflect textual scenario with its business rules in the activity diagram_**
 
 ### Entity-Relationship diagram
-**_Let`s extract from the activity diagram entities that have values for PM system stakeholders(incl. actors)_**
+**_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
 
-### Functional test kit
+
+### Scenario functional test kit
 **_Let`s reflect activity and entity-relationship diagrams in functional tests_**
 <table>
   <tr>
