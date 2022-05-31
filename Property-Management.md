@@ -129,10 +129,11 @@ A building can be repaired or improved by utility or facility services(any infor
 ### UI concept
 **_Let`s visualize a scenario in UI concept_**
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="60%" height="40%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="63%" height="43%">
 
 ### Activity diagram
 **_Let`s reflect textual and visualized scenario with its business rules in activity diagram_**
+
 ### Entity-Relationship diagram
 ### Functional test kit
 **_Let`s reflect activity and entity-relationship diagrams in functional tests_**
