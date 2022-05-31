@@ -132,9 +132,11 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="63%" height="43%">
 
 ### Activity diagram
-**_Let`s reflect textual and visualized scenario with its business rules in activity diagram_**
+**_Let`s reflect textual and visualized scenario with its business rules in the activity diagram_**
 
 ### Entity-Relationship diagram
+**_Let`s extract from the activity diagram entities that have values for PM system stakeholders(incl. actors)_**
+
 ### Functional test kit
 **_Let`s reflect activity and entity-relationship diagrams in functional tests_**
 <table>
