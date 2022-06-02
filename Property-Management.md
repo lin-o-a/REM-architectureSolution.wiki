@@ -19,13 +19,17 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 
-# Domain processes
+# Requirements
 **_Let`s extract processes from the User story_**
 <ol>
-  <li>Account of objects, landlords, tenants</li>
-  <li>Account of object issues(e.g. repairings, improvements)</li>
-  <li>Account (including calculations) of object payments</li>
+  <li>To have an ability to account of objects, landlords, tenants</li>
+  <li>To have an ability to account of object issues(e.g. repairings, improvements)</li>
+  <li>To have an ability to account (including calculations) of object payments</li>
 </ol>
+
+# Domain processes
+**_Let`s describe processes that fulfill requirements._**
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
 
 # Domain actors
 **_Let's extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I've get the list based on a talk with the analyst and the client_**
@@ -39,10 +43,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
-# Domain processes + actors viz. Requirements with process and UML Use-case diagrams.
-**_Let`s describe processes that fulfill requirements._**
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
-
+# Domain processes + actors viz. Use-case diagram
 **_Let`s mix processes with actors who take parts in these processes and reflect them in a diagram._**
 <p>Comment 1. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p>Comment 2. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
