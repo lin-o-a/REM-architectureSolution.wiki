@@ -20,7 +20,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 
 # Requirements
-**_Let`s extract processes from the User story_**
+**_Let`s extract requirements from the User story_**
 <ol>
   <li>To have an ability to account of objects, landlords, tenants</li>
   <li>To have an ability to account of object issues(e.g. repairings, improvements)</li>
@@ -29,7 +29,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Domain processes
 **_Let`s describe processes that fulfill requirements._**
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="43%" height="63%">
 
 # Domain actors
 **_Let's extract processes subjects from the User story. Subject - is a person or external system who takes part in a process. I've get the list based on a talk with the analyst and the client_**
