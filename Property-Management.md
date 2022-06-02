@@ -33,7 +33,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="48%" height="68%">
 
 # Domain actors
-**__Let's extract processes subjects from the User story.__**
+**_Let's extract processes subjects from the User story._**
 <p>Comment 1. Subject - is a person or external system who takes part in a process.</p>
 <p>Comment 2. I've created the list based on a talk with the analyst and the client</p>
 <ol>
@@ -47,7 +47,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Domain processes + actors viz. Use-case diagram
-**_Let`s combine processes with actors and reflect the combination in a diagram._**
+**_Let's combine processes with actors and reflect the combination in a diagram._**
 <p>Comment 1. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p>Comment 2. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
@@ -60,12 +60,13 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Use-cases details viz. Scenarios
-**_Let`s describe in a textual form what is going on in use-cases_**
+**_Let`s describe in a textual form what is going on in use-cases._**
 <p>Comment 1. Connection between use-case and scenario:</p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseScenario.png" width="60%" height="40%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseScenario.png" width="45%" height="30%"/>
 
 <p>Comment 2. Main scenario can have another variations, rather then documented here. It depends on customer requirements.</p>
+
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
 <p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and begin to process it. PM system gives an access to utility service application list.</p>
@@ -131,7 +132,7 @@ A building can be repaired or improved by utility or facility services(any infor
 ### UI concept
 **_Let`s visualize a scenario in UI concept_**
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="63%" height="43%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="50%" height="35%">
 
 ### Activity diagram
 **_Let`s decompose scenario steps_**
