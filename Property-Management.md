@@ -42,7 +42,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain processes + actors viz. Use-case diagram.
 **_Let`s describe processes that fulfill requirements._**
 <p>Comment 1. Process is called a function(2nd column)</p>
-<p><b>Comment 2. Some processes were added during the diagram conducting and reading domain articles/books.</p>
+<p>Comment 2. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
 
 **_Let`s mix processes with actors who take parts in these processes and reflect them in a diagram._**
