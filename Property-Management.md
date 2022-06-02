@@ -30,7 +30,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Domain processes
 **_Let`s describe processes that fulfill requirements._**
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="48%" height="68%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="50%" height="70%">
 
 # Domain actors
 **_Let's extract processes subjects from the User story._**
@@ -63,7 +63,7 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let`s describe in a textual form what is going on in use-cases._**
 <p>Comment 1. Connection between use-case and scenario:</p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseScenario.png" width="45%" height="30%"/>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseScenario2.png" width="45%" height="30%"/>
 
 <p>Comment 2. Main scenario can have another variations, rather then documented here. It depends on customer requirements.</p>
 
