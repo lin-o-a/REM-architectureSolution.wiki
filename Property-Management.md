@@ -29,6 +29,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Domain processes
 **_Let`s describe processes that fulfill requirements._**
+
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="43%" height="63%">
 
 # Domain actors
