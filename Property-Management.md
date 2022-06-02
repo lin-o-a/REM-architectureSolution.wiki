@@ -54,6 +54,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Use-case details(actions) viz. Scenarios
 **_Let`s describe in a textual form what is going on in use-cases_**
+<p>Comment. Main scenario can have another variations, rather then documented here. It depends on customer requirements.</p>
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
 <p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and begin to process it. PM system gives an access to utility service application list.</p>
@@ -91,8 +92,6 @@ A building can be repaired or improved by utility or facility services(any infor
     </li>
   </ul>
 
-<p>There are will be much more variations depending on requirements. But now there is an aim to show how the architecture solution can be built</p>
-
 <table>
   <tr>
     <th>Business Rule</th>
@@ -124,11 +123,12 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="63%" height="43%">
 
 ### Activity diagram
+**_Let`s decompose scenario steps_**
+
 **_Let`s reflect textual scenario with its business rules in the activity diagram_**
 
 ### Entity-Relationship diagram
 **_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
-
 
 ### Scenario functional test kit
 (Black-box and white-box tests)
@@ -159,6 +159,7 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let`s factorize and decompose processes into components_**
 
 # Technical solution
+**_Let`s translate scenario steps to code_**
 **_ _**
 ## Component name
 ### Sequence diagram
