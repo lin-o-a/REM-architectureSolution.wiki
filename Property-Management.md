@@ -143,6 +143,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 
 ### Scenario functional test kit
+(Black-box and white-box tests)
 **_Let`s reflect activity and entity-relationship diagrams in functional tests_**
 <table>
   <tr>
@@ -176,5 +177,4 @@ A building can be repaired or improved by utility or facility services(any infor
 **_ _**
 ### State diagram
 ### Class diagram
-### Unit test kit
 ### Code blueprint
