@@ -41,7 +41,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Domain processes + actors viz. Use-case diagram.
 **_Let`s describe parts of the processes._**
-![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg
+![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg)
 
 **_Let`s mix processes with actors and reflect them in a diagram._**
 <p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
