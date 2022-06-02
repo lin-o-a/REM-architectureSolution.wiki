@@ -39,21 +39,20 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
-# Domain processes + actors viz. Use-case diagram.
+# Domain processes + actors viz. Requirements with process and UML Use-case diagrams.
 **_Let`s describe processes that fulfill requirements._**
-<p>Comment 1. Process is called a function(2nd column)</p>
-<p>Comment 2. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
 
 **_Let`s mix processes with actors who take parts in these processes and reflect them in a diagram._**
-<p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
+<p>Comment 1. Some processes were added during the diagram conducting and reading domain articles/books.</p>
+<p>Comment 2. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
 ![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseDiagram.png)
 
 <p>Considering that 2 use-cases were omitted for the sake of simplicity:</p>
 <ol>
 <li>User Login/Logout. Potential PM system users as property manager, facility manager, tenants, utility services will be registered in a system by system administrator. Registered users will log in to the system.</li>
-<li>Check Access Rights. PM system will check a user rights before give an ability to access each use-case, except  use-cases</li>
+<li>Check Access Rights. PM system check a user rights before give an ability to access almost each use-case.</li>
 </ol>
 
 # Use-case details(actions) viz. Scenarios
