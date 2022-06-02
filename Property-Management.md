@@ -56,54 +56,42 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let`s describe in a textual form what is going on in use-cases_**
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
-<p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s) or object group repair or infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue, clicks "Process" button. PM system gives an access to utility service application list.</p>
+<p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and begin to process it. PM system gives an access to utility service application list.</p>
 <p><b>Main success scenario</b>:</p>
   <ol>
-     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3, BR-4 and including repair/improvement application(s).</li>
-     <li>Facility manager saves updated issue.</li>
-     <li>Facility manager sends application(s) request(s) to utility services.</li>
-     <li>PM system changes the request(s) and issue statuses to "In process".</li>
-     <li>PM system notifies the tenant about issue status change.</li>
-     <li>Utility service staff sends a response with an agreement to repair or improve and object or object group.</li>
-     <li>Utility service staff after repair/improvement is done, changes the request status to "In review".</li>
-     <li>PM system sends a notification about request status change to the facility manager.</li>
-     <li>Facility manager reviews repair/improvement, if it`s OK, then changes the request and issue statuses to "Done".</li>
-     <li>PM system sends notifications to property manager and the tenant that the request was done.</li>
-     <li>If property manager and tenant have confirmed that request was done successfully, then property manager changes the request status to "Close". 
-     </li>
+     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3, BR-4 and including repair/improvement task(s).</li>
+     <li>Facility manager sends a request with task application to a utility service staff.</li>
+     <li>Utility service staff sends a positive response with an agreement to do the task(and take it to work).</li>
+     <li>PM system notifies the participants of the issue that task is taken to work.</li>
+     <li>Utility service staff after repair/improvement is done attaches documents with results descriptions.</li>
+     <li>Utility service notifies the facility manager that task is done before deadline day.</li>
+     <li>Facility manager makes a review of results.</li>
+     <li>Facility manager if results are OK, then close the task.</li>
+     <li>Facility manager if there are no need to add/wit for/review other tasks of the issue, then closes the issue.</li>
+     <li>PM system notifies the initiator of the issue that issue is done and closed.</li>
   </ol>
   <p>Main scenario variations:</p>
   <ul>
-    <li>2a. Facility manager does not save an issue, because e.g. Internet connection was interrupted or PM system was closed
+    <li>2a. Facility manager sends the request, but it does not reach the utility service, because e.g. Internet connection was interrupted or PM system unexpectedly has closed.
       <ul>
-        <li>2a1. PM system saves automatically the issue as a draft.</li>
+        <li>2a1. PM system notifies Facility manager that the request wasn`t send</li>
+        <li>2a1. PM system sends the request again when an Internet connection is recovered.</li>
       </ul>
     </li>
-    <li>2b. Facility manager (instead saving) cancelling changes to an issue
+    <li>3a. Utility service staff sends a negative response on tasks doing
       <ul>
-        <li>2b1. PM system closes an issue.</li>
-        <li>2b2. PM system opens a request list page.</li>
+        <li>3a1. Facility manager changes utility service to another one.</li>
+        <li>3a2. Facility manager repeats step 2, but with changed utility service</li>
       </ul>
     </li>
-    <li>3a. Facility manager does not send issue requests to utility services.
+    <li>6a. Utility service staff does not notify the facility manager.
       <ul>
-        <li>3a1. PM system saves automatically the issue as a draft.</li>
-        <li>3a2. PM system closes an issue draft.</li>
-        <li>3a3. PM system opens a request list page.</li>
+        <li>6a1. Facility manager sends a request about work progress.</li>
       </ul>
     </li>
-    <li>6a. Utility service staff sends a response with a cancellation and notifies that they do not provide repair/improvement services that described in the application.
-      <ul>
-        <li>6a1. Facility manager changes utility service in the application to another one, then returns to step 4.</li>
-      </ul>
-    </li>
-    <li>6b. Utility service does not responds.
-      <ul>
-        <li>6b1. Facility manager changes utility service in the application to another one, then return to step 4.</li>
-      </ul>
-    </li>
-
   </ul>
+
+<p>There are will be much more variations depending on requirements. But now there is an aim to show how the architecture solution can be built</p>
 
 <table>
   <tr>
