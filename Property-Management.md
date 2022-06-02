@@ -40,11 +40,11 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Domain processes + actors viz. Use-case diagram.
-**_Let`s describe use-case processes._**
-![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg)
+**_Let`s describe processes that fulfill requirements._**
+<p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.jpg" width="43%" height="63%">
 
 **_Let`s mix processes with actors who take parts in these processes and reflect them in a diagram._**
-<p><b>Comment 1</b>. Some processes were added during the diagram conducting and reading domain articles/books.</p>
 <p><b>Comment 2</b>. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
 
 ![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseDiagram.png)
