@@ -80,8 +80,8 @@ A building can be repaired or improved by utility or facility services(any infor
      <li>Utility service notifies the facility manager that task is done before deadline day.</li>
      <li>Facility manager makes a review of results.</li>
      <li>Facility manager if results are OK, then close the task.</li>
-     <li>Facility manager if there are no need to add/wit for/review other tasks of the issue, then closes the issue.</li>
-     <li>PM system notifies the initiator of the issue that issue is done and closed.</li>
+     <li>Facility manager if there are no need to add other task to the issue, then closes the issue.</li>
+     <li>PM system notifies the initiator(tenant or property manager) of the issue that issue is done and closed.</li>
   </ol>
   <p>Main scenario variations:</p>
   <ul>
