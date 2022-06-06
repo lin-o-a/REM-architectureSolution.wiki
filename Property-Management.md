@@ -32,7 +32,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="50%" height="70%">
 
-# Domain actors
+# Process actors
 **_Let's extract processes subjects from the User story._**
 <p>Comment 1. Subject - is a person or external system who takes part in a process.</p>
 <p>Comment 2. I've created the list based on a talk with the analyst and the client</p>
