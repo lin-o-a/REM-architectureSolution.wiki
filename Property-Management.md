@@ -138,9 +138,9 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Activity diagram has information about step(activity) sub-steps(actions) and step description of why it was executed or what conditions PM system has before the execution.</p>
 <p>Comment. Remember about preconditions described in the scenario. Before Process object issue execution the facility manager opens an issue and changes it`s status to "Processing".</p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessObjectIssueActivityDiagram.png" width="50%" height="35%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessObjectIssueActivityDiagram.png">
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessTaskActivityDiagram.png" width="50%" height="35%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessTaskActivityDiagram.png">
 
 ### Entity-Relationship diagram
 **_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
@@ -161,7 +161,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment. Important entity as Address is added to a diagram with related City, Street entities, because addresses are used in different processes and needs no duplication considering database normalize forms I-III.</p>
 <p>Other entities as Agreement type, etc. can be added dependent on a country or state rules. </p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png" width="50%" height="35%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
 
 ### Scenario functional test kit
 (Black-box and white-box tests)
@@ -192,9 +192,8 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let`s factorize and decompose processes into components_**
 
 # Technical solution
-**_Let`s translate scenario steps to code_**
-**_ _**
-## Component name
+**_Let`s translate activity diagram to code_**
+
 ### Sequence diagram
 **_ _**
 ### State diagram
