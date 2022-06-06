@@ -41,8 +41,8 @@ A building can be repaired or improved by utility or facility services(any infor
 <li>Property manager (e.g. does an account of object).</li>
 <li>Facility manager (e.g. does a request to repair/improve something or review the repair/improvement results).</li>
 <li>Tenant.</li>
-<li>Bank system (e.g. shares rent payment information)</li>
-<li>Utility service staff (e.g. repair or improve an object or object group)</li>
+<li>Bank system (e.g. shares rent payment information).</li>
+<li>Utility service staff (e.g. repair or improve an object or object group).</li>
 <li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
 </ol>
 
@@ -69,13 +69,12 @@ A building can be repaired or improved by utility or facility services(any infor
 
 ## Scenario 1. UC-5 "Process Object Issue"
 <p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
-<p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and begin to process it. PM system gives an access to utility service application list.</p>
+<p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and change its status to "Processing". PM system shows utility service application list.</p>
 <p><b>Main success scenario</b>:</p>
   <ol>
      <li>Facility manager adds issue information considering BR-1, BR-2, BR-3, BR-4 and including repair/improvement task(s).</li>
      <li>Facility manager sends a request with task application to a utility service staff.</li>
      <li>Utility service staff sends a positive response with an agreement to do the task(and take it to work).</li>
-     <li>PM system notifies the participants of the issue that task is taken to work.</li>
      <li>Utility service staff after repair/improvement is done attaches documents with results descriptions.</li>
      <li>Utility service notifies the facility manager that task is done before deadline day.</li>
      <li>Facility manager makes a review of results.</li>
@@ -97,9 +96,9 @@ A building can be repaired or improved by utility or facility services(any infor
         <li>3a2. Facility manager repeats step 2, but with changed utility service</li>
       </ul>
     </li>
-    <li>6a. Utility service staff does not notify the facility manager.
+    <li>5a. Utility service staff does not notify the facility manager.
       <ul>
-        <li>6a1. Facility manager sends a request about work progress.</li>
+        <li>5a1. Facility manager sends a request about work progress.</li>
       </ul>
     </li>
   </ul>
@@ -135,9 +134,11 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="50%" height="35%">
 
 ### Activity diagram
-**_Let`s decompose scenario steps_**
+**_Let`s decompose scenario "Process Object Issue" steps and represent them in the activity diagram_**
+<p>Activity diagram has information about step(activity) sub-steps(actions) and step description of why it was executed or what conditions PM system has before the execution.</p>
+<p>Comment. Remember about preconditions described in the scenario. Facility manager opens an issue and change it`s status to "Processing".</p>
 
-**_Let`s reflect textual scenario with its business rules in the activity diagram_**
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/AcitityDiagram.jpg" width="50%" height="35%">
 
 ### Entity-Relationship diagram
 **_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
