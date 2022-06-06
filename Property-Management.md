@@ -136,7 +136,7 @@ A building can be repaired or improved by utility or facility services(any infor
 ### Activity diagram
 **_Let`s decompose scenario "Process Object Issue" steps and represent them in the activity diagram_**
 <p>Activity diagram has information about step(activity) sub-steps(actions) and step description of why it was executed or what conditions PM system has before the execution.</p>
-<p>Comment. Remember about preconditions described in the scenario. Facility manager opens an issue and change it`s status to "Processing".</p>
+<p>Comment. Remember about preconditions described in the scenario. Before Process object issue execution the facility manager opens an issue and changes it`s status to "Processing".</p>
 
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessObjectIssueActivityDiagram.png" width="50%" height="35%">
 
@@ -144,6 +144,24 @@ A building can be repaired or improved by utility or facility services(any infor
 
 ### Entity-Relationship diagram
 **_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
+<p>What (un)tangible things (i.e. entities that will be future database table templates) are used in PM system?</p>
+<ol>
+  <li>Object with information about its name, description, address... To object related (in)directly other entities</li>
+  <li>Landlord of the object</li>
+  <li>Tenant of the object</li>
+  <li>Apartment that will be owned by a landlord and occupied by a tenant</li>
+  <li>Agreement about apartment renting between a landlord and a tenant</li>
+  <li>Payment information about renting, object repair or improvement, tenant debts</li>
+  <li>Issue request about object tenant repair or improvement needs</li>
+  <li>Issue about repair or improvement act that connected with payments. It can be a registered issue that was before requested by a tenant or newly created issue by a property/facility manager</li>
+  <li>Task to a specific service in which will be reflected the progress of object repair or improvement process</li>
+  <li>Utility service that will repair or improve objects</li>
+</ol>
+<p>Let`s reflect it in a diagram with relationships between the entities</p>
+<p>Comment. Important entity as Address is added to a diagram with related City, Street entities, because addresses are used in different processes and needs no duplication considering database normalize forms I-III.</p>
+<p>Other entities as Agreement type, etc. can be added dependent on a country or state rules. </p>
+
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png" width="50%" height="35%">
 
 ### Scenario functional test kit
 (Black-box and white-box tests)
