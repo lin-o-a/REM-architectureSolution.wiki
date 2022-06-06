@@ -189,7 +189,26 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Component diagram
 **_Let`s categorize domain processes in a tree view_**
-**_Let`s factorize and decompose processes into components_**
+
+<p>Component list</p>
+<ol>High-level components
+  <li>Object management.</li>
+  <li>Property ownership management including work work renting agreement.</li>
+  <li>Facility management including object repair/improvement control/operation.</li>
+  <li>Payment management is about all object payments(renting/repair/modernization).</li>
+</ol>
+
+<ol>Middle-level components
+  <li>Object management. </li>
+  <li>Property ownership management including work work renting agreement.</li>
+  <li>Facility management including object repair/improvement control/operation.</li>
+  <li>Payment management is about all object payments.</li>
+</ol>
+
+<ol>Low-level components
+  <li>Work with objects</li>
+  <li>Property ownership</li>
+</ol>
 
 # Technical solution
 **_Let`s translate activity diagram to code_**
