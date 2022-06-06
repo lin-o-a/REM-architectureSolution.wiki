@@ -138,7 +138,9 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Activity diagram has information about step(activity) sub-steps(actions) and step description of why it was executed or what conditions PM system has before the execution.</p>
 <p>Comment. Remember about preconditions described in the scenario. Facility manager opens an issue and change it`s status to "Processing".</p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/AcitityDiagram.jpg" width="50%" height="35%">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessObjectIssueAcitityDiagram.png" width="50%" height="35%">
+
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessTaskAcitityDiagram.png" width="50%" height="35%">
 
 ### Entity-Relationship diagram
 **_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
