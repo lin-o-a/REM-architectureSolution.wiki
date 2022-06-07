@@ -187,29 +187,38 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-# Component diagram
-**_Let`s categorize domain processes in a tree view_**
-
-<p>Component list</p>
-<ol>High-level components
-  <li>Object management.</li>
-  <li>Property ownership management including work work renting agreement.</li>
-  <li>Facility management including object repair/improvement control/operation.</li>
-  <li>Payment management is about all object payments(renting/repair/modernization).</li>
-</ol>
-
-<ol>Middle-level components
-  <li>Object management. </li>
-  <li>Property ownership management including work work renting agreement.</li>
-  <li>Facility management including object repair/improvement control/operation.</li>
-  <li>Payment management is about all object payments.</li>
-</ol>
-
-<ol>Low-level components
-  <li>Work with objects</li>
-  <li>Property ownership</li>
-</ol>
-
+# Component and sub-components list
+**_Comment 1. Here will be described in details components that are essential to implement "Process object issue"._**
+**_Comment 2. CRUD is a technical abbreviation to operations on data i.e. "create/read/update/delete" operations on data records from a store(e.g. database)._**
+**_Comment 3. The components represent a logical division of domain processes. In a code solution they will be represented as folders. Sub-components will be represented as classes_**
+<table>
+  <tr>
+    <th>Component Name</th>
+    <th>Description</th>
+    <th>Sub-components' Names</th>
+  </tr>
+  <tr>
+    <td>ObjectManagement</td>
+    <td>Object management</td>
+    <td>ObjectRegistration</td>
+  </tr>
+  <tr>
+    <td>PropertyOwnershipManagement</td>
+    <td>Work with renting agreements</td>
+    <td>AgreementRegistration</td>
+  </tr>
+  <tr>
+    <td>PropertyFacilityManagement</td>
+    <td>Object repair/improvement control/operation</td>
+    <td>IssueController(Register(), Get(), Save(), Delete()), IssueRegistrationService, IssueTaskService(Add(), Save(), Delete())</td>
+  </tr>
+  <tr>
+    <td>PaymentManagement</td>
+    <td>object payments(renting/repair/modernization)</td>
+    <td></td>
+  </tr>
+</table>
+  
 # Technical solution
 **_Let`s translate activity diagram to code_**
 
