@@ -162,65 +162,18 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Other entities as Agreement type, etc. can be added dependent on a country or state rules. </p>
 
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
-
-### Scenario functional test kit
-(Black-box and white-box tests)
-**_Let`s reflect activity and entity-relationship diagrams in functional tests_**
-<table>
-  <tr>
-    <th>Test Name</th>
-    <th>Step Name(is an action name)</th>
-    <th>Possible Input</th>
-    <th>Expected Output</th>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td></td>
-    <td></td>
-    <td></td>
-    <td></td>
-  </tr>
-</table>
-
-# Component and sub-components list
-**_Comment 1. Here will be described in details components that are essential to implement "Process object issue"._**
-**_Comment 2. CRUD is a technical abbreviation to operations on data i.e. "create/read/update/delete" operations on data records from a store(e.g. database)._**
-**_Comment 3. The components represent a logical division of domain processes. In a code solution they will be represented as folders. Sub-components will be represented as classes_**
-<table>
-  <tr>
-    <th>Component Name</th>
-    <th>Description</th>
-    <th>Sub-components' Names</th>
-  </tr>
-  <tr>
-    <td>ObjectManagement</td>
-    <td>Object management</td>
-    <td>ObjectRegistration</td>
-  </tr>
-  <tr>
-    <td>PropertyOwnershipManagement</td>
-    <td>Work with renting agreements</td>
-    <td>AgreementRegistration</td>
-  </tr>
-  <tr>
-    <td>PropertyFacilityManagement</td>
-    <td>Object repair/improvement control/operation</td>
-    <td>IssueController(Register(), Get(), Save(), Delete()), IssueRegistrationService, IssueTaskService(Add(), Save(), Delete())</td>
-  </tr>
-  <tr>
-    <td>PaymentManagement</td>
-    <td>object payments(renting/repair/modernization)</td>
-    <td></td>
-  </tr>
-</table>
   
 # Technical solution
-**_Let`s translate activity diagram to code_**
+**_Let`s create component diagram_**
+<p>Precondition 1: take Requirements and categorize them between domain management categories</p>
+<ol>
+  <li>The first requirement "account of objects, landlords, tenants" is a part of property management processes</li>
+  <li>The second "account of object issues(e.g. repairings, improvements)" is a part of facility management </li>
+  <li>The third "account (including calculations) of object payments" is a part of property management</li>
+</ol>
+<p>Precondition 2: let`s describe in a graph the domain management categories and Requirement processes that will be implemented</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/DomainProcessesGraph.jpg">
+
 
 ### Sequence diagram
 **_ _**
