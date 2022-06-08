@@ -164,16 +164,16 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
   
 # Technical solution
-**_Let`s create component diagram_**
-<p>Precondition 1: take Requirements and categorize them between domain management categories</p>
+## Component diagram
+**_To create component diagram let`s take Requirements and categorize them between domain management categories_**
 <ol>
   <li>The first requirement "account of objects, landlords, tenants" is a part of property management processes</li>
   <li>The second "account of object issues(e.g. repairings, improvements)" is a part of facility management </li>
   <li>The third "account (including calculations) of object payments" is a part of property management</li>
 </ol>
-<p>Precondition 2: let`s describe in a graph the domain management categories and Requirement processes that will be implemented</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/DomainProcessesGraph.jpg">
-
+**_Let`s represent domain categories as components in a graph:_**
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/DomainProcessGraph.png">
+<p>This is a future solution folder tree structure. Also Maintenance component will include Issue and related components.</p>
 
 ### Sequence diagram
 **_ _**
