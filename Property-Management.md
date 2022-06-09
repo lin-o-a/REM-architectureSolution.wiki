@@ -17,7 +17,7 @@
 # Component layers
 **_Show components` groups boundaries, data and control flows_**
 <ol>This is a blackboard software system architecture style
-  <li>Logic => Domain & Technical</li>
+  <li>Logic => (Domain & Technical) & Core</li>
   <li>Middleware => Database Frameworks, Cloud storage</li>
   <li>Data</li>
 </ol>
