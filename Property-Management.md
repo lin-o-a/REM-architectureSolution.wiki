@@ -1,25 +1,4 @@
-Please, for an architecture solution check https://docs.google.com/document/d/15Y0n3NBqntdErlllyNTVIGYxpsPf1b4lv9WhWq_R5Xk/edit?usp=sharing
-Because the current solution is in the designing process.
-
-Brief description.
-This is an architecture solution for a property management system(PM system) that a client wants to get.
-
-# List of abbreviations
-<ul>
-<li>Use-case - "UC" with its cardinal number after the hyphen. E.g. UC-1.</li>
-<li>Business Rule - "BR" with its cardinal number after the hyphen. E.g. BR-1.</li>
-</ul>
-
-# User story
-<p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
-The tenants pay rent for living there(should be accounted for).
-A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
-<p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
-<p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
-<p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
-<p>Comment 4: facility service we do not account for now, but considering for the future.</p>
-
-# Requirements
+# Functional Requirements
 **_Let`s extract requirements from the User story_**
 <ol>
   <li>To have an ability to account of objects, landlords, tenants</li>
@@ -27,156 +6,69 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>To have an ability to account (including calculations) of object payments</li>
 </ol>
 
-# Domain processes
-**_Let`s describe processes that fulfill requirements._**
-
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/RequirementProcesses.png" width="50%" height="70%">
-
-# Process actors
-**_Let's extract processes subjects from the User story._**
-<p>Comment 1. Subject - is a person or external system who takes part in a process.</p>
-<p>Comment 2. I've created the list based on a talk with the analyst and the client</p>
+# Component diagram
 <ol>
-<li>Landlord.</li>
-<li>Property manager (e.g. does an account of object).</li>
-<li>Facility manager (e.g. does a request to repair/improve something or review the repair/improvement results).</li>
-<li>Tenant.</li>
-<li>Bank system (e.g. shares rent payment information).</li>
-<li>Utility service staff (e.g. repair or improve an object or object group).</li>
-<li>System administrator (e.g. adds users to PM system and manage their rights to use system processes).</li>
+  <li>Account management involves an account of buildings, landlords and tenants</li>
+  <li>Maintenance management involves building(s) repairing, modernization and related activities as issue management</li>
+  <li>Transaction management involves building(s) payment calculation and documentation</li>
 </ol>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ComponentDiagram.png">
 
-# Domain processes + actors viz. Use-case diagram
-**_Let's combine processes with actors and reflect the combination in a diagram._**
-<p>Comment 1. Some processes were added during the diagram conducting and reading domain articles/books.</p>
-<p>Comment 2. A landlord actor is absent in the diagram i.e. because does not want to use PM system, but only gets rent payment from the Bank system directly.</p>
-
-![Use-case diagram](https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseDiagram.png)
-
-<p>Considering that 2 use-cases were omitted for the sake of simplicity:</p>
-<ol>
-<li>User Login/Logout. Potential PM system users as property manager, facility manager, tenants, utility services will be registered in a system by system administrator. Registered users will log in to the system.</li>
-<li>Check Access Rights. PM system check a user rights before give an ability to access almost each use-case.</li>
+# Component layers
+**_Show components` groups boundaries, data and control flows_**
+<ol>This is a blackboard software system architecture style
+  <li>Logic => Domain & Technical</li>
+  <li>Middleware => Database Frameworks, Cloud storage</li>
+  <li>Data</li>
 </ol>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ComponentLayerDiagram.png">
 
-# Use-cases details viz. Scenarios
-**_Let`s describe in a textual form what is going on in use-cases._**
-<p>Comment 1. Connection between use-case and scenario:</p>
+# Process list
+**_Let`extract processes from requirements:_**
+<p>to account buildings/landlords/tenants, to repair/modernize something in buildings, to account payments.</p>
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UsecaseScenario2.png" width="45%" height="30%"/>
-
-<p>Comment 2. Main scenario can have another variations, rather then documented here. It depends on customer requirements.</p>
-
-## Scenario 1. UC-5 "Process Object Issue"
-<p><b>Primary Actor</b>: facility manager initiates the processing of repairing or improvement issue</p>
-<p><b>Precondition</b>: logged in property or facility manager has registered an issue about object(s)/object group repair/infrastructure improvement(UC-4). Logged in facility manager opens new repair/improvement issue and change its status to "Processing". PM system shows utility service application list.</p>
-<p><b>Main success scenario</b>:</p>
-  <ol>
-     <li>Facility manager adds issue information considering BR-1, BR-2, BR-3, BR-4 and including repair/improvement task(s).</li>
-     <li>Facility manager sends a request with task application to a utility service staff.</li>
-     <li>Utility service staff sends a positive response with an agreement to do the task(and take it to work).</li>
-     <li>Utility service staff after repair/improvement is done attaches documents with results descriptions.</li>
-     <li>Utility service notifies the facility manager that task is done before deadline day.</li>
-     <li>Facility manager makes a review of results.</li>
-     <li>Facility manager if results are OK, then close the task.</li>
-     <li>Facility manager if there are no need to add other task to the issue, then closes the issue.</li>
-     <li>PM system notifies the initiator(tenant or property manager) of the issue that issue is done and closed.</li>
-  </ol>
-  <p>Main scenario variations:</p>
-  <ul>
-    <li>2a. Facility manager sends the request, but it does not reach the utility service, because e.g. Internet connection was interrupted or PM system unexpectedly has closed.
-      <ul>
-        <li>2a1. PM system notifies Facility manager that the request wasn`t send</li>
-        <li>2a1. PM system sends the request again when an Internet connection is recovered.</li>
-      </ul>
-    </li>
-    <li>3a. Utility service staff sends a negative response on tasks doing
-      <ul>
-        <li>3a1. Facility manager changes utility service to another one.</li>
-        <li>3a2. Facility manager repeats step 2, but with changed utility service</li>
-      </ul>
-    </li>
-    <li>5a. Utility service staff does not notify the facility manager.
-      <ul>
-        <li>5a1. Facility manager sends a request about work progress.</li>
-      </ul>
-    </li>
-  </ul>
-
+# Process details
+**_Let`s delineate "to repair/modernize something in buildings" process details._**
+<p>Do it by surveying our client and/or analyst:</p>
 <table>
   <tr>
-    <th>Business Rule</th>
-    <th>Description</th>
+   <th>Question</th>
+   <th>Answer</th>
   </tr>
   <tr>
-    <td>BR-1</td>
-    <td>Issue consists of fields(creation date, deadlines, object/object group address, description), attachment list, task list(consists of Id, description, implementer(utility service), deadline, request status)</td>
-  </tr>
-  <tr>
-    <td>BR-2. Attachment list</td>
-    <td>Consists of 3 categories: WORD type documents(doc., xlsx), images(photos of repaired/improved things), sounds(e.g. voice notes).
-  </tr>
-  <tr>
-    <td>BR-3. Object/Object group address</td>
-    <td>Consists of object/object group city, street, number, apartment number(if needed). Format e.g. City, Street Number, apt. apartment number i.e. "Kyiv, Stritenska, 4, apt. 17".
-  </tr>
-  <tr>
-    <td>BR-4. Deadlines</td>
-    <td>Deadline start date can be equal to a request creation date or later date. Deadline end date can be equal to start date or to later or be undefiend.  
+   <td></td>
+   <td></td>
   </tr>
 </table>
 
-# Logical connections of use-case actions viz. Scenarios details
-## UC-5 "Process Object Issue"
-### UI concept
-**_Let`s visualize a scenario in UI concept_**
+# Entity-Relationship diagram
+**_Let`s extract valuable things from the survey. These things need potentially will be accounted for in a database_**
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/Entities.png">
 
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/UIConcept.jpg" width="50%" height="35%">
-
-### Activity diagram
-**_Let`s decompose scenario "Process Object Issue" steps and represent them in the activity diagram_**
-<p>Activity diagram has information about step(activity) sub-steps(actions) and step description of why it was executed or what conditions PM system has before the execution.</p>
-<p>Comment. Remember about preconditions described in the scenario. Before Process object issue execution the facility manager opens an issue and changes it`s status to "Processing".</p>
-
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessObjectIssueActivityDiagram.png">
-
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessTaskActivityDiagram.png">
-
-### Entity-Relationship diagram
-**_Let`s extract from the activity diagram tangible and intangible entities that have values for PM system stakeholders(incl. actors)_**
-<p>What (un)tangible things (i.e. entities that will be future database table templates) are used in PM system?</p>
-<ol>
-  <li>Object with information about its name, description, address... To object related (in)directly other entities</li>
-  <li>Landlord of the object</li>
-  <li>Tenant of the object</li>
-  <li>Apartment that will be owned by a landlord and occupied by a tenant</li>
-  <li>Agreement about apartment renting between a landlord and a tenant</li>
-  <li>Payment information about renting, object repair or improvement, tenant debts</li>
-  <li>Issue request about object tenant repair or improvement needs</li>
-  <li>Issue about repair or improvement act that connected with payments. It can be a registered issue that was before requested by a tenant or newly created issue by a property/facility manager</li>
-  <li>Task to a specific service in which will be reflected the progress of object repair or improvement process</li>
-  <li>Utility service that will repair or improve objects</li>
-</ol>
-<p>Let`s reflect it in a diagram with relationships between the entities</p>
-<p>Comment. Important entity as Address is added to a diagram with related City, Street entities, because addresses are used in different processes and needs no duplication considering database normalize forms I-III.</p>
-<p>Other entities as Agreement type, etc. can be added dependent on a country or state rules. </p>
-
+**_Entity-Relationship diagram:_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
-  
-# Technical solution
-## Component diagram
-**_To create component diagram let`s take Requirements and categorize them between domain management categories_**
-<ol>
-  <li>The first requirement "account of objects, landlords, tenants" is a part of property management processes</li>
-  <li>The second "account of object issues(e.g. repairings, improvements)" is a part of facility management </li>
-  <li>The third "account (including calculations) of object payments" is a part of property management</li>
-</ol>
-**_Let`s represent domain categories as components in a graph:_**
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/DomainProcessGraph.png">
-<p>This is a future solution folder tree structure. Also Maintenance component will include Issue and related components.</p>
 
-### Sequence diagram
-**_ _**
+# Control flow
+**_Let`s describe "to repair/modernize something in buildings" process steps(viz. process flow):_**
+<p><b>Comment:<b> to describe the steps are used the survey, property management books/articles</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ActivityDiagram.png">
+
+# Technical preferences
+<ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
+
+# Mechanism descriptions
+**_Let's do class descriptions_**
+## Class
+### Description
 ### State diagram
-### Class diagram
-### Code blueprint
+### Unit test
+
+## Class diagram based on class descriptions
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ClassDiagram.png">
+
+## Sequence diagram based on activity+state+sequence+class diagrams
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ClassDiagram.png">
+Java code
+``
+C#
+``
