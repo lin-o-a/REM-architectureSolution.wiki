@@ -2,7 +2,7 @@
 <p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
-<details><summary>Click Comments &#x1F4D7;</summary>
+<details><summary>&#x1F4D8;Click comments </summary>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
@@ -17,21 +17,6 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>To have an ability to account (including calculations) of object payments</li>
 </ol>
 
-# Package diagram
-<p><b>Comment 0. </b>Package = System = C# Solution.</p>
-<p><b>Comment 1. </b>This is a diagram of REM and related systems:</p>
-<ol>
-  <li>Core Management</li>
-  <li>Code Quality Acceleration Management</li>
-</ol>
-<p><b>Comment 2. </b>How REM system is connected with the requirements:</p>
-<ol>
-  <li>Account management involves an account of buildings, landlords and tenants</li>
-  <li>Maintenance management involves building(s) repairing, modernization and related activities as issue management</li>
-  <li>Transaction management involves building(s) payment calculation and documentation</li>
-</ol>
-<p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png">
 
 # Process list
 **_Let`extract processes from requirements:_**
@@ -41,9 +26,24 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>to account payments.</li>
 </ul>
 
+# Package diagram
+<p><b>Comment 0. </b>Package = System = C# Solution.</p>
+<p><b>Comment 1. </b>This is a diagram of REM and related systems:</p>
+<ol>
+  <li>Core Management</li>
+  <li>Code Quality Acceleration Management</li>
+</ol>
+<p><b>Comment 2. </b>How REM system is connected with the requirement processes:</p>
+<ol>
+  <li>Account management involves an account of buildings, landlords and tenants</li>
+  <li>Maintenance management involves building(s) repairing, modernization and related activities as issue management</li>
+  <li>Transaction management involves building(s) payment calculation and documentation</li>
+</ol>
+<p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png">
+
 # Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
-<p><b>Comment.</b>By the symbol &#x1F538; is marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 <p>Do it by surveying our client and/or analyst:</p>
 <table>
   <tr>
@@ -95,6 +95,7 @@ A building can be repaired or improved by utility or facility services(any infor
    <td>Yes and add &#x1F538; e-signature to the &#x1F538; result document</td>
   </tr>
 </table>
+<p><b>Comment. </b>By the symbol &#x1F538; is marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
 # Entity-Relationship diagram
 **_Let`s extract entities(valuable things marked by &#x1F538; symbol) from the survey. These things potentially will be accounted for in a database_**
