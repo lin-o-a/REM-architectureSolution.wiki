@@ -2,10 +2,12 @@
 <p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
+<details><summary>Click Comments &#x1F4D7;</summary>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
+</details>
 
 # Functional Requirements
 **_Let`s extract requirements from the User story_**
