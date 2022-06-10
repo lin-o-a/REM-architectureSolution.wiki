@@ -33,7 +33,11 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Process list
 **_Let`extract processes from requirements:_**
-<p>to account buildings/landlords/tenants, to repair/modernize something in buildings, to account payments.</p>
+<ul>
+  <li>to account buildings/landlords/tenants</li>
+  <li>to repair/modernize something in buildings</li>
+  <li>to account payments.</li>
+</ul>
 
 # Process details
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
