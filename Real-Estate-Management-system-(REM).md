@@ -104,7 +104,7 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Entity-Relationship diagram:_**
 <p><b>Comment 0. </b>This is also called a database conceptual model</p>
 <p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
 
 # Control flow
 **_Let`s describe "to repair/modernize something in buildings" process steps(viz. process flow):_**
