@@ -39,8 +39,9 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>to account payments.</li>
 </ul>
 
-# Process details
+# Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
+<p><b>Comment.</b>By the symbol &#x1F538; is marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 <p>Do it by surveying our client and/or analyst:</p>
 <table>
   <tr>
@@ -49,57 +50,57 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
    <td>What to repair?</td>
-   <td>Heating system or broken floor</td>
+   <td>&#x1F538; Heating system or broken floor</td>
   </tr>
   <tr>
    <td>Where to repair?</td>
-   <td>In apartment(s), common room(s), whole building(s)</td>
+   <td>&#x1F538; In apartment(s), common room(s), whole building(s)</td>
   </tr>
   <tr>
    <td>How to repair?</td>
-   <td>Not important, because it`s doing by a utility service</td>
+   <td>Not important, because it`s doing by a &#x1F538; utility service</td>
   </tr>
   <tr>
    <td>What to find a utility service?</td>
-   <td>A client(an owner of REM system) has a list of utility services with whom have active contracts. Call send message to them</td>
+   <td>A client(an owner of REM system) has a &#x1F538; list of utility services with whom have active &#x1F538; contracts. &#x1F538; Call send message to them</td>
   </tr>
   <tr>
    <td>What to tell them?</td>
-   <td>Describe an issue(what, where, what do you need to repair. Ask about implementation deadline and cost)</td>
+   <td>Describe an &#x1F538; issue(what, where, what do you need to repair). Ask about implementation deadline and cost</td>
   </tr>
   <tr>
-   <td>If we agreed the issue, then what to information about agreement and the talk to save?</td>
-   <td>There is a need to document an act of repair(what, who, for what cost, when...)</td>
+   <td>If we agreed the issue, then what information to save? An agreement or talk information?</td>
+   <td>There is a need to document an &#x1F538; agreement about repair(what, who, for what cost, when...)</td>
   </tr>
   <tr>
-   <td>When a utility service repairs something do we need to document repair progress?</td>
+   <td>When a utility service repairs something do we need to document repair &#x1F538; progress?</td>
    <td>Yes, document when and for what period repairing was in progress, suspend, review states</td>
   </tr>
   <tr>
    <td>How to know that repair is done?</td>
-   <td>A utility service calls, sends a message with result proof documents(textual and/or image and/or sound files) via email</td>
+   <td>&#x1F538; A utility service calls, sends a message with result proof documents(textual and/or image and/or sound files) via email</td>
   </tr>
   <tr>
-   <td>To document the call, to attach the documents to the issue?</td>
+   <td>To document the call, &#x1F538; to attach the documents to the issue?</td>
    <td>Yes and document that repair is done and will be reviewed</td>
   </tr>
   <tr>
    <td>How to review the result?</td>
-   <td>By yourself or by assistant or by inspection of the result proofs</td>
+   <td>&#x1F538; By yourself or by assistant or by inspection of the result proofs</td>
   </tr>
   <tr>
-   <td>If the review was successful, then to document that the repair was done successfully?</td>
-   <td>Yes and add e-signature to the result document</td>
+   <td>If the review was successful, then to &#x1F538; document that the repair was done successfully?</td>
+   <td>Yes and add &#x1F538; e-signature to the &#x1F538; result document</td>
   </tr>
 </table>
 
 # Entity-Relationship diagram
-**_Let`s extract valuable things from the survey. These things need potentially will be accounted for in a database_**
+**_Let`s extract entities(valuable things marked by &#x1F538; symbol) from the survey. These things potentially will be accounted for in a database_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/Entities.png">
 
 **_Entity-Relationship diagram:_**
 <p><b>Comment 0. </b>This is also called a database conceptual model</p>
-<p><b>Comment 1. </b>It is made by using David Hay practices</p>
+<p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ERDiagram.png">
 
 # Control flow
