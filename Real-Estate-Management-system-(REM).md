@@ -2,7 +2,7 @@
 <p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
-<details><summary>&#x1F4D8;Click comments </summary>
+<details><summary>&#x1F4D8;Click to show/hide comments </summary>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
@@ -105,9 +105,12 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 0. </b>This is also called a database conceptual model</p>
 <p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
-<ul>Database normalization
-  <li></li>
-</ul>
+<details>
+  <summary>Click to show/hide database logical model
+   <ul>Database normalization
+    <li></li>
+   </ul>
+</details>
 
 # Control flow
 **_Let`s describe "to repair/modernize something in buildings" process steps(viz. process flow):_**
