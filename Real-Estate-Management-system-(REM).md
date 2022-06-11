@@ -106,10 +106,8 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
 <details>
-  <summary>Click to show/hide database logical model
-   <ul>Database normalization
-    <li></li>
-   </ul>
+  <summary>&#x1F4D8;Click to show/hide database logical model</summary>
+    Database normalization
 </details>
 
 # Control flow
