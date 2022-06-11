@@ -116,7 +116,6 @@ A building can be repaired or improved by utility or facility services(any infor
   <tr>
     <th>Category</th>
     <th>Steps</th>
-    <th>Supportive Steps</th>
   </tr>
   <tr>
     <td>Work with issue</td>
