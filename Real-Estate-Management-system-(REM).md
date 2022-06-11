@@ -137,12 +137,13 @@ A building can be repaired or improved by utility or facility services(any infor
 # Mechanism descriptions
 <p>Let's transform "to repair/modernize something in buildings" process steps to code.</p>
 <p><b>First, let's transform categories and steps to classes:</b></p>
-<p><b>Comment: </b>Transform category to class, steps to functions; big function to class</p>
+<p><b>Comment: </b>Transform category to class, steps to functions, complex function to class</p>
 <table>
   <tr>
-    <th>Category</th>
-    <th>Class Name</th>
-    <th>Class Functions</th>
+    <th>Process Step Category</th>
+    <th>Name</th>
+    <th>Description</th>
+    <th>Functions</th>
   </tr>
   <tr>
     <td>Work with issue</td>
