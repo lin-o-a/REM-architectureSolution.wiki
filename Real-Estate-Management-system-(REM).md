@@ -109,19 +109,35 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Control flow
 **_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessSteps.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ProcessSteps.jpg">
 
 **_Let's categorize process steps:_**
-<ul>
-  <li></li>
-  <li></li>
-</ul>
+<table>
+  <tr>
+    <th>Category</th>
+    <th>Steps</th>
+    <th>Supportive Steps</th>
+  </tr>
+  <tr>
+    <td>Work with issue</td>
+    <td>(1) describe an issue; (2) add issue tasks; (6) document repair progress</td>
+  </tr>
+  <tr>
+    <td>Work with task</td>
+    <td>(2) add issue tasks; (3) find an implementer of the task; (4) document acts of communication about task; (5) save task communication results; (6) document repair task progress; (7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
+  </tr>
+  <tr>
+    <td>Work with documents</td>
+    <td>(7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
+  </tr>
+</table>
+
 
 # Technical preferences
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-**_Class diagram**
+**_Class diagram_**
 <table>
   <tr>
     <th></th>
