@@ -105,31 +105,35 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 0. </b>This is also called a database conceptual model</p>
 <p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
-<details>
-  <summary>&#x1F4D8;Click to show/hide database logical model</summary>
-    Database normalization
-</details>
+<p>Database normalization. NF: </p>
 
 # Control flow
-**_Let`s describe "to repair/modernize something in buildings" process steps(viz. process flow):_**
-<p><b>Comment:<b> to describe the steps are used the survey, property management books/articles</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ActivityDiagram.png">
+**_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ProcessSteps.png">
+
+**_Let's categorize process steps:_**
+<ul>
+  <li></li>
+  <li></li>
+</ul>
 
 # Technical preferences
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-**_Let's do class descriptions_**
-## Class
-### Description
-### State diagram
+**_Class diagram**
+<table>
+  <tr>
+    <th></th>
+    <th></th>
+  </tr>
+  <tr>
+    <td></td>
+    <td></td>
+  </tr>
+</table>
 ### Unit test
 
-## Class diagram based on class descriptions
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ClassDiagram.png">
-
-## Sequence diagram based on activity+state+sequence+class diagrams
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/ClassDiagram.png">
 Java code
 ``
 C#
