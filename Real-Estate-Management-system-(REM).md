@@ -102,12 +102,12 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/Entities.png">
 
 **_Entity-Relationship diagram:_**
-<p><b>Comment 0. </b>This is also called a database conceptual model</p>
+<p><b>Comment 0. </b>This is also called a database conceptual model of entities</p>
 <p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
 <p>Database normalization. NF: </p>
 
-# Control flow
+# Process Steps
 **_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ProcessSteps.jpg">
 
@@ -131,22 +131,47 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-
 # Technical preferences
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-**_Class diagram_**
+<p>Let's transform "to repair/modernize something in buildings" process steps to code.</p>
+<p><b>First, let's transform categories and steps to classes:</b></p>
+<p><b>Comment: </b>Transform category to class, steps to functions; big function to class</p>
 <table>
   <tr>
-    <th></th>
-    <th></th>
+    <th>Category</th>
+    <th>Class Name</th>
+    <th>Class Functions</th>
   </tr>
   <tr>
+    <td>Work with issue</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with task</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with documents</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with issue state</td>
+    <td></td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with issue task state</td>
     <td></td>
     <td></td>
   </tr>
 </table>
+**_Class diagram_**
+
 ### Unit test
 
 Java code
