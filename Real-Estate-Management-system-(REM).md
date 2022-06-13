@@ -143,9 +143,9 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>First, let's transform categories to classes:</b></p>
 <table>
   <tr>
-    <th>Step Name</th>
-    <th>Class/Function Name</th>
-    <th>Class Description</th>
+    <th>Process Category</th>
+    <th>Unified Name</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>Work with issue</td>
@@ -154,8 +154,8 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>Work with task</td>
+    <td>IssueTaskController</td>
     <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
-    <td></td>
   </tr>
   <tr>
     <td>Work with documents</td>
@@ -170,20 +170,24 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 <p><b>Second, let's transform steps to a class functions or classes:</b></p>
+<p><b>Comment 0: </b>A step can be made up of several functions, then in Unified Name column will be written several names separated by "/" symbol e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
+<p><b>Comment 1: </b>A step can be named differently in different classes in a form "FunctionName() in ClassName" e.g. step "(1) describe an issue", unified name "Create() in IssueController".</p>
 <table>
   <tr>
-    <th>Process Category</th>
-    <th>Class Name</th>
+    <th>Step Name</th>
+    <th>Class or Function</th>
+    <th>Unified Name</th>
     <th>Class Description</th>
   </tr>
   <tr>
     <td>(1) describe an issue</td>
+    <td>F</td>
     <td>CreateIssue and ChangeIssue</td>
     <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
   </tr>
   <tr>
     <td>(2) add issue tasks</td>
-    <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
+    <td>CreateTask() or Create()</td>
     <td></td>
   </tr>
   <tr>
