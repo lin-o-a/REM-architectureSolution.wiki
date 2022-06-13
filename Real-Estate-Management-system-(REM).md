@@ -242,7 +242,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>REM system should be written using</p>
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
-# Class diagram
+# Code
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
 <p>Component diagram</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
@@ -251,8 +251,6 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Class diagram</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 <p>Class Descriptions</p>
-
-
 
 # Unit test
 
