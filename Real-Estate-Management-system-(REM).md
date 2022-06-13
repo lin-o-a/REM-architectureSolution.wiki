@@ -142,12 +142,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-# Technical preferences
-<ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
-
-# Mechanism descriptions
-**_Let's sequentially transform "to repair/modernize something in buildings" process steps to code._**
-<p><b>First, let's transform categories to classes:</b></p>
+**_Let's transform categories to classes:_**
 <table>
   <tr>
     <th>Process Category</th>
@@ -176,7 +171,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-**_Second, let's transform steps to class functions:_**
+**_Let's transform steps to class functions:_**
 <details><summary>&#x1F4D8;Click to show/hide comments </summary>
 
 <p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
@@ -241,10 +236,14 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-<p><b>Third, let's unite transformed categories and steps to get a class structure:</b></p>
-## Class diagram
+# Technical preferences
+<ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
-## Unit test
+# Class diagram
+**_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
+<p>Class descriptions</p>
+
+# Unit test
 
 Java code
 ``
