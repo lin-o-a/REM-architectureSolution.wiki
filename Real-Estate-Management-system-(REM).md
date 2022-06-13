@@ -130,7 +130,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>Work with task</td>
-    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress; (7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
+    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress; (8) review task result documents </td>
   </tr>
   <tr>
     <td>Work with documents</td>
@@ -138,7 +138,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>Work with notifications</td>
-    <td>(7) send message to a manager about task progress or modernization or with result documents or with a clarification about task</td>
+    <td>(10) send message to a manager about task progress or modernization or with result documents or with a clarification about task</td>
   </tr>
 </table>
 
@@ -215,7 +215,7 @@ A building can be repaired or improved by utility or facility services(any infor
     <td></td>
   </tr>
   <tr>
-    <td>(6) document repair task progress</td>
+    <td>(6) to document repair task progress</td>
     <td>Described in IssueController=>IssueStateController=>Change() and TaskController=>TaskStateController=>Change() and TaskController=>TaskCheckPointService=>Create()</td>
     <td></td>
   </tr>
