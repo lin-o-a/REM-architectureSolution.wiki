@@ -19,6 +19,9 @@ A building can be repaired or improved by utility or facility services(any infor
 
 
 # Description of processes
+Description stages:
+get processes => categorize => get more details about categories and their processes => get low-level details [get details about process subjects => get details about process steps that influence the subjects] => transform categories to code classes => transform steps to functions.
+
 ## Process list
 **_Let's extract processes from the requirements_**
 <ul>
