@@ -242,9 +242,9 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 <p><b>Third, let's unite transformed categories and steps to get a class structure:</b></p>
-**_Class diagram_**
+## Class diagram
 
-### Unit test
+## Unit test
 
 Java code
 ``
