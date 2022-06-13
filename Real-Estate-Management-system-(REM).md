@@ -18,7 +18,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 
-# Process description
+# Description of processes
 ## Process list
 **_Let's extract processes from the requirements_**
 <ul>
