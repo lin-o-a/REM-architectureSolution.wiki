@@ -98,7 +98,7 @@ A building can be repaired or improved by utility or facility services(any infor
    <td>Yes and add &#x1F538; e-signature to the &#x1F538; result document</td>
   </tr>
 </table>
-<p><b>Comment. </b>By the symbol &#x1F538; is marked valuable things(i.e. entities) that potentially can be saved to a database</p>
+<p><b>Comment. </b>By the symbol &#x1F538; are marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
 # Entity-Relationship diagram
 **_Let`s extract entities from the survey and represent in a diagram._**
