@@ -28,6 +28,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Package diagram
 <details><summary>&#x1F4D8;Click to show/hide comments </summary>
+
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>This is a diagram of REM and related systems:</p>
 <ol>
@@ -109,7 +110,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Database normalization. NF: </p>
 <ul>
   <li>To satisy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
-  <li>Each entity record will have an id to satify 2NF</li>
+  <li>Each table made from described entities will have records each of which has an id to satisfy 2NF</li>
   <li>3NF is satisfied e.g. Task table does not contain File table values to be without transitive dependency among task data and file data</li>
 </ul>
 
@@ -129,7 +130,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>Work with task</td>
-    <td>(2) add issue tasks; (3) find an implementer of the task; (4) document acts of communication about task; (5) save task communication results; (6) document repair task progress; (7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
+    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress; (7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
   </tr>
   <tr>
     <td>Work with documents</td>
@@ -175,75 +176,65 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-<p><b>Second, let's transform steps to a class functions or classes:</b></p>
-<p><b>Comment 0: </b>A step can be made up of several functions, then in Unified Name column will be written several names separated by "/" symbol e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
-<p><b>Comment 1: </b>A step can be named differently in different classes in a form "FunctionName() in ClassName" e.g. step "(1) describe an issue", unified name "Create() in IssueController".</p>
+<p>Second, let's transform steps to class functions:</p>
+<p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
+<p><b>Comment 1. </b>A step can be made up of several functions, then in Function Name column will be written several names separated by " / " symbols e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
+<p><b>Comment 2. </b>A step can be named differently in classes. Such names are separated by commas.</p>
 <table>
   <tr>
     <th>Step Name</th>
-    <th>Class or Function</th>
-    <th>Unified Name</th>
-    <th>Class Description</th>
+    <th>Function Name</th>
+    <th>Description</th>
   </tr>
   <tr>
     <td>(1) describe an issue</td>
-    <td>F</td>
-    <td>CreateIssue and ChangeIssue</td>
-    <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
+    <td>IssueController=>Create() / IssueController=>Change()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(2) add issue tasks</td>
-    <td>F</td>
-    <td>CreateTask() or Create()</td>
+    <td>IssueController=>CreateTask(), IssueTaskController=>Create()</td>
     <td></td>
   </tr>
   <tr>
     <td>(3) find an implementer of the task</td>
-    <td>F</td>
-    <td>FileController</td>
-    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
+    <td>IssueController=>FindUtilityService()</td>
+    <td></td>
   </tr>
   <tr>
-    <td>(4) document acts of communication about task</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>(4) to document acts of communication about task</td>
+    <td>IssueTaskController=>CreateCheckPoint(), TaskCheckPointService=>Create()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(5) save task communication results</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>IssueTaskController=>AddResult()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(6) document repair task progress</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>IssueController=>IssueStateController=>Change() / TaskController=>TaskStateController=>Change()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(7) get and save result documents of repair task</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>DocumentController=>Add() / DocumentController=>Change()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(8) review task result documents</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>DocumentController=>Show()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(9) sign task result(and other) documents</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>DocumentController=>Sign()</td>
+    <td></td>
   </tr>
   <tr>
     <td>(10) send message</td>
-    <td>F</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>CommunicationService=>Create() / CommunicationService=>SendMessage()</td>
+    <td></td>
   </tr>
 </table>
 
