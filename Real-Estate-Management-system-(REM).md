@@ -9,7 +9,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 </details>
 
-# Functional Requirements
+# Functional Requirements for the User Story
 **_Let`s extract requirements from the User story_**
 <ol>
   <li>To have an ability to account of objects, landlords, tenants</li>
@@ -18,15 +18,14 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 
-# Process list
-**_Let`extract processes from requirements:_**
+# Process list extracted from the requirements
 <ul>
   <li>to account buildings/landlords/tenants</li>
   <li>to repair/modernize something in buildings</li>
   <li>to account payments.</li>
 </ul>
 
-# Package diagram
+# Processes divided between packages in Package diagram
 <details><summary>&#x1F4D8;Click to show/hide comments </summary>
 
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
@@ -100,14 +99,13 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 <p><b>Comment. </b>By the symbol &#x1F538; are marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
-# Entity-Relationship diagram
-**_Let`s extract entities from the survey and represent in a diagram._**
+# Process data represented in Entity-Relationship diagram
 <p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol in the survey.</p>
 <p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
 <p><b>Comment 3. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
-<p>Database normalization. NF: </p>
+**_Database normalization. NF:_**
 <ul>
   <li>To satisy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
   <li>Each table made from described entities will have records each of which has an id to satisfy 2NF</li>
@@ -237,11 +235,20 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 # Technical preferences
+<p>REM system should be written using</p>
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Class diagram
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
-<p>Class descriptions</p>
+<p>Component diagram</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png">
+<p>Component Descriptions</p>
+
+<p>Class diagram</p>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png">
+<p>Class Descriptions</p>
+
+
 
 # Unit test
 
