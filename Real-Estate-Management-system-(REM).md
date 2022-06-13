@@ -27,6 +27,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ul>
 
 # Package diagram
+<details><summary>&#x1F4D8;Click to show/hide comments </summary>
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>This is a diagram of REM and related systems:</p>
 <ol>
@@ -40,6 +41,7 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>Transaction management involves building(s) payment calculation and documentation</li>
 </ol>
 <p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
+</details>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png">
 
 # Process details survey
@@ -98,14 +100,18 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment. </b>By the symbol &#x1F538; is marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
 # Entity-Relationship diagram
-**_Let`s extract entities(valuable things marked by &#x1F538; symbol) from the survey. These things potentially will be accounted for in a database_**
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagrams/Entities.png">
-
-**_Entity-Relationship diagram:_**
-<p><b>Comment 0. </b>This is also called a database conceptual model of entities</p>
-<p><b>Comment 1. </b>It is made based on the survey and by using David Hay practices</p>
+**_Let`s extract entities from the survey and represent in a diagram._**
+<p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol. These things potentially will be accounted for in a database</p>
+<p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
+<p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
+<p><b>Comment 3. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
 <p>Database normalization. NF: </p>
+<ul>
+  <li>To satisy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
+  <li>Each entity record will have an id to satify 2NF</li>
+  <li>3NF is satisfied e.g. Task table does not contain File table values to be without transitive dependency among task data and file data</li>
+</ul>
 
 # Process Steps
 **_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
