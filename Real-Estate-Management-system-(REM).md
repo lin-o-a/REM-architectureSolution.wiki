@@ -43,7 +43,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 <p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
 </details>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagramm.png">
 
 # Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
