@@ -102,7 +102,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Entity-Relationship diagram
 **_Let`s extract entities from the survey and represent in a diagram._**
-<p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol. These things potentially will be accounted for in a database</p>
+<p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol in the survey.</p>
 <p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
 <p><b>Comment 3. </b>It is made based on the survey and by using David Hay practices</p>
