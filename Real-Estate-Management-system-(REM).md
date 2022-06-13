@@ -240,7 +240,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Technical preferences
 <p>REM system should be written using</p>
-<ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
+<ul><li>.NET 5, C#, Java, NodeJs, React</li></ul>
 
 # Code
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
