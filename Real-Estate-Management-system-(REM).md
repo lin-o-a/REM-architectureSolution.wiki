@@ -167,12 +167,12 @@ A building can be repaired or improved by utility or facility services(any infor
   <tr>
     <td>Work with documents</td>
     <td>FileController</td>
-    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
+    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.)</td>
   </tr>
   <tr>
     <td>Work with notifications</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+    <td>NotificationController and CommunicationController</td>
+    <td>NotificationController is a part of CommunicationController. First - controls notifications to issue or task e.g. send a notification to participants of a process. The latter(CommunicationController) is used to choose what system will be used to send messages</td>
   </tr>
 </table>
 
@@ -206,7 +206,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(4) to document acts of communication about task</td>
-    <td>IssueTaskController=>CreateCheckPoint(), TaskCheckPointService=>Create()</td>
+    <td>TaskController=>TaskCheckPointService=>Create()</td>
     <td></td>
   </tr>
   <tr>
@@ -216,7 +216,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(6) document repair task progress</td>
-    <td>IssueController=>IssueStateController=>Change() / TaskController=>TaskStateController=>Change()</td>
+    <td>IssueController=>IssueStateController=>Change() / TaskController=>TaskStateController=>Change() / TaskController=>TaskCheckPointService=>Create()</td>
     <td></td>
   </tr>
   <tr>
@@ -226,7 +226,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(8) review task result documents</td>
-    <td>DocumentController=>Show()</td>
+    <td>DocumentController=>Open()</td>
     <td></td>
   </tr>
   <tr>
@@ -236,7 +236,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(10) send message</td>
-    <td>CommunicationService=>Create() / CommunicationService=>SendMessage()</td>
+    <td>NotificationService=>CreateRequest() / NotificationService=>SendRequest()</td>
     <td></td>
   </tr>
 </table>
