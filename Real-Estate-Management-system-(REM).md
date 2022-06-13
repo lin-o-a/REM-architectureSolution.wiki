@@ -244,11 +244,11 @@ A building can be repaired or improved by utility or facility services(any infor
 
 # Code
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
-<p>Component diagram</p>
+## Component diagram
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
 <p>Component Descriptions</p>
 
-<p>Class diagram</p>
+## Class diagram
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 <p>Class Descriptions</p>
 
