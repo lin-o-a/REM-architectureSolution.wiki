@@ -176,10 +176,13 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-<p>Second, let's transform steps to class functions:</p>
+**_Second, let's transform steps to class functions:_**
+<details><summary>&#x1F4D8;Click to show/hide comments </summary>
+
 <p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
 <p><b>Comment 1. </b>A step can be made up of several functions, then in Function Name column will be written several names separated by " / " symbols e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
 <p><b>Comment 2. </b>A step can be named differently in classes. Such names are separated by commas.</p>
+</details>
 <table>
   <tr>
     <th>Step Name</th>
