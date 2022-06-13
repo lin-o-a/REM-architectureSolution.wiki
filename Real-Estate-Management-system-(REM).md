@@ -146,7 +146,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-## Let's sequentially transform "to repair/modernize something in buildings" process steps to code.
+**_Let's sequentially transform "to repair/modernize something in buildings" process steps to code._**
 <p><b>First, let's transform categories to classes:</b></p>
 <table>
   <tr>
