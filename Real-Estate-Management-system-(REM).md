@@ -129,48 +129,104 @@ A building can be repaired or improved by utility or facility services(any infor
     <td>Work with documents</td>
     <td>(7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
   </tr>
+  <tr>
+    <td>Work with notifications</td>
+    <td>(7) send message to a manager about task progress or modernization or with result documents or with a clarification about task</td>
+  </tr>
 </table>
 
 # Technical preferences
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-<p>Let's transform "to repair/modernize something in buildings" process steps to code.</p>
-<p><b>First, let's transform categories and steps to classes:</b></p>
-<p><b>Comment: </b>Transform category to class, steps to functions, complex function to class</p>
+<p>Let's sequentially transform "to repair/modernize something in buildings" process steps to code.</p>
+<p><b>First, let's transform categories to classes:</b></p>
 <table>
   <tr>
-    <th>Process Step Category</th>
-    <th>Name</th>
-    <th>Description</th>
-    <th>Functions</th>
+    <th>Process Category</th>
+    <th>Class Name</th>
+    <th>Class Description</th>
   </tr>
   <tr>
     <td>Work with issue</td>
-    <td></td>
-    <td></td>
+    <td>IssueController</td>
+    <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
   </tr>
   <tr>
     <td>Work with task</td>
-    <td></td>
+    <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
     <td></td>
   </tr>
   <tr>
     <td>Work with documents</td>
-    <td></td>
-    <td></td>
+    <td>FileController</td>
+    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
   </tr>
   <tr>
-    <td>Work with issue state</td>
-    <td></td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Work with issue task state</td>
-    <td></td>
-    <td></td>
+    <td>Work with notifications</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
 </table>
+
+<p><b>Second, let's transform steps to a class functions or classes:</b></p>
+<table>
+  <tr>
+    <th>Step Name</th>
+    <th>Class/Function Name</th>
+    <th>Class Description</th>
+  </tr>
+  <tr>
+    <td>Work with issue</td>
+    <td>IssueController</td>
+    <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
+  </tr>
+  <tr>
+    <td>Work with task</td>
+    <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with documents</td>
+    <td>FileController</td>
+    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
+  </tr>
+  <tr>
+    <td>Work with notifications</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+</table>
+
+<p><b>Third, let's unite transformed categories and steps to get a class structure:</b></p>
+<table>
+  <tr>
+    <th>Step Name</th>
+    <th>Class/Function Name</th>
+    <th>Class Description</th>
+  </tr>
+  <tr>
+    <td>Work with issue</td>
+    <td>IssueController</td>
+    <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
+  </tr>
+  <tr>
+    <td>Work with task</td>
+    <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>Work with documents</td>
+    <td>FileController</td>
+    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
+  </tr>
+  <tr>
+    <td>Work with notifications</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+</table>
+
 **_Class diagram_**
 
 ### Unit test
