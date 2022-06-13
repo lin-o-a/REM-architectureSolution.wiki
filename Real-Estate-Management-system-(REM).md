@@ -99,7 +99,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 <p><b>Comment. </b>By the symbol &#x1F538; are marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
-# Process data represented in Entity-Relationship diagram
+## Process data represented in Entity-Relationship diagram
 <p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol in the survey.</p>
 <p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
@@ -113,7 +113,7 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>3NF is satisfied e.g. Task table does not contain File table values to be without transitive dependency among task data and file data</li>
 </ul>
 
-# Process Steps
+## Process Steps
 **_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ProcessSteps.jpg">
 
