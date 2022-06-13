@@ -37,13 +37,13 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>Core Management</li>
   <li>Code Quality Acceleration Management</li>
 </ol>
-<p><b>Comment 2. </b>How REM system is connected with the requirement processes:</p>
+<p><b>Comment 3. </b>How REM system is connected with the requirement processes:</p>
 <ol>
   <li>Account management involves an account of buildings, landlords and tenants</li>
   <li>Maintenance management involves building(s) repairing, modernization and related activities as issue management</li>
   <li>Transaction management involves building(s) payment calculation and documentation</li>
 </ol>
-<p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
+<p><b>Comment 4. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
 </details>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
