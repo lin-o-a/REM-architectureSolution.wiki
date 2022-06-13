@@ -187,46 +187,55 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(2) add issue tasks</td>
+    <td>F</td>
     <td>CreateTask() or Create()</td>
     <td></td>
   </tr>
   <tr>
     <td>(3) find an implementer of the task</td>
+    <td>F</td>
     <td>FileController</td>
     <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
   </tr>
   <tr>
     <td>(4) document acts of communication about task</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(5) save task communication results</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(6) document repair task progress</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(7) get and save result documents of repair task</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(8) review task result documents</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(9) sign task result(and other) documents</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
   <tr>
     <td>(10) send message</td>
+    <td>F</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
