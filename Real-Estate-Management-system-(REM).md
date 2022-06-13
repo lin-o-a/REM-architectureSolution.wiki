@@ -139,7 +139,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <ol><li>.NET 5, C#, Java, NodeJs, React</li></ol>
 
 # Mechanism descriptions
-<p>Let's sequentially transform "to repair/modernize something in buildings" process steps to code.</p>
+## Let's sequentially transform "to repair/modernize something in buildings" process steps to code.
 <p><b>First, let's transform categories to classes:</b></p>
 <table>
   <tr>
@@ -199,34 +199,6 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 <p><b>Third, let's unite transformed categories and steps to get a class structure:</b></p>
-<table>
-  <tr>
-    <th>Step Name</th>
-    <th>Class/Function Name</th>
-    <th>Class Description</th>
-  </tr>
-  <tr>
-    <td>Work with issue</td>
-    <td>IssueController</td>
-    <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
-  </tr>
-  <tr>
-    <td>Work with task</td>
-    <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
-    <td></td>
-  </tr>
-  <tr>
-    <td>Work with documents</td>
-    <td>FileController</td>
-    <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
-  </tr>
-  <tr>
-    <td>Work with notifications</td>
-    <td>NotificationController(possibly will be changed later)</td>
-    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
-  </tr>
-</table>
-
 **_Class diagram_**
 
 ### Unit test
