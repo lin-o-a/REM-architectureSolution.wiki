@@ -181,7 +181,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <table>
   <tr>
     <th>Step Name</th>
-    <th>Function Name</th>
+    <th>ClassName=>FunctionName()</th>
     <th>Description</th>
   </tr>
   <tr>
