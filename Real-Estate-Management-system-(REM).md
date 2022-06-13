@@ -42,7 +42,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 <p><b>Comment 3. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
 </details>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 # Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
@@ -104,7 +104,8 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
 <p><b>Comment 3. </b>It is made based on the survey and by using David Hay practices</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png"/>
+
 **_Database normalization. NF:_**
 <ul>
   <li>To satisy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
@@ -241,11 +242,11 @@ A building can be repaired or improved by utility or facility services(any infor
 # Class diagram
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
 <p>Component diagram</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
 <p>Component Descriptions</p>
 
 <p>Class diagram</p>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png">
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 <p>Class Descriptions</p>
 
 
