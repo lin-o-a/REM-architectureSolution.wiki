@@ -246,9 +246,13 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
 ## Component diagram
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
-<p>Component Descriptions</p>
+<p>Description of Components</p>
+Name, Attributes, Functions, Function steps(algorithms), Related Services
 
 ## Class diagram
+DI
+ORM
+<p>A focus on component services</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 <p>Class Descriptions</p>
 
