@@ -191,12 +191,12 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(1) describe an issue</td>
-    <td>IssueController=>Create() / IssueController=>Change()</td>
+    <td>Made up of IssueController=>Create() and IssueController=>Change()</td>
     <td></td>
   </tr>
   <tr>
     <td>(2) add issue tasks</td>
-    <td>IssueController=>CreateTask(), IssueTaskController=>Create()</td>
+    <td>Described in IssueController=>CreateTask() and IssueTaskController=>Create()</td>
     <td></td>
   </tr>
   <tr>
@@ -216,12 +216,12 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(6) document repair task progress</td>
-    <td>IssueController=>IssueStateController=>Change() / TaskController=>TaskStateController=>Change() / TaskController=>TaskCheckPointService=>Create()</td>
+    <td>Described in IssueController=>IssueStateController=>Change() and TaskController=>TaskStateController=>Change() and TaskController=>TaskCheckPointService=>Create()</td>
     <td></td>
   </tr>
   <tr>
     <td>(7) get and save result documents of repair task</td>
-    <td>DocumentController=>Add() / DocumentController=>Change()</td>
+    <td>Made up of DocumentController=>Add() and DocumentController=>Change()</td>
     <td></td>
   </tr>
   <tr>
@@ -236,7 +236,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>(10) send message</td>
-    <td>NotificationService=>CreateRequest() / NotificationService=>SendRequest()</td>
+    <td>Made up of NotificationService=>CreateRequest() and NotificationService=>SendRequest()</td>
     <td></td>
   </tr>
 </table>
