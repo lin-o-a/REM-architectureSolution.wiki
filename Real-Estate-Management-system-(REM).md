@@ -9,7 +9,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 </details>
 
-# Functional Requirements for the User Story
+# Functional Requirements
 **_Let`s extract requirements from the User story_**
 <ol>
   <li>To have an ability to account of objects, landlords, tenants</li>
@@ -18,18 +18,21 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 
-# Process list extracted from the requirements
+# Process description
+## Process list
+**_Let's extract processes from the requirements_**
 <ul>
   <li>to account buildings/landlords/tenants</li>
   <li>to repair/modernize something in buildings</li>
   <li>to account payments.</li>
 </ul>
 
-# Processes divided between packages in Package diagram
+## Package diagram
+**_Let's put the processes to their packages_**
 <details><summary>&#x1F4D8;Click to show/hide comments </summary>
-
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
-<p><b>Comment 1. </b>This is a diagram of REM and related systems:</p>
+<p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
+<p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
 <ol>
   <li>Core Management</li>
   <li>Code Quality Acceleration Management</li>
@@ -44,7 +47,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </details>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
-# Process details survey
+## Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
 <p>Do it by surveying our client and/or analyst:</p>
 <table>
@@ -99,7 +102,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 <p><b>Comment. </b>By the symbol &#x1F538; are marked valuable things(i.e. entities) that potentially can be saved to a database</p>
 
-## Process data represented in Entity-Relationship diagram
+## Process data that is represented in Entity-Relationship diagram
 <p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol in the survey.</p>
 <p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
