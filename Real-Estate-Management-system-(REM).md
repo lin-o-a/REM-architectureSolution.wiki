@@ -143,8 +143,8 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>First, let's transform categories to classes:</b></p>
 <table>
   <tr>
-    <th>Process Category</th>
-    <th>Class Name</th>
+    <th>Step Name</th>
+    <th>Class/Function Name</th>
     <th>Class Description</th>
   </tr>
   <tr>
@@ -172,27 +172,57 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Second, let's transform steps to a class functions or classes:</b></p>
 <table>
   <tr>
-    <th>Step Name</th>
-    <th>Class/Function Name</th>
+    <th>Process Category</th>
+    <th>Class Name</th>
     <th>Class Description</th>
   </tr>
   <tr>
-    <td>Work with issue</td>
-    <td>IssueController</td>
+    <td>(1) describe an issue</td>
+    <td>CreateIssue and ChangeIssue</td>
     <td>Control issue state/behavior e.g. create/edit/delete issue; determine if issue is in process or suspended; get information about its tasks</td>
   </tr>
   <tr>
-    <td>Work with task</td>
+    <td>(2) add issue tasks</td>
     <td>Control task state/behavior e.g. create/edit/delete task; add task check point; change assigned to a utility service task</td>
     <td></td>
   </tr>
   <tr>
-    <td>Work with documents</td>
+    <td>(3) find an implementer of the task</td>
     <td>FileController</td>
     <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.) e.g. </td>
   </tr>
   <tr>
-    <td>Work with notifications</td>
+    <td>(4) document acts of communication about task</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(5) save task communication results</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(6) document repair task progress</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(7) get and save result documents of repair task</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(8) review task result documents</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(9) sign task result(and other) documents</td>
+    <td>NotificationController(possibly will be changed later)</td>
+    <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
+  </tr>
+  <tr>
+    <td>(10) send message</td>
     <td>NotificationController(possibly will be changed later)</td>
     <td>Control work with notifications to issue or task e.g. send a notification to participants of a process</td>
   </tr>
