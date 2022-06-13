@@ -171,8 +171,8 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
     <td>Work with notifications</td>
-    <td>NotificationController and CommunicationController</td>
-    <td>NotificationController is a part of CommunicationController. First - controls notifications to issue or task e.g. send a notification to participants of a process. The latter(CommunicationController) is used to choose what system will be used to send messages</td>
+    <td>NotificationService and CommunicationController</td>
+    <td>NotificationService is a part of CommunicationController. First - controls notifications to issue or task e.g. send a notification to participants of a process. The latter(CommunicationController) is used to choose what system will be used to send messages</td>
   </tr>
 </table>
 
