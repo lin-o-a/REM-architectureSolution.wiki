@@ -246,7 +246,7 @@ get processes => categorize => get more details about categories and their proce
 
 # Technical preferences
 <p>REM system should be written using</p>
-<ul><li>.NET 5, C#, Java, NodeJs, React</li></ul>
+<ul><li>.NET 5, C#/Java, NodeJs, React</li></ul>
 
 # Code
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
@@ -255,7 +255,85 @@ get processes => categorize => get more details about categories and their proce
 <p>Description of Components</p>
 Name, Attributes, Functions, Function steps(algorithms), Related Services
 
-## Class diagram
+## Class structure
+Let's describe in details "to repair/modernize something in buildings" process.
+Consider that to repair something a REM manager (1) describes an issue, so let's create a code for this step.
+
+### First, create scenarios of an issue description and using the scenarios create UX/UI tests:
+<table>
+  <tr>
+    <th>Successful scenario</th>
+    <th>UX/UI test (essentials)</th>
+  </tr>
+  <tr>
+    <td>
+      <ol>
+         <li>User adds issue name considering BR1</li>
+         <li>User adds issue description considering BR2</li>
+         <li>User adds issue deadline range considering BR3</li>
+         <li>User attaches issue documents</li>
+         <li>User adds a comment about an issue</li>
+         <li>User saves described issue</li>
+      </ol></td>
+    <td>
+      <ol>
+         <li>Given open IssueCreation page</li>
+         <li>When Manager enter Name according to BR1, Description(BR2), Deadline(BR3), attach document(s)(BR4)</li>
+         <li>And Manager click Save button</li>
+         <li>Then Manager should see message {SuccessullIssueCreation}</li>
+      </ol></td>
+  </tr>
+  <tr>
+    <td>Extension point: User didn`t write name or description, thus fields are empty</td>
+    <td>
+       <ol>
+         <li>Given open IssueCreation page</li>
+         <li>When Manager enter Deadline(BR3), attach document(s)(BR4)</li>
+         <li>And Manager click Save button</li>
+         <li>Then Manager should see message {AbsentIssueValues}</li>
+      </ol></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th>Business Rule</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>BR1</td>
+    <td>Name is longer, then 4 symbols</td>
+  </tr>
+  <tr>
+    <td>BR2</td>
+    <td>Description has 2 or more words</td>
+  </tr>
+  <tr>
+    <td>BR3</td>
+    <td>Deadline start date is equal or later, than today. Deadline end date is equal to start or later date.</td>
+  </tr>
+  <tr>
+    <td>BR4</td>
+    <td>Document is of docx/xml/jpg/mp3 type and document size is less, then 1 Gigabyte.</td>
+  </tr>
+</table>
+
+### Second, considering UX/UI tests, create unit tests.
+<details><summary>&#128142;Click to show/hide comments </summary>
+<p>Considering that issue name, description, and deadline values were checked in UI test let's create a unit test with checkings of essential values.</p>
+<p><b>Why?</b> Because in the future issues will be created not only from IssueCreateion page where all fields are checked, but from another where each page will have its own business rules and check issue values according to them.</p>
+<p><b>So unit test and code implementation will have basic value checking</b> without which REM system logic will be broken if to insert issue values using only backend C#/Java code without client business rules.</p>
+</details>
+<ol>
+  <li>Check if issue is not empty object</li>
+  <li>Check if name and description are not empty</li>
+  <li>Check if issue was created by requesting new issue id from a database</li>
+  <li>Check if issue documents were added by requesting each added document id from a database</li>
+</ul>
+
+### Third, transform unit tests into code:
+
+
 DI
 ORM
 <p>A focus on component services</p>
