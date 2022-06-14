@@ -149,6 +149,7 @@ get processes => categorize => get more details about categories and their proce
 </details>
 
 **_Let's transform categories to classes:_**
+<details><summary>Click to show/hide categories transformation</summary>
 <table>
   <tr>
     <th>Process Category</th>
@@ -176,10 +177,10 @@ get processes => categorize => get more details about categories and their proce
     <td>NotificationService is a part of CommunicationController. First - controls notifications to issue or task e.g. send a notification to participants of a process. The latter(CommunicationController) is used to choose what system will be used to send messages</td>
   </tr>
 </table>
-
+</details>
 
 **_Let's transform steps to class functions:_**
-<details><summary>Click to show/hide the transformation</summary>
+<details><summary>Click to show/hide steps transformation</summary>
 <p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
 <p><b>Comment 1. </b>A step can be made up of several functions, then in Function Name column will be written several names separated by " / " symbols e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
 <p><b>Comment 2. </b>A step can be named differently in classes. Such names are separated by commas.</p>
@@ -241,6 +242,7 @@ get processes => categorize => get more details about categories and their proce
     <td></td>
   </tr>
 </table>
+</details>
 
 # Technical preferences
 <p>REM system should be written using</p>
