@@ -9,7 +9,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Comment 4: facility service we do not account for now, but considering for the future.</p>
 </details>
 
-# Functional Requirements
+# Functional requirements
 **_Let`s extract requirements from the User story_**
 <ol>
   <li>To have an ability to account of objects, landlords, tenants</li>
@@ -119,7 +119,7 @@ get processes => categorize => get more details about categories and their proce
   <li>3NF is satisfied e.g. Task table does not contain File table values to be without transitive dependency among task data and file data</li>
 </ul>
 
-## Process Steps
+## Process steps
 **_Let's number and name "to repair/modernize something in buildings" process steps that will be automated by REM system:_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ProcessSteps.jpg">
 
