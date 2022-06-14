@@ -2,7 +2,7 @@
 <p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
-<details><summary>&#x1F4D8;Click to show/hide comments </summary>
+<details><summary>&#128142;Click to show/hide comments </summary>
 <p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
 <p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
@@ -32,7 +32,7 @@ get processes => categorize => get more details about categories and their proce
 
 ## Package diagram
 **_Let's put the processes to their packages_**
-<details><summary>&#x1F4D8;Click to show/hide comments </summary>
+<details><summary>&#128142;Click to show/hide comments </summary>
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
 <p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
@@ -149,7 +149,7 @@ get processes => categorize => get more details about categories and their proce
 </details>
 
 **_Let's transform categories to classes:_**
-<details><summary>Click to show/hide categories transformation</summary>
+<details><summary>&#128142;Click to show/hide categories transformation</summary>
 <table>
   <tr>
     <th>Process Category</th>
@@ -180,7 +180,7 @@ get processes => categorize => get more details about categories and their proce
 </details>
 
 **_Let's transform steps to class functions:_**
-<details><summary>Click to show/hide steps transformation</summary>
+<details><summary>&#128142;Click to show/hide steps transformation</summary>
 <p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
 <p><b>Comment 1. </b>A step can be made up of several functions, then in Function Name column will be written several names separated by " / " symbols e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
 <p><b>Comment 2. </b>A step can be named differently in classes. Such names are separated by commas.</p>
