@@ -334,5 +334,4 @@ Consider that to repair something REM system manager (1) describes an issue, so 
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ul>
 
-**_Third, transform unit tests into code:_*
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png"/>
+**_Third, transform unit tests into code:_**
