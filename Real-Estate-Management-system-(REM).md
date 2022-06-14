@@ -168,7 +168,7 @@ get processes => categorize => get more details about categories and their proce
   </tr>
   <tr>
     <td>Work with documents</td>
-    <td>FileController</td>
+    <td>DocumentController</td>
     <td>Control work with files of different types(textual: docs, xml; visual: jpg, png; audio: mp3, wow, etc.)</td>
   </tr>
   <tr>
