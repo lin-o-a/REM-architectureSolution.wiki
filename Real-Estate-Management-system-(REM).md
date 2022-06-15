@@ -334,8 +334,8 @@ This process consists of sub-processes: to repair something, REM system manager 
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ul>
 
-**_Third, put unit test description to project structure generated from Class diagram. You can found code in architectureSolution1 root._**
-<p><b>Comment 1. </b>Then the description is translated to code by a developer</p>
-<p><b>Comment 2. </b>or I translate unit test to pseudo-code that will be translated to code by a developer</p>
-<p><b>Comment 3. </b>or create pseudo-code and put it to code or write some essential code by myself</p>
-<p><b>Comment 4. </b>Here is class where is implemented a creation of an issue.</p>
+**_Third, put unit test description to project structure generated from Class diagram_**
+<p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
+<p><b>Comment 2. </b>After unit test description locating in a project, then developer translates it to code (example is in IssueCreationService.cs))</p>
+<p><b>Comment 3. </b>Or I translate unit test to pseudo-code, put it to project, then a developer transforms it to code (example is in CheckPointService.cs)</p>
+<p><b>Comment 4. </b>Or implement essential code by myself (example is in IssueStateSynchronizationService.cs)</p>
