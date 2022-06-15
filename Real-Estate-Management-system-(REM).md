@@ -340,7 +340,8 @@ This process consists of sub-processes: to repair something, REM system manager 
 <p><b>Comment 3. </b>or create pseudo-code and put it to code or write some essential code by myself</p>
 <p><b>Comment 4. </b>Here is class where is implemented a creation of an issue.</p>
 <p><b>Comment 5. </b>Other classes can be found in architectureSolution1 root</p>
-`using System;
+`
+using System;
 
 internal class IssueCreationService : IIssueCreationService  {
     #region private 
