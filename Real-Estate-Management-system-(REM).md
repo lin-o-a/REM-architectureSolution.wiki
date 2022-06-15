@@ -17,7 +17,6 @@ A building can be repaired or improved by utility or facility services(any infor
   <li>To have an ability to account (including calculations) of object payments</li>
 </ol>
 
-
 # Description of processes
 Description stages:
 get processes => categorize => get more details about categories and their processes => get low-level details [get details about process subjects => get details about process steps that influence the subjects] => transform categories to code classes => transform steps to functions.
@@ -255,12 +254,13 @@ get processes => categorize => get more details about categories and their proce
 
 ## Class structure
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
+<p><b>Comment. </b> From Class diagram was generated C# code structure that will be used later.</p>
 
 Details:
 Let's describe in details "to repair/modernize something in buildings" process.
-Consider that to repair something REM system manager (1) describes an issue, so let's create a code for this step.
+This process consists of sub-processes: to repair something, REM system manager needs to "(1) describe an issue", so let's create a code for this step.
 
-**_First, create a scenario of an issue description and using the scenario create tests:_**
+**_First, create a scenario of an issue description and using the scenario to create tests:_**
 <table>
   <tr>
     <th>Successful scenario</th>
@@ -319,14 +319,14 @@ Consider that to repair something REM system manager (1) describes an issue, so 
   </tr>
 </table>
 
-**_Second, considering UX/UI tests, create unit tests._**
+**_Second, considering UX/UI tests, create unit test description._**
 <details><summary>&#128142;Click to show/hide comments </summary>
 <p>Considering that issue name, description, and deadline values were checked in UI test let's create a unit test with checkings of essential values.</p>
 <p><b>Why?</b> Because in the future issues will be created not only from IssueCreateion page where all fields are checked, but from another where each page will have its own business rules and check issue values according to them.</p>
 <p><b>So unit test and code implementation will have basic value checking</b> without which REM system logic will be broken if to insert issue values using only backend C#/Java code without client business rules.</p>
 </details>
 
-<p>Issue creation unit test:</p>
+<p>Description of unit test for sub-process "(1) describes an issue" of process "to repair/modernize something in buildings":</p>
 <ol>
   <li>Check if issue is not empty object</li>
   <li>Check if name and description are not empty</li>
@@ -334,4 +334,5 @@ Consider that to repair something REM system manager (1) describes an issue, so 
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ul>
 
-**_Third, transform unit tests into code:_**
+**_Third, put unit test description to C# project structure that was generated from Class diagram:_**
+
