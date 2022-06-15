@@ -343,10 +343,17 @@ This process consists of sub-processes: to repair something, REM system manager 
 `using System;
 
 internal class IssueCreationService : IIssueCreationService  {
+    #region private 
+    private bool CheckIssue(Issue issue)
+    {
+        return true;
+    }
+    #endregion
 
-	
-        public void Create() {
-		throw new System.NotImplementedException("Not implemented");
+    #region public
+    public void Create(Issue issue) {
+        var hasCorrectValues = CheckIssue(issue);
 	}
+    #endregion
 }
 `
