@@ -334,27 +334,8 @@ This process consists of sub-processes: to repair something, REM system manager 
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ul>
 
-**_Third, put unit test description to project structure generated from Class diagram:_**
+**_Third, put unit test description to project structure generated from Class diagram. You can found code in architectureSolution1 root._**
 <p><b>Comment 1. </b>Then the description is translated to code by a developer</p>
 <p><b>Comment 2. </b>or I translate unit test to pseudo-code that will be translated to code by a developer</p>
 <p><b>Comment 3. </b>or create pseudo-code and put it to code or write some essential code by myself</p>
 <p><b>Comment 4. </b>Here is class where is implemented a creation of an issue.</p>
-<p><b>Comment 5. </b>Other classes can be found in architectureSolution1 root</p>
-`
-using System;
-
-internal class IssueCreationService : IIssueCreationService  {
-    #region private 
-    private bool CheckIssue(Issue issue)
-    {
-        return true;
-    }
-    #endregion
-
-    #region public
-    public void Create(Issue issue) {
-        var hasCorrectValues = CheckIssue(issue);
-	}
-    #endregion
-}
-`
