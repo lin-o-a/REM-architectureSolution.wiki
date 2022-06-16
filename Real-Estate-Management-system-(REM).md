@@ -18,8 +18,6 @@ A building can be repaired or improved by utility or facility services(any infor
 </ol>
 
 # Description of processes
-Description stages:
-get processes => categorize => get more details about categories and their processes => get low-level details [get details about process subjects => get details about process steps that influence the subjects] => transform categories to code classes => transform steps to functions.
 
 ## Process list
 **_Let's extract processes from the requirements_**
@@ -30,7 +28,7 @@ get processes => categorize => get more details about categories and their proce
 </ul>
 
 ## Package diagram
-**_Let's put the processes to their packages_**
+**_Let's put the processes to their packages (made using General system and graph theories)_**
 <details><summary>&#128142;Click to show/hide comments </summary>
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
@@ -246,7 +244,7 @@ get processes => categorize => get more details about categories and their proce
 
 # Technical preferences
 <p>REM system should be written using</p>
-<ul><li>.NET 5, C#/Java, NodeJs, React</li></ul>
+<ul><li>.NET 5, C#/Java, JS, NodeJs, React(microfrontend), Cucumber(E2E tests), Jasmine(JS tests)</li></ul>
 
 # Code
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
@@ -257,6 +255,7 @@ get processes => categorize => get more details about categories and their proce
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
+<p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
 
 Details:
 Let's describe in details "to repair/modernize something in buildings" process.
