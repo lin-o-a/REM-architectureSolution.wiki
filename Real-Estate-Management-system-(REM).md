@@ -35,6 +35,7 @@ get processes => categorize => get more details about categories and their proce
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
 <p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
+<p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time. 2. Independent system's give an ability to work with each and do not influence others.</p>
 <ol>
   <li>Core Management</li>
   <li>Code Quality Acceleration Management</li>
