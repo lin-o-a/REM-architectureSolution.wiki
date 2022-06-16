@@ -253,7 +253,7 @@ get processes => categorize => get more details about categories and their proce
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
 
 ## Class structure
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagramm.png" />
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 
