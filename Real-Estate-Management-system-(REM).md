@@ -187,32 +187,26 @@ A building can be repaired or improved by utility or facility services(any infor
   <tr>
     <th>Step Name</th>
     <th>ClassName=>FunctionName()</th>
-    <th>Description</th>
   </tr>
   <tr>
     <td>(1) describe an issue</td>
     <td>Made up of IssueController=>Create() and IssueController=>Change()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(2) add issue tasks</td>
     <td>Described in IssueController=>CreateTask() and IssueTaskController=>Create()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(3) find an implementer of the task</td>
     <td>IssueController=>FindUtilityService()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(4) to document acts of communication about task</td>
     <td>TaskController=>TaskCheckPointService=>Create()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(5) save task communication results</td>
     <td>IssueTaskController=>AddResult()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(6) to document repair task progress</td>
@@ -222,22 +216,18 @@ A building can be repaired or improved by utility or facility services(any infor
   <tr>
     <td>(7) get and save result documents of repair task</td>
     <td>Made up of DocumentController=>Add() and DocumentController=>Change()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(8) review task result documents</td>
     <td>DocumentController=>Open()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(9) sign task result(and other) documents</td>
     <td>DocumentController=>Sign()</td>
-    <td></td>
   </tr>
   <tr>
     <td>(10) send message</td>
     <td>Made up of NotificationService=>CreateRequest() and NotificationService=>SendRequest()</td>
-    <td></td>
   </tr>
 </table>
 </details>
