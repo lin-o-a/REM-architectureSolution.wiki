@@ -47,7 +47,7 @@ get processes => categorize => get more details about categories and their proce
 </ol>
 <p><b>Comment 4. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
 </details>
-<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagramm.png"/>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 ## Process details survey
 **_Let`s delineate "to repair/modernize something in buildings" process details._**
