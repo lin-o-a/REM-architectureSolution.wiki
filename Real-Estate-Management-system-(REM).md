@@ -114,7 +114,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <ul>
   <li>To satisy 1NF all nested values are extracted to tables e.g. tasks are extracted to a table Task instead writing tasks separated by commas to Issue table Issue</li>
   <li>Each table made from described entities will have records each of which has an id to satisfy 2NF</li>
-  <li>3NF is satisfied e.g. Task table does not contain File table values to be without transitive dependency among task data and file data</li>
+  <li>3NF is satisfied e.g. Task table does not contain File(Document) table values to be without transitive dependency among task data and file data(documents).</li>
 </ul>
 
 ## Process steps
