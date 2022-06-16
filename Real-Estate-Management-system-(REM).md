@@ -35,18 +35,18 @@ get processes => categorize => get more details about categories and their proce
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
 <p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
-<p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time. 2. Independent system's give an ability to work with each and do not influence others.</p>
+<p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
 <ol>
   <li>Core Management</li>
   <li>Code Quality Acceleration Management</li>
 </ol>
-<p><b>Comment 3. </b>How REM system is connected with the requirement processes:</p>
+<p><b>Comment 4. </b>How REM system is connected with the requirement processes:</p>
 <ol>
   <li>Account management involves an account of buildings, landlords and tenants</li>
   <li>Maintenance management involves building(s) repairing, modernization and related activities as issue management</li>
   <li>Transaction management involves building(s) payment calculation and documentation</li>
 </ol>
-<p><b>Comment 4. </b>Sub-systems of the system are independent and do not communicate with each other.</p>
+<p><b>Comment 5. </b>Sub-systems of the system are independent and do not communicate with each other, thus developers work in parallel and do not disturb each other.</p>
 </details>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
