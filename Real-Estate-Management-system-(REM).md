@@ -338,5 +338,5 @@ This process consists of sub-processes: to repair something, REM system manager 
 **_Third, put unit test description to project structure generated from Class diagram_**
 <p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
 <p><b>Comment 2. </b>As a next step, a developer transforms unit test description to code and test (example of the description structuring is in IssueController and IssueCreationService.cs)</p>
-<p><b>Comment 3. </b>In some cases I translate unit test description to pseudo-code, put it to project, then a developer transforms it to code</p>
-<p><b>Comment 4. </b>Or implement essential code by myself</p>
+<p><b>Comment 3. </b>In some cases I translate unit test description to pseudo-code and put it to project</p>
+<p><b>Comment 4. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
