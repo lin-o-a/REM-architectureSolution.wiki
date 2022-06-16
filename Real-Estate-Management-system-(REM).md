@@ -330,13 +330,13 @@ This process consists of sub-processes: to repair something, REM system manager 
 <p>Description of unit test for sub-process "(1) describes an issue" of process "to repair/modernize something in buildings":</p>
 <ol>
   <li>Check if issue is not empty object</li>
-  <li>Check if name and description are not empty</li>
+  <li>Check if name and description are not empty and have values obeyed to BR1, BR2</li>
   <li>Check if issue was created by requesting new issue id from a database</li>
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ol>
 
 **_Third, put unit test description to project structure generated from Class diagram_**
 <p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
-<p><b>Comment 2. </b>After unit test description => locate it in a project, then developer transforms it to code (example is in IssueController and IssueCreationService.cs)</p>
-<p><b>Comment 3. </b>Or I translate unit test to pseudo-code, put it to project, then a developer transforms it to code</p>
+<p><b>Comment 2. </b>As a next step, a developer transforms unit test description to code and test (example of the description structuring is in IssueController and IssueCreationService.cs)</p>
+<p><b>Comment 3. </b>In some cases I translate unit test description to pseudo-code, put it to project, then a developer transforms it to code</p>
 <p><b>Comment 4. </b>Or implement essential code by myself</p>
