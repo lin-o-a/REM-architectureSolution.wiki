@@ -254,7 +254,8 @@ get processes => categorize => get more details about categories and their proce
 
 ## Class structure
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
-<p><b>Comment. </b> From Class diagram was generated C# code structure that will be used later.</p>
+<p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
+<p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 
 Details:
 Let's describe in details "to repair/modernize something in buildings" process.
