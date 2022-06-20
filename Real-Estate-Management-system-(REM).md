@@ -45,7 +45,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 **_Let's show the package structure in a diagram (made considering General system and graph theories)_**
 <p>In a diagram, except for packages with real estate domain logic(Facility, Property, Account Management packages) there are some with technical domain logic.</p>
-<p>E.g. package named _File Data Management_ that is used to convert file documents from/to different extensions or manage their storing(e.g. database) configurations; dependency injection mechanism(_Code Management_ package) and one another regarding data encryption algorithms(_Security Management_) combined into _Core Management_.</p>
+<p>E.g. <em>File Data Management</em> that is used to convert file documents from/to different extensions or manage their storing(e.g. database) configurations; dependency injection mechanism(<em>Code Management</em> package) and one another regarding data encryption algorithms(<em>Security Management</em>) combined into <em>Core Management</em>.</p>
 
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
