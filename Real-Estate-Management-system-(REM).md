@@ -30,7 +30,7 @@ A building can be repaired or improved by utility or facility services(any infor
 ## Package diagram
 **_Let's describe packages across which are spread the processes:_**
 <ol>
-  <li>Account management package involves an account of buildings, landlords and tenants</li>
+  <li>Account management package involves an account of buildings, landlords and tenants incl. rental documents management</li>
   <li>Maintenance management package involves building(s) repairing, modernization and related activities as issue management</li>
   <li>Transaction management package involves building(s) payment calculation and documentation</li>
 </ol>
@@ -44,7 +44,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </details>
 
 **_Let's show the package structure in a diagram (made considering General system and graph theories)_**
-<p><b>Comment. </b> In a diagram, except for packages with domain logic(_Facility, Property, Account Management_ packages), there are technical basic packages for working with file documents and their storage(e.g. database) named _File Data Management_; dependency injection mechanism(_Code Management_) and a package with data encryption algorithms(_Security Management_) combined into _Core Management_ package. _Core Management_ package functionality is included in enterprise projects usually by default.</p>
+<p><b>Comment. </b> In a diagram, except for packages with domain logic(_Facility, Property, Account Management_ packages), there are technical basic packages: package named _File Data Management_ to convert file documents from/to different extensions or manage their storing(e.g. database) ways; dependency injection mechanism(_Code Management_) and a package with data encryption algorithms(_Security Management_) combined into _Core Management_. _Core Management_ package functionality is included in enterprise projects usually by default.</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 ## Process details survey
