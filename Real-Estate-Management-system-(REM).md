@@ -73,7 +73,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
    <td>4</td>
-   <td>What to find a utility service?</td>
+   <td>How to find a utility service?</td>
    <td>A client(an owner of REM system) has a &#x1F538; list of utility services with whom have active &#x1F538; contracts. &#x1F538; Call send message to them</td>
   </tr>
   <tr>
@@ -83,12 +83,12 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
    <td>6</td>
-   <td>If we agreed the issue, then what information to save? An agreement or talk information?</td>
+   <td>If we agreed on the issue, then what information to save? An agreement or talk information?</td>
    <td>There is a need to document an &#x1F538; agreement about repair(what, who, for what cost, when...)</td>
   </tr>
   <tr>
    <td>7</td>
-   <td>When a utility service repairs something do we need to document repair &#x1F538; progress?</td>
+   <td>When a utility service repairs something, then do we need to document a repair &#x1F538; progress?</td>
    <td>Yes, document when and for what period repairing was in progress, suspend, review states</td>
   </tr>
   <tr>
@@ -98,7 +98,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
   <tr>
    <td>9</td>
-   <td>To document the call, &#x1F538; to attach the documents to the issue?</td>
+   <td>Is there a need to document the call, &#x1F538; to attach the documents to the issue?</td>
    <td>Yes and document that repair is done and will be reviewed</td>
   </tr>
   <tr>
