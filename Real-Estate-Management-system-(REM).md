@@ -261,7 +261,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
 
 ## Class structure
-**_Let's represent the component classes and functions in a Class diagram._**
+**_Let's represent <em>Issue Management</em> and a related <em>File Data Management</em> components' classes and functions in a Class diagram._**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
