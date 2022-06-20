@@ -255,11 +255,12 @@ A building can be repaired or improved by utility or facility services(any infor
 <ul><li>.NET 5, C#/Java, JS, NodeJs, React(microfrontend), Cucumber(E2E tests), Jasmine(JS tests)</li></ul>
 
 # Code
-**_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
+**_Above were described packages and their internal structure(classes and their functions). Let's mix package information with classes and represent in a Component diagram_**
 ## Component diagram
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ComponentDiagram.png" />
 
 ## Class structure
+**_Let's mix classes with functions information and represent in a Class diagram._**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
@@ -295,7 +296,7 @@ A building can be repaired or improved by utility or facility services(any infor
   </tr>
 </table>
 
-
+**_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
 ## Implementation details
 <p>Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
 Consider that to repair something REM system manager needs to "(1) describe an issue", so let's create a code for this step.</p>
