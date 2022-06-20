@@ -48,7 +48,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 ## Process details survey
-**_Let`s delineate "to repair/modernize something in buildings" process details._**
+**_Let`s delineate the second process "to repair/modernize something in buildings" details._**
 <p>Do it by surveying our client and/or analyst:</p>
 <table>
   <tr>
