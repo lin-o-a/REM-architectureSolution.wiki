@@ -274,7 +274,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 
-## Details
+## Implementation details
 <p>Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
 Consider that to repair something REM system manager needs to "(1) describe an issue", so let's create a code for this step.</p>
 
