@@ -244,7 +244,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 <p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
 
-###About class structure and its flexibility
+## Flexibility details
 <table>
   <tr>
     <th>№</th>
@@ -274,9 +274,9 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 
 
-**_Details:_**
-Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
-Consider that to repair something REM system manager needs to "(1) describe an issue", so let's create a code for this step.
+## Details
+<p>Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
+Consider that to repair something REM system manager needs to "(1) describe an issue", so let's create a code for this step.</p>
 
 **_First, create a scenario for "(1) describe an issue", then transform to E2E test:_**
 <table>
