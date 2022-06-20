@@ -243,15 +243,15 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 <p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
 
-Details:
-Let's describe in details "to repair/modernize something in buildings" process.
-This process consists of sub-processes: to repair something, REM system manager needs to "(1) describe an issue", so let's create a code for this step.
+**_Details:_**
+Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
+Consider that to repair something REM system manager needs to "(1) describe an issue", so let's create a code for this step.
 
-**_First, create a scenario of an issue description and using the scenario to create tests:_**
+**_First, create a scenario for "(1) describe an issue", then transform to E2E test:_**
 <table>
   <tr>
     <th>Successful scenario</th>
-    <th>UX/UI test (essentials)</th>
+    <th>UI test (essentials)</th>
   </tr>
   <tr>
     <td>
@@ -315,8 +315,12 @@ This process consists of sub-processes: to repair something, REM system manager 
   <li>Check if issue documents were added by requesting each added document id from a database</li>
 </ol>
 
-**_Third, put unit test description to project structure generated from Class diagram_**
+**_Third, put unit test description to project structure that was generated from Class diagram_**
+<details><summary>&#128142;Click to show/hide comments </summary>
+<p><b>Comment 0. </b>Use TDD to create REM system and have a clear vision of a system internal structure</p>
 <p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
-<p><b>Comment 2. </b>As a next step, a developer transforms unit test description to code and test (example of the description structuring is in IssueController and IssueCreationService.cs)</p>
-<p><b>Comment 3. </b>In some cases I translate unit test description to pseudo-code and put it to project</p>
-<p><b>Comment 4. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
+<p><b>Comment 2. </b>In some cases I translate unit test description to pseudo-code and put it to project</p>
+<p><b>Comment 3. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
+</details>
+Example of what a developer gets to transform to code:
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/CodeExample.png" />
