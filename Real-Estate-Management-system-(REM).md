@@ -28,7 +28,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </ul>
 
 ## Package diagram
-**_Let's describe packages across which are spread the processes:
+**_Let's describe packages across which are spread the processes:_**
 <ol>
   <li>Account management package involves an account of buildings, landlords and tenants</li>
   <li>Maintenance management package involves building(s) repairing, modernization and related activities as issue management</li>
@@ -42,7 +42,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
 <p><b>Comment 4. </b>Sub-systems of the system are independent and do not communicate with each other, thus developers work in parallel and do not disturb each other.</p>
 </details>
-**_Let's show the package structure within the structure of a whole project (made using General system and graph theories)_**_**
+**_Let's show the package structure within the structure of a whole project (made using General system and graph theories)_**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 ## Process details survey
