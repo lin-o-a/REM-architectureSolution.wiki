@@ -239,28 +239,35 @@ A building can be repaired or improved by utility or facility services(any infor
 
 ## Class structure
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
+
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 <p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
-### Briefly about class structure and its flexibility
+
+###About class structure and its flexibility
 <table>
   <tr>
+    <th>№</th>
     <th>Question</th>
     <th>Answer</th>
   </tr>
   <tr>
+    <td>1</td>
     <td>Why functionality is spread across packages?</td>
     <td>Each package is a subset of independent functionality. Hence it can be reused in other systems by importing of the package and related Database, DI packages. They are encapsulated logically and physically by modifiers e.g. internal or protected, etc.</td>
   </tr>
   <tr>
+    <td>2</td>
     <td>What is it a controller class?</td>
     <td>It is a class with an action order of a process. Each action is usually defined by a call to a service that implement the action</td>
   </tr>
   <tr>
+    <td>3</td>
     <td>What are controller classes for?</td>
     <td>For accelerating REM system flexibility. It is easy to change action order or substitute it at all. Also, the services that are called from a controller can be changed independently and do not influence controller action order</td>
   </tr>
   <tr>
+    <td>4</td>
     <td>How to reuse services from one package in another?</td>
     <td>Via controller class. A controller class is like a manager of a department who can find and connect his/her people with another department service to do some job</td>
   </tr>
