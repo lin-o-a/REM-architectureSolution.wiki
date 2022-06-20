@@ -307,12 +307,6 @@ This process consists of sub-processes: to repair something, REM system manager 
 </table>
 
 **_Second, considering UX/UI tests, create unit test description._**
-<details><summary>&#128142;Click to show/hide comments </summary>
-<p>Considering that issue name, description, and deadline values were checked in UI test let's create a unit test with checkings of essential values.</p>
-<p><b>Why?</b> Because in the future issues will be created not only from IssueCreateion page where all fields are checked, but from another where each page will have its own business rules and check issue values according to them.</p>
-<p><b>So unit test and code implementation will have basic value checking</b> without which REM system logic will be broken if to insert issue values using only backend C#/Java code without client business rules.</p>
-</details>
-
 <p>Description of unit test for sub-process "(1) describes an issue" of process "to repair/modernize something in buildings":</p>
 <ol>
   <li>Check if issue is not empty object</li>
