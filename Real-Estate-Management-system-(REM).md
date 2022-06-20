@@ -1,5 +1,5 @@
 # User story
-<p>The client wants to account for buildings and building groups' information incl. landlords and tenants.
+<p>The client wants to account for buildings information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 <details><summary>&#128142;Click to show/hide comments </summary>
