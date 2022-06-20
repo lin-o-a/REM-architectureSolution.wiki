@@ -49,50 +49,62 @@ A building can be repaired or improved by utility or facility services(any infor
 <p>Do it by surveying our client and/or analyst:</p>
 <table>
   <tr>
+   <th>№</th>
    <th>Question</th>
    <th>Answer</th>
   </tr>
   <tr>
+   <td>1</td>
    <td>What to repair?</td>
    <td>&#x1F538; Heating system or broken floor</td>
   </tr>
   <tr>
+   <td>2</td>
    <td>Where to repair?</td>
    <td>&#x1F538; In apartment(s), common room(s), whole building(s)</td>
   </tr>
   <tr>
+   <td>3</td>
    <td>How to repair?</td>
    <td>Not important, because it`s doing by a &#x1F538; utility service</td>
   </tr>
   <tr>
+   <td>4</td>
    <td>What to find a utility service?</td>
    <td>A client(an owner of REM system) has a &#x1F538; list of utility services with whom have active &#x1F538; contracts. &#x1F538; Call send message to them</td>
   </tr>
   <tr>
+   <td>5</td>
    <td>What to tell them?</td>
    <td>Describe an &#x1F538; issue(what, where, what do you need to repair). Ask about implementation deadline and cost</td>
   </tr>
   <tr>
+   <td>6</td>
    <td>If we agreed the issue, then what information to save? An agreement or talk information?</td>
    <td>There is a need to document an &#x1F538; agreement about repair(what, who, for what cost, when...)</td>
   </tr>
   <tr>
+   <td>7</td>
    <td>When a utility service repairs something do we need to document repair &#x1F538; progress?</td>
    <td>Yes, document when and for what period repairing was in progress, suspend, review states</td>
   </tr>
   <tr>
+   <td>8</td>
    <td>How to know that repair is done?</td>
    <td>&#x1F538; A utility service calls, sends a message with result proof documents(textual and/or image and/or sound files) via email</td>
   </tr>
   <tr>
+   <td>9</td>
    <td>To document the call, &#x1F538; to attach the documents to the issue?</td>
    <td>Yes and document that repair is done and will be reviewed</td>
   </tr>
   <tr>
+   <td>10</td>
    <td>How to review the result?</td>
    <td>&#x1F538; By yourself or by assistant or by inspection of the result proofs</td>
   </tr>
   <tr>
+   <td>11</td>
    <td>If the review was successful, then to &#x1F538; document that the repair was done successfully?</td>
    <td>Yes and add &#x1F538; e-signature to the &#x1F538; result document</td>
   </tr>
@@ -120,24 +132,29 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let's categorize process steps:_**
 <table>
   <tr>
+    <th>№</td>
     <th>Category</th>
     <th>Steps</th>
   </tr>
   <tr>
-    <td>Work with issue</td>
-    <td>(1) describe an issue; (2) add issue tasks; (6) document repair progress</td>
+   <td>1</td>
+   <td>Work with issue</td>
+   <td>(1) describe an issue; (2) add issue tasks; (6) document repair progress</td>
   </tr>
   <tr>
-    <td>Work with task</td>
-    <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress; (8) review task result documents </td>
+   <td>2</td> 
+   <td>Work with task</td>
+   <td>(2) add issue tasks; (3) find an implementer of the task; (4) to document acts of communication about task; (5) save task communication results; (6) document repair task progress; (8) review task result documents </td>
   </tr>
   <tr>
-    <td>Work with documents</td>
-    <td>(7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
+   <td>3</td>
+   <td>Work with documents</td>
+   <td>(7) get and save result documents of repair task; (8) review task result documents (9) sign task result(and other) documents</td>
   </tr>
   <tr>
-    <td>Work with notifications</td>
-    <td>(10) send message to a manager about task progress or modernization or with result documents or with a clarification about task</td>
+   <td>4</td>
+   <td>Work with notifications</td>
+   <td>(10) send message to a manager about task progress or modernization or with result documents or with a clarification about task</td>
   </tr>
 </table>
 </details>
