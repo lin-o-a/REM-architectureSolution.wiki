@@ -36,7 +36,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
 <ol>
   <li>Core Management</li>
-  <li>Code Quality Acceleration Management</li>
+  <li>Security Management</li>
 </ol>
 <p><b>Comment 4. </b>How REM system is connected with the requirement processes:</p>
 <ol>
