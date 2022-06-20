@@ -39,10 +39,12 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 0. </b>Package = System = C# Solution.</p>
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
 <p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
-<p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
+<p><b>Comment 3. </b>What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
 <p><b>Comment 4. </b>Sub-systems of the system are independent and do not communicate with each other, thus developers work in parallel and do not disturb each other.</p>
 </details>
-**_Let's show the package structure within the structure of a whole project (made using General system and graph theories)_**
+
+**_Let's show the package structure in a diagram (made considering General system and graph theories)_**
+<p><b>Comment. </b> In a diagram, except packages with domain logic(combined into 1 "Real Estate Management" package), there technical basic packages for working with storage(e.g. database) named "Data Storage Management", dependency injection mechanism("Code Management") and a package with data encryption algorithms("Security Management") that are included in my projects usually by default.</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/PackageDiagram.png"/>
 
 ## Process details survey
