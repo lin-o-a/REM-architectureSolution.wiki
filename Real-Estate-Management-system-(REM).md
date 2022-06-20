@@ -34,10 +34,6 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 1. </b>System is a logical unit that combine its subsystems by an idea considering a domain logic.</p>
 <p><b>Comment 2. </b>This is a diagram of REM and related systems:</p>
 <p><b>Comment 3. What's the aim of such division?</b>1. Every developer works only with 1 and several related services at a time and do not need to store all the project every time.</p>
-<ol>
-  <li>Core Management</li>
-  <li>Security Management</li>
-</ol>
 <p><b>Comment 4. </b>How REM system is connected with the requirement processes:</p>
 <ol>
   <li>Account management involves an account of buildings, landlords and tenants</li>
