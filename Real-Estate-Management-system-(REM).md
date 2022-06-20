@@ -242,6 +242,30 @@ A building can be repaired or improved by utility or facility services(any infor
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 <p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
+### Briefly about class structure and its flexibility
+<table>
+  <tr>
+    <th>Question</th>
+    <th>Answer</th>
+  </tr>
+  <tr>
+    <td>Why functionality is spread across packages?</td>
+    <td>Each package is a subset of independent functionality. Hence it can be reused in other systems by importing of the package and related Database, DI packages. They are encapsulated logically and physically by modifiers e.g. internal or protected, etc.</td>
+  </tr>
+  <tr>
+    <td>What is it a controller class?</td>
+    <td>It is a class with an action order of a process. Each action is usually defined by a call to a service that implement the action</td>
+  </tr>
+  <tr>
+    <td>What are controller classes for?</td>
+    <td>For accelerating REM system flexibility. It is easy to change action order or substitute it at all. Also, the services that are called from a controller can be changed independently and do not influence controller action order</td>
+  </tr>
+  <tr>
+    <td>How to reuse services from one package in another?</td>
+    <td>Via controller class. A controller class is like a manager of a department who can find and connect his/her people with another department service to do some job</td>
+  </tr>
+</table>
+
 
 **_Details:_**
 Let's describe a way in which we will get code for a part of "to repair/modernize something in buildings" process.
@@ -317,10 +341,10 @@ Consider that to repair something REM system manager needs to "(1) describe an i
 
 **_Third, put unit test description to project structure that was generated from Class diagram_**
 <details><summary>&#128142;Click to show/hide comments </summary>
-<p><b>Comment 0. </b>Use TDD to create REM system and have a clear vision of a system internal structure</p>
-<p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
+<p><b>Comment 0. </b>In this project is used TDD to create REM system, because it helps to capture a clear vision of domain processes and their implementation(i.e. code)</p>
 <p><b>Comment 2. </b>In some cases I translate unit test description to pseudo-code and put it to project</p>
 <p><b>Comment 3. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
+<p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
 </details>
 Example of what a developer gets to transform to code:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/CodeExample.png" />
