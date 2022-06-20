@@ -116,7 +116,7 @@ A building can be repaired or improved by utility or facility services(any infor
 
 ## Process data that is represented in Entity-Relationship diagram
 <p><b>Comment 0. </b>The entities are valuable things marked by &#x1F538; symbol in the survey.</p>
-<p><b>Comment 1. </b>Look to diagram from the right bottom corner to the left top corner</p>
+<p><b>Comment 1. </b>Look at the diagram from the right bottom corner to the left top corner</p>
 <p><b>Comment 2. </b>The diagram is also called a database conceptual model of entities</p>
 <p><b>Comment 3. </b>It is made based on the survey and by using David Hay practices</p>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ERDiagram.png"/>
