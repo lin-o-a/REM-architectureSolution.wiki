@@ -3,10 +3,10 @@
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
 <details><summary>&#128142;Click to show/hide comments </summary>
-<p>Comment 1: if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
-<p>Comment 2: in property management, a building is called an object, thus in a system should be this term.</p>
-<p>Comment 3: property manager has a right to see all tenants' rent payments, but tenants have not.</p>
-<p>Comment 4: facility service we do not account for now, but considering for the future.</p>
+<p><b>Comment 1: </b>if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
+<p><b>Comment 2: </b>in property management, a building is called an object, thus in a system should be this term.</p>
+<p><b>Comment 3: </b>property manager has a right to see all tenants' rent payments, but tenants have not.</p>
+<p><b>Comment 4: </b>facility service we do not account for now, but considering for the future.</p>
 </details>
 
 # Functional requirements
