@@ -376,5 +376,5 @@ Consider that to repair something REM system manager needs to "(1) describe an i
 <p><b>Comment 3. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
 <p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
 </details>
-Example of what a developer gets to transform to code:
+Example of what a developer gets to transform to code(with possible code constructions and descriptions)
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/IssueControllerCodeExample.png" />
