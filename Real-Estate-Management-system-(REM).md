@@ -295,6 +295,16 @@ A building can be repaired or improved by utility or facility services(any infor
     <td>How to reuse services from one package in another?</td>
     <td>Via controller class. A controller class is like a manager of a department who can find and connect his/her people with another department service to do some job</td>
   </tr>
+  <tr>
+    <td>5</td>
+    <td>Why we do not extract each class function to a separate service? Such service could be reused in other components or packages</td>
+    <td>It would be reused not efficiently: 1. code will be messed and hard to manage, because of too many general functions, functions' mixed domain purposes, code viscous changes(one of Design smells) 3. Will be more files and classes, therefore the code will be hard to read, then to change</td>
+  </tr>
+  <tr>
+    <td>6</td>
+    <td>Why interfaces?</td>
+    <td>Because of SOLID principles obeying, General system theory rules adoption, etc.</td>
+  </tr>
 </table>
 
 ## Implementation details
