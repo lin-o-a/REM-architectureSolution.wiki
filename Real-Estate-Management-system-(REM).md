@@ -371,10 +371,10 @@ Consider that to repair something REM system manager needs to "(1) describe an i
 
 **_Third, put unit test description to project structure that was generated from Class diagram_**
 <details><summary>&#128142;Click to show/hide comments </summary>
-<p><b>Comment 0. </b>In this project is used TDD to create REM system, because it helps to capture a clear vision of domain processes and their implementation(i.e. code)</p>
+<p><b>Comment 1. </b>In this project is used TDD to create REM system, because it helps to capture a clear vision of domain processes and their implementation(i.e. code)</p>
 <p><b>Comment 2. </b>In some cases I translate unit test description to pseudo-code and put it to project</p>
 <p><b>Comment 3. </b>Or implement essential code in a project by myself and other is finished by a developer</p>
-<p><b>Comment 1. </b>You can found code in architectureSolution1 root</p>
+<p><b>Comment 4. </b>You can found code in architectureSolution1 root</p>
 </details>
 Example of what a developer gets to transform to code(with possible code constructions and descriptions)
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/IssueControllerCodeExample.png" />
