@@ -12,7 +12,7 @@ A building can be repaired or improved by utility or facility services(any infor
 # Functional requirements
 **_Let`s extract requirements from the User story_**
 <ol>
-  <li>To have an ability to account of objects, landlords, tenants</li>
+  <li>To have an ability to account of objects(buildings), landlords, tenants</li>
   <li>To have an ability to account of object issues(e.g. repairings, improvements)</li>
   <li>To have an ability to account (including calculations) of object payments</li>
 </ol>
