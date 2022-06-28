@@ -1,6 +1,5 @@
 _Tooltip:_
-_in the solution some paragraphs are hidden. To open them, please, click to(if you are using a computer) or tap by finger(if use touch screen devices) "&#128142;Click to show/hide" text_
-
+_in the solution some paragraphs are hidden. To open them, please, click to(if you are using a computer) or tap by finger(if you are using touch screen devices) "&#128142;Click to show/hide" text_
 
 # User story
 <p>The client wants to account for buildings information incl. landlords and tenants.
