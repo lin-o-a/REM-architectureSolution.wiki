@@ -1,5 +1,5 @@
-_Tooltip_
-_In the solution some paragraphs are hidden. To open them, please, click to(if you are using a computer) or tap by finger(if use touch screen devices) "&#128142;Click to show/hide" text_
+_Tooltip:_
+_in the solution some paragraphs are hidden. To open them, please, click to(if you are using a computer) or tap by finger(if use touch screen devices) "&#128142;Click to show/hide" text_
 
 
 # User story
