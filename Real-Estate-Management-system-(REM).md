@@ -267,7 +267,7 @@ A building can be repaired or improved by utility or facility services(any infor
 **_Let's represent <em>Issue Management</em> and a related <em>Account Management(with Document Management inside it)</em> components' classes and functions in a Class diagram._**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 
-<p><b>Comment 1. </b>From Class diagram was generated C# code structure that will be used later.</p>
+<p><b>Comment 1. </b>From Class diagram was generated C# code structure(and moved to a visual studio .NET 5 project) that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
 <p><b>Comment 3. </b>DocumentController can be made with E. Gamma Strategy pattern to choose with what type of document will be work</p>
 
