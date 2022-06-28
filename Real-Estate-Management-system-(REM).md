@@ -1,8 +1,12 @@
+_Tooltip_
+_In the solution some paragraphs are hidden. To open them, please, click to(if you are using a computer) or tap by finger(if use touch screen devices) "&#128142;Click to show/hide" text_
+
+
 # User story
 <p>The client wants to account for buildings information incl. landlords and tenants.
 The tenants pay rent for living there(should be accounted for).
 A building can be repaired or improved by utility or facility services(any information should be accounted for).</p>
-<details><summary>&#128142;Click to show/hide comments </summary>
+<details><summary>&#128142;Click to show/hide comments</summary>
 <p><b>Comment 1: </b>if a tenant(not a landlord) pays for it, then the sum is included in his/her rent payment.</p>
 <p><b>Comment 2: </b>in property management, a building is called an object, thus in a system should be this term.</p>
 <p><b>Comment 3: </b>property manager has a right to see all tenants' rent payments, but tenants have not.</p>
