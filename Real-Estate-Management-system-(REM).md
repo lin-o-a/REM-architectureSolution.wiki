@@ -268,7 +268,13 @@ A building can be repaired or improved by utility or facility services(any infor
 
 ## Class structure
 **_Let's represent <em>Issue Management</em> and a related <em>Account Management(with Document Management inside it)</em> components' classes and functions in a Class diagram._**
+**Monolithic variant**
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
+
+**Miniservice variant**
+<details><summary>&#128142;Click to show/hide comments</summary>
+<img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/MiniserviceClassDiagram.png"/>
+</details>
 
 <p><b>Comment 1. </b>From Class diagram was generated C# code structure(and moved to a visual studio .NET 5 project) that will be used later.</p>
 <p><b>Comment 2. </b>Communication and Notification services now are not in the structure to remove a redundant complexity.</p>
