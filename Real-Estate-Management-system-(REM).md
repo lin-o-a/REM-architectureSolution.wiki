@@ -198,7 +198,7 @@ A building can be repaired or improved by utility or facility services(any infor
 </table>
 </details>
 
-**_Let's transform steps to class functions:_**
+**_Let's transform steps into class functions:_**
 <details><summary>&#128142;Click to show/hide steps transformation</summary>
 <p><b>Comment 0. </b>Function Name is written in a form of "ClassName=>FunctionName()".</p>
 <p><b>Comment 1. </b>A step can be made up of several functions, then in Function Name column will be written several names separated by " / " symbols e.g. step "(1) describe an issue", unified name "CreateIssue()/ChangeIssue".</p>
@@ -258,6 +258,9 @@ A building can be repaired or improved by utility or facility services(any infor
 <ul><li>.NET 5, C#/Java, JS, NodeJs, React(microfrontend), Cucumber(E2E tests), Jasmine(JS tests)</li></ul>
 
 # Code
+**Solution is created mostly using a monolithic architecture with SOA but has examples of how to do the solution using miniservices(a balanced mix of a monolithic architecture and microservices(SOA i.e. service-oriented architecture variant)).**
+**Both variants are flexible and effective if they are developed and maintained considering corresponding architecture variant rules.**
+
 **_Let's sequentially transform described before "to repair/modernize something in buildings" process to code._**
 **_Above were described packages and their internal structure(classes and their functions). Let's represent components of <em>Issue Management</em> of <em>Real Estate Management</em> package in a Component diagram_**
 ## Component diagram
