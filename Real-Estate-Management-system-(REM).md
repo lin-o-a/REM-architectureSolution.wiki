@@ -272,7 +272,7 @@ A building can be repaired or improved by utility or facility services(any infor
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/ClassDiagram.png" />
 
 **Miniservice variant**
-<details><summary>&#128142;Click to show/hide comments</summary>
+<details><summary>&#128142;Click to show/hide miniservice diagram</summary>
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/MiniserviceClassDiagram.png"/>
 </details>
 
