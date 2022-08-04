@@ -33,14 +33,14 @@ The last one looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/microservices.png"/>
 
 **Conclusions.**
-Citation:
-“Operational Complexity
+Citation: “
+* Problem with operational complexity
 Because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools. 
-Limited Environmental Control 
-Security Threats
-Communication
+* Limited Environmental Control 
+* Security Threats
+* Communication
 Independent microservices are standalone applications that have to communicate with each other. If the infrastructure layers that facilitate resource sharing across services are poorly configured, the result is a suboptimal application with a slow response time. 
-Open Source and Third-Party Code Vulnerabilities”
+* Open Source and Third-Party Code Vulnerabilities”
 For a whole description, please visit https://www.kiuwan.com/overcoming-microservices-architecture-risks/
 
 **Miniservice architecture reasoning**
