@@ -27,7 +27,8 @@ Hard to comprehend, often easier to do high coupled components and classes with 
 
 Microservices are insecure, use time on messaging instead of fast direct “talk” between services on-demand(look at “Enterprise integration pattern” of Hohpe), impossible to comprehend because they break a natural system hierarchy rules(look at “General system theory” of Herbert) and is a reason of code duplication. 
 Essential: microservices add redundant complexity.
-_E.g. we need a service that produces a report(microservice 1) about chemical researches scattered(microservice 2) around related rewarded this year universities(microservice 3) => consequence of applying microservice architecture: every time we need to reuse this functionality we need to remember about this 3 microservices existence, relations, then be able to find them and call them all and this is in the beginning. Time goes and microservices grow and their number too, we forget about their relations and it becomes harder to comprehend them. _
+
+`E.g. we need a service that produces a report(microservice 1) about chemical researches scattered(microservice 2) around related rewarded this year universities(microservice 3) => consequence of applying microservice architecture: every time we need to reuse this functionality we need to remember about this 3 microservices existence, relations, then be able to find them and call them all and this is in the beginning. Time goes and microservices grow and their number too, we forget about their relations and it becomes harder to comprehend them.`
 
 The last one looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/microservices.png"/>
