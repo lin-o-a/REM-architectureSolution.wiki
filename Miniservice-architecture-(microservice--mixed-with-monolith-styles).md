@@ -12,7 +12,7 @@ It looks like this:
 Zero-trust principle of microservices helps to support loose coupling.
 The absence of the zero-trust principle in miniservices helps to support a “stable intermediate form” of the microservices and develop them naturally, substitute/remove microservices on-demand and deploy to a customer as a whole unit of functionality, rather than scattered sometimes unrelated pieces of a process.
 The hierarchy of microservices and miniservices is easier to comprehend because of clear and natural relationships.
-A shared database anti-pattern for microservice is a GOOD pattern for miniservice because helps to implement a holistic unit of functionality without effort.
+A shared database anti-pattern for microservice is a GOOD pattern for miniservice because helps to implement a holistic unit that can be used effectively as an independent(self-contained) service that covers the whole customer requirement or its rational part that is easy to connect with other self-contained service that can be logically comprehend by next developers and changed according to documentation without confusion.
 The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
 API Gateway to provide e.g. protection from SQL injections.
 
