@@ -10,7 +10,7 @@ It looks like this:
 
 **Traits.**
 Zero-trust principle of microservices helps to support loose coupling.
-The absence of the zero-trust principle in miniservices helps to support a “stable intermediate form” of the microservices and develop them it naturally, substitute/remove microservices on-demand and deploy to a customer as a whole unit of functionality, rather than scattered sometimes unrelated pieces of a process.
+The absence of the zero-trust principle in miniservices helps to support a “stable intermediate form” of the microservices and develop them naturally, substitute/remove microservices on-demand and deploy to a customer as a whole unit of functionality, rather than scattered sometimes unrelated pieces of a process.
 The hierarchy of microservices and miniservices is easier to comprehend because of clear and natural relationships.
 A shared database anti-pattern for microservice is a GOOD pattern for miniservice because helps to implement a holistic unit of functionality without effort.
 The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
