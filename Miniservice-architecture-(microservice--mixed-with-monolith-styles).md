@@ -1,4 +1,4 @@
-# How am I doing software products? Ideal architecture.
+# How am I doing software products?
 
 ## Miniservices 
 Earlier I worked in the monolithic paradigm, then SOA microservices, but come to SOA miniservices - that is a balanced approach to architecture - the mix of both.
