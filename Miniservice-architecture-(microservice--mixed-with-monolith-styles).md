@@ -23,8 +23,8 @@ Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
 
 **Conclusions about the monolithic approach**
-Cons: hard to comprehend, often easier to do high coupled components and classes with low cohesion.
-Pros: possess powerful kit of designing and programming methods. Can be used in more effective way if to separate system made using this approach on smaller parts. 
+* Cons: hard to comprehend, often easier to do high coupled components and classes with low cohesion.
+* Pros: possess powerful kit of designing and programming methods. Can be used in more effective way if to separate system made using this approach on smaller parts. 
 
 ## Microservice approach:
 * is hard to comprehend because microservice systems consist of too many parts in contrast to monolithic systems that consist of too small amount of parts
@@ -44,13 +44,13 @@ Microservice system looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/microservices.png"/>
 
 **Conclusions about the microservice approach**
-Cons: in hard to comprehend and manage the same as monolithic. Has too low coupling instead balanced and the same with cohesion - it is low instead to be balanced.
-Pros: easily to deploy and share with microservice clients.
+* Cons: in hard to comprehend and manage the same as monolithic. Has too low coupling instead balanced and the same with cohesion - it is low instead to be balanced.
+* Pros: easily to deploy and share with microservice clients.
 
 **Miniservices reasoning:**
-it is possible to hold stable intermediate form of the system to comprehend its structure and describe to the next teams who wants to finish the software system we do.
-Miniservice consists of microservices i.e. miniservice is like a proxy class(look at “Object-oriented analysis and design” Grady Booch) that coordinate communication of some passive objects(microservices). This is a SOA architecture that increases a system's transactions reliability.
-We can hold the relative primitives size of microservice and miniservice to cope with domain complexity - we decide what size it has considering responsibility and its sub-responsibilities.
-Microservices (to exchange data in their miniservice) use reliable messaging via the REST protocol.
-Each miniservice or microservie can be made by trusty and checked by time design/integration/etc. patterns.
-Easier to deploy and host
+* it is possible to hold stable intermediate form of the system to comprehend its structure and describe to the next teams who wants to finish the software system we do.
+* Miniservice consists of microservices i.e. miniservice is like a proxy class(look at “Object-oriented analysis and design” Grady Booch) that coordinate communication of some passive objects(microservices). This is a SOA architecture that increases a system's transactions reliability.
+* We can hold the relative primitives size of microservice and miniservice to cope with domain complexity - we decide what size it has considering responsibility and its sub-responsibilities.
+* Microservices (to exchange data in their miniservice) use reliable messaging via the REST protocol.
+* Each miniservice or microservie can be made by trusty design/integration/etc. patterns.
+* Easier to deploy and host
