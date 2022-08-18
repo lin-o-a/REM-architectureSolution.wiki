@@ -7,17 +7,17 @@ Miniservice system looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/miniservices.png"/>
 
 **Traits.**
-Zero-trust principle of microservices helps to support loose coupling.
+* Zero-trust principle of microservices helps to support loose coupling.
 The absence of the zero-trust principle in miniservices helps to support a “stable intermediate form” of the microservices and develop them naturally, substitute/remove microservices on-demand and deploy to a customer as a whole unit of functionality, rather than scattered sometimes unrelated pieces of a process.
-The hierarchy of microservices and miniservices is comprehended faster because of clear and natural relationships.
+* The hierarchy of microservices and miniservices is comprehended faster because of clear and natural relationships.
 A shared database that is an anti-pattern for microservices is a GOOD pattern for miniservice because helps to implement a holistic unit of functionality that can be used effectively as an independent(self-contained) service. Such independent service covers the whole customer requirement or its rational(considering domain) part that can be connected with other self-contained services to provide developers with a comprehensive WebAPI without redundant management of incomprehensible microservices.
-The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
+* The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
 API Gateway to provide e.g. protection from SQL injections.
 
 ## Monolithic approach:
 * is complex, because for a developer it is faster to do a highly coupled inflexible and unreadable code instead of its decomposing on proper abstractions(modules/component/classes/functions) according to the domain/technical knowledge and instead of applying to it natural system evolving rules(and not always here is an architect who can help)
 * coupled code takes more time to be understood and comprehended. If code is hard to comprehend, then it is easier to add new code functionality to wrong component/class. Wrong placed functionality confuses developers with time because they forget why code was added there. Also it becomes not clear if this functionality can be moved to another component/class safely without failing other possibly connected components/classes. It means that because of wrong placed functionality the code begin to possess of such design smells as rigidity and fragility at least(look at Martin Fowler Agile book to find out about other possible smells). Almost every modification of these functionality complicates code. Hence it becomes impossible to introduce changes to the code because of its high unordered complexity and there are 2 expensive options for stakeholders: to reengineer code or to create new what means that resources as money and time were used in an unprofitable way 
-* also monolithic approach is complex, because easier to do a code with low cohesion. Low cohesion means that classes consists of irrational functions(which describe domain processes) for example. It is hard to remember and understand with time why these functions are connected in one class, then developers begin to guess causes of their connections, usually it is possible to make different guesses, then every developer add new code that is underlying own guesses. 
+* also monolithic approach is complex, because easier to do a code with low cohesion(what increases rigidity and viscosity design smells). Low cohesion means that classes consists of irrational functions(which describe domain processes) for example. It is hard to remember and understand with time why these functions are connected in one class, then developers begin to guess causes of their connections, usually it is possible to make different guesses, then every developer add new code that is underlying own guesses. 
 
 Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
