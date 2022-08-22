@@ -43,7 +43,6 @@ What’s the causes of chaotic complexity and how to prevent its appearance(or h
     <td>Absent or too deep class inheritance tree</td>
     <td>Using of DDD and SOA help to understand if inheritance is/isn’t needed</td>
   </tr>
-
 </table>
 
 Monolithic system looks like this one:
@@ -56,13 +55,27 @@ Best system is a balanced solution with using:
 * appropriate communication way(File Transfer, messaging, etc.) depending on aims/teams organization
 * DDD to describe/code system.
 
-## Microservice approach:
-* is hard to comprehend because microservice systems consist of too many parts in contrast to monolithic systems that consist of too small amount of parts
-* is insecure, use time on messaging instead of fast direct “talk” between services on-demand(look at “Enterprise integration pattern” of Hohpe), impossible to comprehend because they break a natural system hierarchy rules(look at “General system theory” of Herbert) and is a reason of code duplication. 
-Essential: the microservices add redundant complexity.
-
-`E.g. we need a service that produces a report(microservice 1) about chemical researches scattered(microservice 2) around related rewarded this year universities(microservice 3) => consequence of applying microservice architecture: every time we need to reuse this functionality we need to remember about this 3 microservices existence, relations, then be able to find them and call them all and this is in the beginning. Time goes and microservices grow and their number too, we forget about their relations and it becomes harder to comprehend them.`
-
+## Microservice architecture:
+This architecture is a diametrically opposite to monolithic, therefore we can take some if its best traits, mix with monolithic traits to create a balanced solution
+<table>
+  <tr>
+    <th>Problem</th>
+    <th>Useful trait</th>
+  </tr>
+  <tr>
+    <td>It is hard to comprehend because microservice systems consist of too many parts in contrast to monolithic systems that consist of too small amount of parts </td>
+    <td>This division principle can be used to divide system on microservices and miniservices(which unite microservices) that will be easier to comprehend, than thousand of unrelated microservices. By the way Higginbotham calls miniservice architecture like a cell-based, this type of architecture is used by Uber company</td>
+  </tr>
+  <tr>
+    <td>It is insecure, use time on messaging instead of fast direct “talk” between services on-demand(look at “Enterprise integration pattern” of Hohpe)</td>
+    <td>Messaging is effective in some cases e.g. we need to integrate remote systems and need a reliable and asynchronous communication. In some other cases we can use synchronous RPC or File Transfer</td>
+  </tr>
+  <tr>
+    <td>Has problem with operational complexity because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools </td>
+    <td>The same, messaging is expensive but provides systems with reliability, so every system needs an analysis to understand if messaging if worth it</td>
+  </tr>
+</table>
+‘
 * has problem with operational complexity because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools
 * has limited environmental control
 * security threats.
