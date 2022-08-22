@@ -72,7 +72,7 @@ This architecture is a diametrically opposite to monolithic, therefore we can ta
   </tr>
   <tr>
     <td>Has problem with operational complexity because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools </td>
-    <td>The same, messaging is expensive but provides systems with reliability, so every system needs an analysis to understand if messaging if worth it</td>
+    <td>The same, messaging is expensive but provides systems with reliability, so every system needs an analysis to understand is messaging if worth it</td>
   </tr>
 </table>
 ‘
