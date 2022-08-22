@@ -41,7 +41,7 @@ What’s the causes of chaotic complexity and how to prevent its appearance(or h
   </tr>
   <tr>
     <td>Absent or too deep class inheritance tree</td>
-    <td>Using of DDD and SOA help to manage if inheritance is needed or isn’t</td>
+    <td>Using of DDD and SOA help to understand if inheritance is/isn’t needed</td>
   </tr>
 
 </table>
