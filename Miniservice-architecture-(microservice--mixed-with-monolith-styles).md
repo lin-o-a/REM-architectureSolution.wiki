@@ -17,18 +17,18 @@ API Gateway to provide e.g. protection from SQL injections.
 ## Monolithic architecture:
 Clarification: it is a type of architecture which helps to design/implement independent self-contain systems.
 What’s the problem with it? Chaotic complexity that drastically decreases code readability, modifiability, and reliability.
-What’s the caused of chaotic complexity and how to prevent its appearance?
+What’s the causes of chaotic complexity and how to prevent its appearance(or how to reengineer)?
 <table>
   <tr>
     <th>Cause</th>
     <th>Solution</th>
   </tr>
   <tr>
-    <td>System is divided on components, components on classes not according to the domain knowledge, therefore with time system structure becomes more confused, thus it becomes harder to introduce changes</td>
+    <td>System is divided on components, components on classes not according to the domain knowledge(DDD), therefore with time system structure becomes more confused, thus it becomes harder to introduce changes</td>
     <td>To use DDD, describe natural hierarchy of processes, entities and according to this hierarchy divide system on components, components on classes, and classes on definite code constructions that describe a class state and functions</td>
   </tr>
   <tr>
-    <td>Components and classes has a high logical and physical coupling, therefore changes to one component/class imply changes to the other(i.e. code has rigidity, fragility, viscosity design smells)</td>
+    <td>Components and classes has a high logical and physical coupling, therefore changes to one component/class imply changes to the other(i.e. code has rigidity, fragility, viscosity design smells). Important, low coupling is a monolithic approach, not a high.</td>
     <td>To remove logical coupling we apply DDD, polymorphism, interfaces, etc. To remove physical - SOA(miniservice/microservice architecture) that establish division of a system on physical services</td>
   </tr>
   <tr>
@@ -36,17 +36,21 @@ What’s the caused of chaotic complexity and how to prevent its appearance?
     <td>Usually monolithic systems use CORBA/DCOM. These technologies are great but for teams that communicate a lot. If teams are located far away from each other and has a weak communication, then we can apply SOA and RPC, messaging technology(MOM) between its services</td>
   </tr>
   <tr>
-    <td>Components should be written in the same platform/language/etc.</td>
-    <td>Again, by applying to monolithic system SOA, RPC/messaging we are able to connect(integrate one system with another) components coded with different technologies(platforms, OS, languages, etc.)</td>
+    <td>Systems/its components should be written in the same platform/language/etc. Thus to connect with other systems there is a need to find one coded using the same tech stack.</td>
+    <td>Again, by applying to monolithic system SOA, RPC/messaging we are able to connect(integrate one system with another) systems/components coded using different technologies(platforms, OS, languages, etc.)</td>
   </tr>
+  <tr>
+    <td>Absent or too deep class inheritance tree</td>
+    <td>Using of DDD and SOA help to manage if inheritance is needed or isn’t</td>
+  </tr>
+
 </table>
 
 Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
 
 **Conclusions about the monolithic approach**
-* Cons: hard to comprehend, often easier to do high coupled components and classes with low cohesion.
-* Pros: possess powerful kit of designing and programming methods. Can be used in more effective way if to separate system made using this approach on smaller parts. 
+* Best system is a balanced solution with using of techniques applied usually to build a high-quality monolith(DDD, RDD, low coupling and high cohesion, inheritance adopted according to DDD, polymorphism, etc.), SOA to a whole system division, appropriate communication way(File Transfer, messaging, etc.) depending on aims/teams organization, and DDD used to describe/code system.
 
 ## Microservice approach:
 * is hard to comprehend because microservice systems consist of too many parts in contrast to monolithic systems that consist of too small amount of parts
