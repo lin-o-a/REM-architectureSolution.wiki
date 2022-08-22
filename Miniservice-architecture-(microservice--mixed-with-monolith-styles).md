@@ -15,6 +15,25 @@ A shared database that is an anti-pattern for microservices is a GOOD pattern fo
 API Gateway to provide e.g. protection from SQL injections.
 
 ## Monolithic approach:
+
+<table>
+  <tr>
+    <th>Company</th>
+    <th>Contact</th> 
+    <th>Country</th>
+  </tr>
+  <tr>
+    <td>Alfreds Futterkiste</td>
+    <td>Maria Anders</td> 
+    <td>Germany</td>
+  </tr>
+  <tr>
+    <td>Centro comercial Moctezuma</td>
+    <td>Francisco Chang</td> 
+    <td>Mexico</td>
+  </tr>
+</table>
+
 * is complex, because for a developer it is faster to do a highly coupled inflexible and unreadable code instead of its decomposing on proper abstractions(modules/component/classes/functions) according to the domain/technical knowledge and instead of applying to it natural system evolving rules(and not always here is an architect who can help)
 * coupled code takes more time to be understood and comprehended. If code is hard to comprehend, then it is easier to add new code functionality to wrong component/class. Wrong placed functionality confuses developers with time because they forget why code was added there. Also it becomes not clear if this functionality can be moved to another component/class safely without failing other possibly connected components/classes. It means that because of wrong placed functionality the code begin to possess of such design smells as rigidity and fragility at least(look at Martin Fowler Agile book to find out about other possible smells). Almost every modification of these functionality complicates code. Hence it becomes impossible to introduce changes to the code because of its high unordered complexity and there are 2 expensive options for stakeholders: to reengineer code or to create new what means that resources as money and time were used in an unprofitable way 
 * also monolithic approach is complex, because easier to do a code with low cohesion(what increases rigidity and viscosity design smells). Low cohesion means that classes consists of irrational functions(which describe domain processes) for example. It is hard to remember and understand with time why these functions are connected in one class, then developers begin to guess causes of their connections, usually it is possible to make different guesses, then every developer add new code that is underlying own guesses. 
