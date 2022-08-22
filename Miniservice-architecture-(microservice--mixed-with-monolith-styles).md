@@ -75,13 +75,13 @@ This architecture is a diametrically opposite to monolithic, therefore we can ta
     <td>The same, messaging is expensive but provides systems with reliability, so every system needs an analysis to understand is messaging if worth it</td>
   </tr>
 </table>
-‘
-* has problem with operational complexity because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools
-* has limited environmental control
-* security threats.
-Independent microservices are standalone applications that have to communicate with each other. If the infrastructure layers that facilitate resource sharing across services are poorly configured, the result is a suboptimal application with a slow response time. 
-* open Source and Third-Party Code Vulnerabilities”
-`For a whole description, please visit https://www.kiuwan.com/overcoming-microservices-architecture-risks/`
+
+`* has problem with operational complexity because each service is deployed independently, coordinating operations across a path of services is often difficult. Additionally, multiple services may be involved in fulfilling a request, so root cause analysis can be impossible with traditional monitoring tools`
+`* has limited environmental control`
+`* security threats.`
+`Independent microservices are standalone applications that have to communicate with each other. If the infrastructure layers that facilitate resource sharing across services are poorly configured, the result is a suboptimal application with a slow response time. `
+`* open Source and Third-Party Code Vulnerabilities”`
+``For a whole description, please visit https://www.kiuwan.com/overcoming-microservices-architecture-risks/`
 
 Microservice system looks like this:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/microservices.png"/>
