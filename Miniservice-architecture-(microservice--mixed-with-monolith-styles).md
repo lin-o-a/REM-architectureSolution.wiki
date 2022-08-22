@@ -18,19 +18,16 @@ API Gateway to provide e.g. protection from SQL injections.
 
 <table>
   <tr>
-    <th>Company</th>
-    <th>Contact</th> 
-    <th>Country</th>
+    <th>Disadvantage</th>
+    <th>Advantage</th>
   </tr>
   <tr>
     <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td> 
-    <td>Germany</td>
+    <td>Maria Anders</td>
   </tr>
   <tr>
     <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td> 
-    <td>Mexico</td>
+    <td>Francisco Chang</td>
   </tr>
 </table>
 
