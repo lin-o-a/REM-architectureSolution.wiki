@@ -14,26 +14,32 @@ A shared database that is an anti-pattern for microservices is a GOOD pattern fo
 * The event Sourcing pattern of microservices helps to exchange miniservices states without direct cooperation thus without high coupling.
 API Gateway to provide e.g. protection from SQL injections.
 
-## Monolithic approach:
-
+## Monolithic architecture:
+Clarification: it is a type of architecture which helps to design/implement independent self-contain systems.
+What’s the problem with it? Chaotic complexity that drastically decreases code readability, modifiability, and reliability.
+What’s the caused of chaotic complexity and how to prevent its appearance?
 <table>
   <tr>
-    <th>Disadvantage</th>
-    <th>Advantage</th>
+    <th>Cause</th>
+    <th>Solution</th>
   </tr>
   <tr>
-    <td>Alfreds Futterkiste</td>
-    <td>Maria Anders</td>
+    <td>System is divided on components, components on classes not according to the domain knowledge, therefore with time system structure becomes more confused, thus it becomes harder to introduce changes</td>
+    <td>To use DDD, describe natural hierarchy of processes, entities and according to this hierarchy divide system on components, components on classes, and classes on definite code constructions that describe a class state and functions</td>
   </tr>
   <tr>
-    <td>Centro comercial Moctezuma</td>
-    <td>Francisco Chang</td>
+    <td>Components and classes has a high logical and physical coupling, therefore changes to one component/class imply changes to the other(i.e. code has rigidity, fragility, viscosity design smells)</td>
+    <td>To remove logical coupling we apply DDD, polymorphism, interfaces, etc. To remove physical - SOA(miniservice/microservice architecture) that establish division of a system on physical services</td>
+  </tr>
+  <tr>
+    <td>Data exchange between our and integrated(some distributed system that is made by far located team) systems is unreliable</td>
+    <td>Usually monolithic systems use CORBA/DCOM. These technologies are great but for teams that communicate a lot. If teams are located far away from each other and has a weak communication, then we can apply SOA and RPC, messaging technology(MOM) between its services</td>
+  </tr>
+  <tr>
+    <td>Components should be written in the same platform/language/etc.</td>
+    <td>Again, by applying to monolithic system SOA, RPC/messaging we are able to connect(integrate one system with another) components coded with different technologies(platforms, OS, languages, etc.)</td>
   </tr>
 </table>
-
-* is complex, because for a developer it is faster to do a highly coupled inflexible and unreadable code instead of its decomposing on proper abstractions(modules/component/classes/functions) according to the domain/technical knowledge and instead of applying to it natural system evolving rules(and not always here is an architect who can help)
-* coupled code takes more time to be understood and comprehended. If code is hard to comprehend, then it is easier to add new code functionality to wrong component/class. Wrong placed functionality confuses developers with time because they forget why code was added there. Also it becomes not clear if this functionality can be moved to another component/class safely without failing other possibly connected components/classes. It means that because of wrong placed functionality the code begin to possess of such design smells as rigidity and fragility at least(look at Martin Fowler Agile book to find out about other possible smells). Almost every modification of these functionality complicates code. Hence it becomes impossible to introduce changes to the code because of its high unordered complexity and there are 2 expensive options for stakeholders: to reengineer code or to create new what means that resources as money and time were used in an unprofitable way 
-* also monolithic approach is complex, because easier to do a code with low cohesion(what increases rigidity and viscosity design smells). Low cohesion means that classes consists of irrational functions(which describe domain processes) for example. It is hard to remember and understand with time why these functions are connected in one class, then developers begin to guess causes of their connections, usually it is possible to make different guesses, then every developer add new code that is underlying own guesses. 
 
 Monolithic system looks like this one:
 <img src="https://github.com/lin-o-a/architectureSolution1/blob/main/Diagramm/monolithic.png"/>
